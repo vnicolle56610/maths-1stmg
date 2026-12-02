@@ -22,7 +22,8 @@ Avant chaque mini-test et chaque devoir surveillé, un **devoir blanc** est mis 
 **Mini-test · 30 min · calculatrice interdite**  
 Notions : [N04 — Fonctions : registres et lectures graphiques](../notions/N04-fonctions-registres-lectures.md) · [N05 — Taux de variation et fonctions monotones](../notions/N05-taux-variation-fonctions.md)
 
-- 📄 Devoir blanc et fiche « Ce que je dois savoir faire » : en ligne le jeudi 10 décembre.
+- 📄 [Devoir blanc : fiche « Ce que je dois savoir faire » et sujet](2026-2027/DEVOIR_BLANC_MT3_P14_N04_N05.pdf)
+- ✅ Corrigé et grille d'auto-évaluation : en ligne le lundi 14 décembre.
 
 ## Pour réviser — évaluations passées
 
