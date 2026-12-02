@@ -33,6 +33,10 @@ Une fonction décrit la dépendance entre deux grandeurs. Les ressources font pa
 - [TD N04 — Fonctions : registres et lectures graphiques](../td/TD_N04_FONCTIONS_REGISTRES_LECTURES_GRAPHIQUES.pdf)
 <!-- AUTO-DOCS:END -->
 
+<!-- AUTO-EVAL:START -->
+- 🎯 Évaluée au mini-test 3 du jeudi 17 décembre : [devoir blanc en ligne le jeudi 10 décembre](../preparer-evaluation/index.md#mt3-2026-2027)
+<!-- AUTO-EVAL:END -->
+
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N04 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N04-fonctions-registres-lectures.md)
 <!-- AUTOMATISMES-WEB:END -->

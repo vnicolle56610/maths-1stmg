@@ -17,17 +17,24 @@ Avant chaque mini-test et chaque devoir surveillé, un **devoir blanc** est mis 
 <!-- AUTO-EVAL:START -->
 ## À venir
 
-### DS1 — mardi 24 novembre {#ds1-2026-2027}
+### Mini-test 3 — jeudi 17 décembre {#mt3-2026-2027}
+
+**Mini-test · 30 min · calculatrice interdite**  
+Notions : [N04 — Fonctions : registres et lectures graphiques](../notions/N04-fonctions-registres-lectures.md) · [N05 — Taux de variation et fonctions monotones](../notions/N05-taux-variation-fonctions.md)
+
+- 📄 Devoir blanc et fiche « Ce que je dois savoir faire » : en ligne le jeudi 10 décembre.
+
+## Pour réviser — évaluations passées
+
+Les devoirs blancs des évaluations passées restent en ligne pour les révisions.
+
+### DS1 — mardi 24 novembre 2026 {#ds1-2026-2027}
 
 **Devoir surveillé · 50 min · calculatrice autorisée, sauf pour le QCM**  
 Notions : [N02 — Proportions, pourcentages et taux d’évolution](../notions/N02-proportions-pourcentages-evolutions.md) · [N03 — Calcul algébrique, équations et signes](../notions/N03-calcul-algebrique-equations.md)
 
 - 📄 [Devoir blanc : fiche « Ce que je dois savoir faire » et sujet](2026-2027/DEVOIR_BLANC_DS1_P14.pdf)
 - ✅ [Corrigé et grille d'auto-évaluation](2026-2027/CORRIGE_DEVOIR_BLANC_DS1_P14.pdf)
-
-## Pour réviser — évaluations passées
-
-Les devoirs blancs des évaluations passées restent en ligne pour les révisions.
 
 ### Mini-test 2 — jeudi 12 novembre 2026 {#mt2-2026-2027}
 

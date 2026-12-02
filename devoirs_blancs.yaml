@@ -43,3 +43,17 @@ devoirs_blancs:
     sujet_prevu: 2026-11-17
     corrige_prevu: 2026-11-19
     etat: sujet_et_corrige
+
+  # 02/12/2026 : date annoncée à la demande de Vincent (cahier de textes au 30/11).
+  # Sujet et devoir blanc proposés, à valider.
+  - id: MT3
+    date: 2026-12-17
+    duree: 30 min
+    calculatrice: interdite
+    notions: [N04, N05]
+    dossier: Evaluations/MINITESTS/MT03_N04_N05_2026_12_17
+    sujet: DEVOIR_BLANC_MT3_P14_N04_N05.pdf
+    corrige: CORRIGE_DEVOIR_BLANC_MT3_P14_N04_N05.pdf
+    sujet_prevu: 2026-12-10
+    corrige_prevu: 2026-12-14
+    etat: annonce
