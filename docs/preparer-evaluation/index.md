@@ -37,6 +37,14 @@ Notions : [N02 — Proportions, pourcentages et taux d’évolution](../notions/
 - 📄 [Devoir blanc : fiche « Ce que je dois savoir faire » et sujet](2026-2027/DEVOIR_BLANC_DS1_P14.pdf)
 - ✅ [Corrigé et grille d'auto-évaluation](2026-2027/CORRIGE_DEVOIR_BLANC_DS1_P14.pdf)
 
+**Après l'évaluation**
+
+- 📝 Le DS : [sujet A](2026-2027/apres-ds1/DS1_1STMG_SUJET_A.pdf) · [sujet B](2026-2027/apres-ds1/DS1_1STMG_SUJET_B.pdf) · [corrigé A](2026-2027/apres-ds1/DS1_1STMG_SUJET_A_CORRIGE.pdf) · [corrigé B](2026-2027/apres-ds1/DS1_1STMG_SUJET_B_CORRIGE.pdf)
+- 🔁 Retravailler : [fiche de reprise « Soustraire une expression : le bénéfice »](2026-2027/apres-ds1/FICHE_REPRISE_DS1_P14.pdf)
+- ✔️ Corrigé détaillé : [fiche de reprise](2026-2027/apres-ds1/FICHE_REPRISE_DS1_P14_CORRIGE.pdf)
+
+> La fiche de reprise travaille l'erreur la plus fréquente du DS : écrire R(x) − C(x) sans parenthèses. Soustraire une expression, c'est soustraire chacun de ses termes : je l'écris entre parenthèses, puis j'enlève la parenthèse en changeant le signe de chaque terme. Ne lisez le corrigé qu'après avoir cherché.
+
 ### Mini-test 2 — jeudi 12 novembre 2026 {#mt2-2026-2027}
 
 **Mini-test · 25 min · calculatrice interdite**  
