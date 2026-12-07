@@ -13,40 +13,37 @@ description: "24 questions d'automatismes de Première STMG (proportions, pource
 [📖 Revoir la notion](../notions/N02-proportions-pourcentages-evolutions.md){ .md-button }
 </div>
 
-## Série A — Pourcentages et coefficients multiplicateurs
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Répondre rapidement. Donner le coefficient multiplicateur lorsqu'il est demandé.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
+<div class="auto-figure"><img src="../figures/N02-proportions-pourcentages-evolutions-45c5e570cd.svg" alt="Figure de la série A" width="360"></div>
+
 <ol class="auto-questions">
-<li value="1">Écrire <span class="arithmatex">\(18\,\%\)</span> sous forme décimale.</li>
-<li value="2">Quel coefficient multiplicateur correspond à une hausse de <span class="arithmatex">\(7\,\%\)</span> ?</li>
-<li value="3">Quel coefficient multiplicateur correspond à une baisse de <span class="arithmatex">\(12\,\%\)</span> ?</li>
-<li value="4">Augmenter <span class="arithmatex">\(250\)</span> de <span class="arithmatex">\(8\,\%\)</span>.</li>
-<li value="5">Diminuer <span class="arithmatex">\(160\)</span> de <span class="arithmatex">\(25\,\%\)</span>.</li>
-<li value="6">Une valeur passe de <span class="arithmatex">\(80\)</span> à <span class="arithmatex">\(92\)</span>. Quel est le taux d'évolution ?</li>
+<li value="1">Calculer <span class="arithmatex">\(35\,\%\)</span> de <span class="arithmatex">\(60\)</span>.</li>
+<li value="2"><span class="arithmatex">\(5\)</span> stylos coûtent <span class="arithmatex">\(7{,}50\)</span> €. Donner le prix de <span class="arithmatex">\(8\)</span> stylos.</li>
+<li value="3">Écrire <span class="arithmatex">\(0{,}35\)</span> sous forme de pourcentage.</li>
+<li value="4">Calculer <span class="arithmatex">\(\dfrac25\)</span> de <span class="arithmatex">\(150\)</span>.</li>
+<li value="5">Figure 1 : résoudre graphiquement <span class="arithmatex">\(f(x)=2\)</span>.</li>
+<li value="6">Calculer la moyenne de <span class="arithmatex">\(5\)</span> ; <span class="arithmatex">\(8\)</span> ; <span class="arithmatex">\(11\)</span>.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li><span class="arithmatex">\(+t\,\%\)</span> : multiplier par <span class="arithmatex">\(1+\frac{t}{100}\)</span>.</li><li><span class="arithmatex">\(-t\,\%\)</span> : multiplier par <span class="arithmatex">\(1-\frac{t}{100}\)</span>.</li><li>Contrôler le sens de l'évolution.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Un coefficient supérieur à <span class="arithmatex">\(1\)</span> traduit une hausse ; un coefficient compris entre <span class="arithmatex">\(0\)</span> et <span class="arithmatex">\(1\)</span>, une baisse.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(18\,\%= \boxed{0{,}18}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(1+0{,}07=\boxed{1{,}07}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(1-0{,}12=\boxed{0{,}88}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(250\times1{,}08=\)</span><wbr><span class="arithmatex">\(\boxed{270}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(160\times0{,}75=\)</span><wbr><span class="arithmatex">\(\boxed{120}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(\dfrac{92-80}{80}=0{,}15\)</span>, soit <span class="arithmatex">\(\boxed{15\,\%}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{21}\)</span> (N01 : pourcentage d'une quantité)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{12}\)</span> € (proportionnalité)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{35\,\%}\)</span> (pourcentage)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{60}\)</span> (fraction d'une quantité)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{x=1}\)</span> (lecture graphique)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{8}\)</span> (moyenne)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Pour appliquer une évolution, on multiplie la valeur initiale par le coefficient multiplicateur associé.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Le taux d'évolution se calcule par <span class="arithmatex">\(\dfrac{V_f-V_i}{V_i}\)</span>, avec la valeur initiale au dénominateur.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q2 : <span class="arithmatex">\(7{,}50\div5=1{,}50\)</span> par stylo. Q4 : <span class="arithmatex">\(150\div5\times2\)</span>. Q5 : on cherche l'abscisse du point d'ordonnée <span class="arithmatex">\(2\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q5 : résoudre <span class="arithmatex">\(f(x)=2\)</span>, c'est lire une abscisse, pas une ordonnée.</div>
 
 ## Série B — Évolutions successives et réciproques
 

@@ -13,40 +13,39 @@ description: "24 questions d'automatismes de Première STMG (taux de variation e
 [📖 Revoir la notion](../notions/N05-taux-variation-fonctions.md){ .md-button }
 </div>
 
-## Série A — Taux de variation : calculer
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Calculer rapidement un taux de variation ou une variation moyenne.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Si <span class="arithmatex">\(f(1)=8\)</span> et <span class="arithmatex">\(f(4)=20\)</span>, calculer le taux de variation de <span class="arithmatex">\(f\)</span> entre <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(4\)</span>.</li>
-<li value="2">Si <span class="arithmatex">\(g(0)=15\)</span> et <span class="arithmatex">\(g(5)=5\)</span>, calculer le taux de variation de <span class="arithmatex">\(g\)</span> entre <span class="arithmatex">\(0\)</span> et <span class="arithmatex">\(5\)</span>.</li>
-<li value="3">Un prix passe de <span class="arithmatex">\(80\)</span> à <span class="arithmatex">\(92\)</span> euros en <span class="arithmatex">\(4\)</span> semaines. Quelle variation moyenne par semaine ?</li>
-<li value="4">Calculer <span class="arithmatex">\(\dfrac{18-6}{3-0}\)</span>.</li>
-<li value="5">Si <span class="arithmatex">\(h(2)=7\)</span> et <span class="arithmatex">\(h(5)=1\)</span>, le taux de variation est-il positif, négatif ou nul ?</li>
-<li value="6">Si <span class="arithmatex">\(u(3)=4\)</span> et <span class="arithmatex">\(u(8)=4\)</span>, quel est le taux de variation entre <span class="arithmatex">\(3\)</span> et <span class="arithmatex">\(8\)</span> ?</li>
+<li value="1"><span class="arithmatex">\(f(x)=x^2-2x\)</span>. Calculer l'image de <span class="arithmatex">\(3\)</span>.</li>
+<li value="2">Un prix passe de <span class="arithmatex">\(40\)</span> à <span class="arithmatex">\(46\)</span> €. Calculer le taux d'évolution.</li>
+<li value="3">Réduire <span class="arithmatex">\(5x-(2x+3)\)</span>.</li>
+<li value="4">Quelle proportion, en pourcentage, représentent <span class="arithmatex">\(9\)</span> élèves sur <span class="arithmatex">\(30\)</span> ?</li>
+<li value="5">Donner la médiane de <span class="arithmatex">\(2\)</span> ; <span class="arithmatex">\(4\)</span> ; <span class="arithmatex">\(5\)</span> ; <span class="arithmatex">\(7\)</span> ; <span class="arithmatex">\(9\)</span> ; <span class="arithmatex">\(10\)</span> ; <span class="arithmatex">\(12\)</span>.</li>
+<li value="6">Un dé équilibré à <span class="arithmatex">\(6\)</span> faces : probabilité d'obtenir un nombre pair ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Toujours faire valeur finale moins valeur initiale.</li><li>Diviser par l'écart entre les deux abscisses.</li><li>Garder l'unité quand la situation en a une.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Ne pas confondre taux de variation et taux d'évolution en pourcentage.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes et nature de la réponse.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(\dfrac{20-8}{4-1}=\)</span><wbr><span class="arithmatex">\(\dfrac{12}{3}=\)</span><wbr><span class="arithmatex">\(\boxed{4}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(\dfrac{5-15}{5-0}=\)</span><wbr><span class="arithmatex">\(\dfrac{-10}{5}=\)</span><wbr><span class="arithmatex">\(\boxed{-2}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(\dfrac{92-80}{4}=\)</span><wbr><span class="arithmatex">\(\boxed{3}\)</span> euros par semaine.</li>
-    <li value="4"><span class="arithmatex">\(\dfrac{12}{3}=\boxed{4}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(1-7=-6\)</span> et <span class="arithmatex">\(5-2=3\)</span>, donc taux <span class="arithmatex">\(\boxed{\text{négatif}}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(\dfrac{4-4}{8-3}=\)</span><wbr><span class="arithmatex">\(\boxed{0}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{3}\)</span> (N04 : image)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{15\,\%}\)</span> (N02 : taux d'évolution)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{3x-3}\)</span> (N03 : signe moins devant une parenthèse)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{30\,\%}\)</span> (N01 : proportion)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{7}\)</span> (médiane)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{\dfrac12}\)</span> (probabilité simple)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Le taux de variation de <span class="arithmatex">\(f\)</span> entre <span class="arithmatex">\(a\)</span> et <span class="arithmatex">\(b\)</span> est <span class="arithmatex">\(\dfrac{f(b)-f(a)}{b-a}\)</span>.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Le signe du taux indique le sens moyen de variation entre les deux valeurs.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(9-6\)</span>. Q2 : <span class="arithmatex">\(\frac{46-40}{40}=\)</span><wbr><span class="arithmatex">\(\frac{6}{40}\)</span>. Q5 : valeur centrale d'une série rangée.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : <span class="arithmatex">\(-(2x+3)=-2x-3\)</span>. Q2 : on divise par la valeur de départ.</div>
 
 ## Série B — Monotonie et signe
 
@@ -131,7 +130,7 @@ description: "24 questions d'automatismes de Première STMG (taux de variation e
 <li value="2"><span class="arithmatex">\(f(2)=10\)</span>, <span class="arithmatex">\(f(6)=18\)</span>. Calculer le taux de variation entre <span class="arithmatex">\(2\)</span> et <span class="arithmatex">\(6\)</span>.</li>
 <li value="3"><span class="arithmatex">\(f\)</span> est décroissante sur <span class="arithmatex">\([1;4]\)</span>. Comparer <span class="arithmatex">\(f(1)\)</span> et <span class="arithmatex">\(f(4)\)</span>.</li>
 <li value="4">Donner le coefficient directeur de la droite <span class="arithmatex">\(y=5x-1\)</span>.</li>
-<li value="5">Le taux de variation de <span class="arithmatex">\(f\)</span> entre <span class="arithmatex">\(a\)</span> et <span class="arithmatex">\(b\)</span> est nul, avec <span class="arithmatex">\(a&lt;b\)</span>. Comparer <span class="arithmatex">\(f(a)\)</span> et <span class="arithmatex">\(f(b)\)</span>.</li>
+<li value="5">Une hausse de <span class="arithmatex">\(10\,\%\)</span> puis une hausse de <span class="arithmatex">\(20\,\%\)</span> : quel est le taux global ?</li>
 <li value="6">Calculer le taux de variation de <span class="arithmatex">\(x\mapsto x^2\)</span> entre <span class="arithmatex">\(0\)</span> et <span class="arithmatex">\(3\)</span>.</li>
 </ol>
 
@@ -147,7 +146,7 @@ description: "24 questions d'automatismes de Première STMG (taux de variation e
     <li value="2"><span class="arithmatex">\(\boxed{2}\)</span></li>
     <li value="3"><span class="arithmatex">\(\boxed{f(1)\geq f(4)}\)</span></li>
     <li value="4"><span class="arithmatex">\(\boxed{5}\)</span></li>
-    <li value="5"><span class="arithmatex">\(\boxed{f(a)=f(b)}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{32\,\%}\)</span> : <span class="arithmatex">\(1{,}1\times1{,}2=1{,}32\)</span> (retour N02)</li>
     <li value="6"><span class="arithmatex">\(\boxed{3}\)</span></li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>

@@ -20,9 +20,9 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Taux de variation : calculer",
+   "theme": "Réactivation — notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Calculer rapidement un taux de variation ou une variation moyenne.",
+   "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.",
    "qcm": false,
    "figure": ""
   },
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N05-A1",
    "serie": "A",
-   "theme": "Taux de variation : calculer",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Si <span class=\"arithmatex\">\\(f(1)=8\\)<\/span> et <span class=\"arithmatex\">\\(f(4)=20\\)<\/span>, calculer le taux de variation de <span class=\"arithmatex\">\\(f\\)<\/span> entre <span class=\"arithmatex\">\\(1\\)<\/span> et <span class=\"arithmatex\">\\(4\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(f(x)=x^2-2x\\)<\/span>. Calculer l'image de <span class=\"arithmatex\">\\(3\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\dfrac{20-8}{4-1}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\dfrac{12}{3}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{4}\\)<\/span>.",
-   "methode": "Le taux de variation de <span class=\"arithmatex\">\\(f\\)<\/span> entre <span class=\"arithmatex\">\\(a\\)<\/span> et <span class=\"arithmatex\">\\(b\\)<\/span> est <span class=\"arithmatex\">\\(\\dfrac{f(b)-f(a)}{b-a}\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{3}\\)<\/span> (N04 : image)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(9-6\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{46-40}{40}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\frac{6}{40}\\)<\/span>. Q5 : valeur centrale d'une série rangée."
   },
   {
    "id": "N05-A2",
    "serie": "A",
-   "theme": "Taux de variation : calculer",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Si <span class=\"arithmatex\">\\(g(0)=15\\)<\/span> et <span class=\"arithmatex\">\\(g(5)=5\\)<\/span>, calculer le taux de variation de <span class=\"arithmatex\">\\(g\\)<\/span> entre <span class=\"arithmatex\">\\(0\\)<\/span> et <span class=\"arithmatex\">\\(5\\)<\/span>.",
+   "enonce": "Un prix passe de <span class=\"arithmatex\">\\(40\\)<\/span> à <span class=\"arithmatex\">\\(46\\)<\/span> €. Calculer le taux d'évolution.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\dfrac{5-15}{5-0}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\dfrac{-10}{5}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{-2}\\)<\/span>.",
-   "methode": "Le taux de variation de <span class=\"arithmatex\">\\(f\\)<\/span> entre <span class=\"arithmatex\">\\(a\\)<\/span> et <span class=\"arithmatex\">\\(b\\)<\/span> est <span class=\"arithmatex\">\\(\\dfrac{f(b)-f(a)}{b-a}\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{15\\,\\%}\\)<\/span> (N02 : taux d'évolution)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(9-6\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{46-40}{40}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\frac{6}{40}\\)<\/span>. Q5 : valeur centrale d'une série rangée."
   },
   {
    "id": "N05-A3",
    "serie": "A",
-   "theme": "Taux de variation : calculer",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Un prix passe de <span class=\"arithmatex\">\\(80\\)<\/span> à <span class=\"arithmatex\">\\(92\\)<\/span> euros en <span class=\"arithmatex\">\\(4\\)<\/span> semaines. Quelle variation moyenne par semaine ?",
+   "enonce": "Réduire <span class=\"arithmatex\">\\(5x-(2x+3)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\dfrac{92-80}{4}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{3}\\)<\/span> euros par semaine.",
-   "methode": "Le taux de variation de <span class=\"arithmatex\">\\(f\\)<\/span> entre <span class=\"arithmatex\">\\(a\\)<\/span> et <span class=\"arithmatex\">\\(b\\)<\/span> est <span class=\"arithmatex\">\\(\\dfrac{f(b)-f(a)}{b-a}\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{3x-3}\\)<\/span> (N03 : signe moins devant une parenthèse)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(9-6\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{46-40}{40}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\frac{6}{40}\\)<\/span>. Q5 : valeur centrale d'une série rangée."
   },
   {
    "id": "N05-A4",
    "serie": "A",
-   "theme": "Taux de variation : calculer",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Calculer <span class=\"arithmatex\">\\(\\dfrac{18-6}{3-0}\\)<\/span>.",
+   "enonce": "Quelle proportion, en pourcentage, représentent <span class=\"arithmatex\">\\(9\\)<\/span> élèves sur <span class=\"arithmatex\">\\(30\\)<\/span> ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\dfrac{12}{3}=\\boxed{4}\\)<\/span>.",
-   "methode": "Le taux de variation de <span class=\"arithmatex\">\\(f\\)<\/span> entre <span class=\"arithmatex\">\\(a\\)<\/span> et <span class=\"arithmatex\">\\(b\\)<\/span> est <span class=\"arithmatex\">\\(\\dfrac{f(b)-f(a)}{b-a}\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{30\\,\\%}\\)<\/span> (N01 : proportion)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(9-6\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{46-40}{40}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\frac{6}{40}\\)<\/span>. Q5 : valeur centrale d'une série rangée."
   },
   {
    "id": "N05-A5",
    "serie": "A",
-   "theme": "Taux de variation : calculer",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Si <span class=\"arithmatex\">\\(h(2)=7\\)<\/span> et <span class=\"arithmatex\">\\(h(5)=1\\)<\/span>, le taux de variation est-il positif, négatif ou nul ?",
+   "enonce": "Donner la médiane de <span class=\"arithmatex\">\\(2\\)<\/span> ; <span class=\"arithmatex\">\\(4\\)<\/span> ; <span class=\"arithmatex\">\\(5\\)<\/span> ; <span class=\"arithmatex\">\\(7\\)<\/span> ; <span class=\"arithmatex\">\\(9\\)<\/span> ; <span class=\"arithmatex\">\\(10\\)<\/span> ; <span class=\"arithmatex\">\\(12\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(1-7=-6\\)<\/span> et <span class=\"arithmatex\">\\(5-2=3\\)<\/span>, donc taux <span class=\"arithmatex\">\\(\\boxed{\\text{négatif}}\\)<\/span>.",
-   "methode": "Le taux de variation de <span class=\"arithmatex\">\\(f\\)<\/span> entre <span class=\"arithmatex\">\\(a\\)<\/span> et <span class=\"arithmatex\">\\(b\\)<\/span> est <span class=\"arithmatex\">\\(\\dfrac{f(b)-f(a)}{b-a}\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{7}\\)<\/span> (médiane)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(9-6\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{46-40}{40}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\frac{6}{40}\\)<\/span>. Q5 : valeur centrale d'une série rangée."
   },
   {
    "id": "N05-A6",
    "serie": "A",
-   "theme": "Taux de variation : calculer",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Si <span class=\"arithmatex\">\\(u(3)=4\\)<\/span> et <span class=\"arithmatex\">\\(u(8)=4\\)<\/span>, quel est le taux de variation entre <span class=\"arithmatex\">\\(3\\)<\/span> et <span class=\"arithmatex\">\\(8\\)<\/span> ?",
+   "enonce": "Un dé équilibré à <span class=\"arithmatex\">\\(6\\)<\/span> faces : probabilité d'obtenir un nombre pair ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\dfrac{4-4}{8-3}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{0}\\)<\/span>.",
-   "methode": "Le taux de variation de <span class=\"arithmatex\">\\(f\\)<\/span> entre <span class=\"arithmatex\">\\(a\\)<\/span> et <span class=\"arithmatex\">\\(b\\)<\/span> est <span class=\"arithmatex\">\\(\\dfrac{f(b)-f(a)}{b-a}\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\dfrac12}\\)<\/span> (probabilité simple)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(9-6\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{46-40}{40}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\frac{6}{40}\\)<\/span>. Q5 : valeur centrale d'une série rangée."
   },
   {
    "id": "N05-B1",
@@ -321,11 +321,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "Le taux de variation de <span class=\"arithmatex\">\\(f\\)<\/span> entre <span class=\"arithmatex\">\\(a\\)<\/span> et <span class=\"arithmatex\">\\(b\\)<\/span> est nul, avec <span class=\"arithmatex\">\\(a&lt;b\\)<\/span>. Comparer <span class=\"arithmatex\">\\(f(a)\\)<\/span> et <span class=\"arithmatex\">\\(f(b)\\)<\/span>.",
+   "enonce": "Une hausse de <span class=\"arithmatex\">\\(10\\,\\%\\)<\/span> puis une hausse de <span class=\"arithmatex\">\\(20\\,\\%\\)<\/span> : quel est le taux global ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f(a)=f(b)}\\)<\/span>",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{32\\,\\%}\\)<\/span> : <span class=\"arithmatex\">\\(1{,}1\\times1{,}2=1{,}32\\)<\/span> (retour N02)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {

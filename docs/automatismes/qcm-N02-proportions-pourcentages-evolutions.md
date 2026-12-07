@@ -20,11 +20,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Pourcentages et coefficients multiplicateurs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Répondre rapidement. Donner le coefficient multiplicateur lorsqu'il est demandé.",
+   "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.",
    "qcm": false,
-   "figure": ""
+   "figure": "<div class=\"auto-figure\"><img src=\"../figures/N02-proportions-pourcentages-evolutions-45c5e570cd.svg\" alt=\"Figure de la série A\" width=\"360\"><\/div>"
   },
   {
    "lettre": "B",
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N02-A1",
    "serie": "A",
-   "theme": "Pourcentages et coefficients multiplicateurs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Écrire <span class=\"arithmatex\">\\(18\\,\\%\\)<\/span> sous forme décimale.",
+   "enonce": "Calculer <span class=\"arithmatex\">\\(35\\,\\%\\)<\/span> de <span class=\"arithmatex\">\\(60\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(18\\,\\%= \\boxed{0{,}18}\\)<\/span>.",
-   "methode": "Pour appliquer une évolution, on multiplie la valeur initiale par le coefficient multiplicateur associé."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{21}\\)<\/span> (N01 : pourcentage d'une quantité)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(7{,}50\\div5=1{,}50\\)<\/span> par stylo. Q4 : <span class=\"arithmatex\">\\(150\\div5\\times2\\)<\/span>. Q5 : on cherche l'abscisse du point d'ordonnée <span class=\"arithmatex\">\\(2\\)<\/span>."
   },
   {
    "id": "N02-A2",
    "serie": "A",
-   "theme": "Pourcentages et coefficients multiplicateurs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Quel coefficient multiplicateur correspond à une hausse de <span class=\"arithmatex\">\\(7\\,\\%\\)<\/span> ?",
+   "enonce": "<span class=\"arithmatex\">\\(5\\)<\/span> stylos coûtent <span class=\"arithmatex\">\\(7{,}50\\)<\/span> €. Donner le prix de <span class=\"arithmatex\">\\(8\\)<\/span> stylos.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(1+0{,}07=\\boxed{1{,}07}\\)<\/span>.",
-   "methode": "Pour appliquer une évolution, on multiplie la valeur initiale par le coefficient multiplicateur associé."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{12}\\)<\/span> € (proportionnalité)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(7{,}50\\div5=1{,}50\\)<\/span> par stylo. Q4 : <span class=\"arithmatex\">\\(150\\div5\\times2\\)<\/span>. Q5 : on cherche l'abscisse du point d'ordonnée <span class=\"arithmatex\">\\(2\\)<\/span>."
   },
   {
    "id": "N02-A3",
    "serie": "A",
-   "theme": "Pourcentages et coefficients multiplicateurs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Quel coefficient multiplicateur correspond à une baisse de <span class=\"arithmatex\">\\(12\\,\\%\\)<\/span> ?",
+   "enonce": "Écrire <span class=\"arithmatex\">\\(0{,}35\\)<\/span> sous forme de pourcentage.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(1-0{,}12=\\boxed{0{,}88}\\)<\/span>.",
-   "methode": "Pour appliquer une évolution, on multiplie la valeur initiale par le coefficient multiplicateur associé."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{35\\,\\%}\\)<\/span> (pourcentage)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(7{,}50\\div5=1{,}50\\)<\/span> par stylo. Q4 : <span class=\"arithmatex\">\\(150\\div5\\times2\\)<\/span>. Q5 : on cherche l'abscisse du point d'ordonnée <span class=\"arithmatex\">\\(2\\)<\/span>."
   },
   {
    "id": "N02-A4",
    "serie": "A",
-   "theme": "Pourcentages et coefficients multiplicateurs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Augmenter <span class=\"arithmatex\">\\(250\\)<\/span> de <span class=\"arithmatex\">\\(8\\,\\%\\)<\/span>.",
+   "enonce": "Calculer <span class=\"arithmatex\">\\(\\dfrac25\\)<\/span> de <span class=\"arithmatex\">\\(150\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(250\\times1{,}08=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{270}\\)<\/span>.",
-   "methode": "Pour appliquer une évolution, on multiplie la valeur initiale par le coefficient multiplicateur associé."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{60}\\)<\/span> (fraction d'une quantité)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(7{,}50\\div5=1{,}50\\)<\/span> par stylo. Q4 : <span class=\"arithmatex\">\\(150\\div5\\times2\\)<\/span>. Q5 : on cherche l'abscisse du point d'ordonnée <span class=\"arithmatex\">\\(2\\)<\/span>."
   },
   {
    "id": "N02-A5",
    "serie": "A",
-   "theme": "Pourcentages et coefficients multiplicateurs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Diminuer <span class=\"arithmatex\">\\(160\\)<\/span> de <span class=\"arithmatex\">\\(25\\,\\%\\)<\/span>.",
+   "enonce": "Figure 1 : résoudre graphiquement <span class=\"arithmatex\">\\(f(x)=2\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(160\\times0{,}75=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{120}\\)<\/span>.",
-   "methode": "Pour appliquer une évolution, on multiplie la valeur initiale par le coefficient multiplicateur associé."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x=1}\\)<\/span> (lecture graphique)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(7{,}50\\div5=1{,}50\\)<\/span> par stylo. Q4 : <span class=\"arithmatex\">\\(150\\div5\\times2\\)<\/span>. Q5 : on cherche l'abscisse du point d'ordonnée <span class=\"arithmatex\">\\(2\\)<\/span>."
   },
   {
    "id": "N02-A6",
    "serie": "A",
-   "theme": "Pourcentages et coefficients multiplicateurs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Une valeur passe de <span class=\"arithmatex\">\\(80\\)<\/span> à <span class=\"arithmatex\">\\(92\\)<\/span>. Quel est le taux d'évolution ?",
+   "enonce": "Calculer la moyenne de <span class=\"arithmatex\">\\(5\\)<\/span> ; <span class=\"arithmatex\">\\(8\\)<\/span> ; <span class=\"arithmatex\">\\(11\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\dfrac{92-80}{80}=0{,}15\\)<\/span>, soit <span class=\"arithmatex\">\\(\\boxed{15\\,\\%}\\)<\/span>.",
-   "methode": "Pour appliquer une évolution, on multiplie la valeur initiale par le coefficient multiplicateur associé."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{8}\\)<\/span> (moyenne)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(7{,}50\\div5=1{,}50\\)<\/span> par stylo. Q4 : <span class=\"arithmatex\">\\(150\\div5\\times2\\)<\/span>. Q5 : on cherche l'abscisse du point d'ordonnée <span class=\"arithmatex\">\\(2\\)<\/span>."
   },
   {
    "id": "N02-B1",

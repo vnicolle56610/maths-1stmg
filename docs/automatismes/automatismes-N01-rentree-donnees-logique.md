@@ -13,40 +13,39 @@ description: "24 questions d'automatismes de Première STMG (rentrée, données,
 [📖 Revoir la notion](../notions/N01-rentree-donnees-logique.md){ .md-button }
 </div>
 
-## Série A — Calcul mental et proportions
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Répondre rapidement. Écrire une étape lorsque cela sécurise le calcul.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Calculer <span class="arithmatex">\(18-3\times 4\)</span>.</li>
-<li value="2">Calculer <span class="arithmatex">\(\dfrac{3}{5}\)</span> de <span class="arithmatex">\(50\)</span>.</li>
-<li value="3">Calculer <span class="arithmatex">\(15\,\%\)</span> de <span class="arithmatex">\(80\)</span>.</li>
-<li value="4">Écrire <span class="arithmatex">\(\dfrac{7}{10}\)</span> sous forme décimale.</li>
-<li value="5"><span class="arithmatex">\(45\)</span> représente quel pourcentage de <span class="arithmatex">\(60\)</span> ?</li>
-<li value="6">Un magasin vend <span class="arithmatex">\(120\)</span> articles, dont un quart en ligne. Combien cela représente-t-il ?</li>
+<li value="1">Calculer <span class="arithmatex">\(15\,\%\)</span> de <span class="arithmatex">\(200\)</span>.</li>
+<li value="2">Calculer <span class="arithmatex">\(3+4\times5-2\)</span>.</li>
+<li value="3">Simplifier <span class="arithmatex">\(\dfrac{12}{18}\)</span>.</li>
+<li value="4">Calculer <span class="arithmatex">\(-4+9-(-3)\)</span>.</li>
+<li value="5">Un prix de <span class="arithmatex">\(80\)</span> € augmente de <span class="arithmatex">\(10\,\%\)</span>. Calculer le nouveau prix.</li>
+<li value="6">Pour <span class="arithmatex">\(x=-1\)</span>, quel est le signe de <span class="arithmatex">\(3x+2\)</span> ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Respecter les priorités.</li><li>Pour <span class="arithmatex">\(p\,\%\)</span>, multiplier par <span class="arithmatex">\(\dfrac{p}{100}\)</span>.</li><li>Simplifier si possible.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Distinguer proportion et effectif, puis vérifier l'ordre de grandeur.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes et nature de la réponse.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(18-3\times4=\)</span><wbr><span class="arithmatex">\(18-12=\)</span><wbr><span class="arithmatex">\(\boxed{6}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(\dfrac35\times50=\)</span><wbr><span class="arithmatex">\(3\times10=\)</span><wbr><span class="arithmatex">\(\boxed{30}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(\dfrac{15}{100}\times80=\)</span><wbr><span class="arithmatex">\(\boxed{12}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(\dfrac{7}{10}=\)</span><wbr><span class="arithmatex">\(\boxed{0{,}7}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(\dfrac{45}{60}=\)</span><wbr><span class="arithmatex">\(\dfrac34=\)</span><wbr><span class="arithmatex">\(0{,}75\)</span>, soit <span class="arithmatex">\(\boxed{75\,\%}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(120\times\dfrac14=\)</span><wbr><span class="arithmatex">\(\boxed{30}\)</span> articles.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{30}\)</span> (Seconde : pourcentages)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{21}\)</span> (Seconde : priorités)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{\dfrac23}\)</span> (Seconde : fractions)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{8}\)</span> (Seconde : signes)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{88}\)</span> € (appliquer un taux)</li>
+    <li value="6"><strong class="auto-resultat">négatif</strong> : <span class="arithmatex">\(-3+2=-1\)</span> (signe de ax+b)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Une proportion s'applique à un total par une multiplication. Pour retrouver un pourcentage, on calcule <span class="arithmatex">\(\dfrac{\text{partie}}{\text{total}}\)</span>.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Un résultat en pourcentage doit être compris entre <span class="arithmatex">\(0\,\%\)</span> et <span class="arithmatex">\(100\,\%\)</span> lorsqu'il décrit une partie d'un total.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(10\,\%=20\)</span>, <span class="arithmatex">\(5\,\%=10\)</span>. Q2 : la multiplication avant l'addition. Q5 : multiplier par <span class="arithmatex">\(1{,}1\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q2 : <span class="arithmatex">\(4\times5\)</span> d'abord. Q4 : soustraire un négatif revient à ajouter.</div>
 
 ## Série B — Ensembles, intervalles et logique
 

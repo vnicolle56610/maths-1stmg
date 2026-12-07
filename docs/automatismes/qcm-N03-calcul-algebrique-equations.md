@@ -20,9 +20,9 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Réduire, développer et factoriser",
+   "theme": "Réactivation — notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Effectuer les transformations demandées et donner une expression simplifiée.",
+   "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.",
    "qcm": false,
    "figure": ""
   },
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N03-A1",
    "serie": "A",
-   "theme": "Réduire, développer et factoriser",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Réduire <span class=\"arithmatex\">\\(3x+5x\\)<\/span>.",
+   "enonce": "Développer et réduire <span class=\"arithmatex\">\\(3(x+4)-2x\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(3x+5x=\\boxed{8x}\\)<\/span>.",
-   "methode": "Développer revient à supprimer des parenthèses par distributivité ; factoriser est l'opération inverse."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x+12}\\)<\/span> (Seconde : développer)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(3x=12\\)<\/span>. Q5 : on divise par l'effectif des filles, pas par le total. Q6 : <span class=\"arithmatex\">\\(96\\div1{,}2\\)<\/span>."
   },
   {
    "id": "N03-A2",
    "serie": "A",
-   "theme": "Réduire, développer et factoriser",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Développer <span class=\"arithmatex\">\\(4(x+3)\\)<\/span>.",
+   "enonce": "Résoudre <span class=\"arithmatex\">\\(5x-3=2x+9\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(4(x+3)=\\boxed{4x+12}\\)<\/span>.",
-   "methode": "Développer revient à supprimer des parenthèses par distributivité ; factoriser est l'opération inverse."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x=4}\\)<\/span> (Seconde : équation du 1er degré)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(3x=12\\)<\/span>. Q5 : on divise par l'effectif des filles, pas par le total. Q6 : <span class=\"arithmatex\">\\(96\\div1{,}2\\)<\/span>."
   },
   {
    "id": "N03-A3",
    "serie": "A",
-   "theme": "Réduire, développer et factoriser",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Réduire <span class=\"arithmatex\">\\(5x-2+3x+7\\)<\/span>.",
+   "enonce": "Traduire <span class=\"arithmatex\">\\(x\\in[-2\\,;\\,5[\\)<\/span> par des inégalités.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(5x-2+3x+7=\\boxed{8x+5}\\)<\/span>.",
-   "methode": "Développer revient à supprimer des parenthèses par distributivité ; factoriser est l'opération inverse."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-2\\leq x&lt;5}\\)<\/span> (N01 : intervalles et inégalités)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(3x=12\\)<\/span>. Q5 : on divise par l'effectif des filles, pas par le total. Q6 : <span class=\"arithmatex\">\\(96\\div1{,}2\\)<\/span>."
   },
   {
    "id": "N03-A4",
    "serie": "A",
-   "theme": "Réduire, développer et factoriser",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Factoriser <span class=\"arithmatex\">\\(6x+18\\)<\/span>.",
+   "enonce": "Calculer <span class=\"arithmatex\">\\(7^2-3\\times5\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(6x+18=\\boxed{6(x+3)}\\)<\/span>.",
-   "methode": "Développer revient à supprimer des parenthèses par distributivité ; factoriser est l'opération inverse."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{34}\\)<\/span> (priorités)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(3x=12\\)<\/span>. Q5 : on divise par l'effectif des filles, pas par le total. Q6 : <span class=\"arithmatex\">\\(96\\div1{,}2\\)<\/span>."
   },
   {
    "id": "N03-A5",
    "serie": "A",
-   "theme": "Réduire, développer et factoriser",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Développer puis réduire <span class=\"arithmatex\">\\(3(2x-1)-x\\)<\/span>.",
+   "enonce": "Parmi <span class=\"arithmatex\">\\(40\\)<\/span> filles, <span class=\"arithmatex\">\\(10\\)<\/span> font du sport. Donner la fréquence des sportives parmi les filles.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(3(2x-1)-x=\\)<\/span><wbr><span class=\"arithmatex\">\\(6x-3-x=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{5x-3}\\)<\/span>.",
-   "methode": "Développer revient à supprimer des parenthèses par distributivité ; factoriser est l'opération inverse."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\dfrac14=25\\,\\%}\\)<\/span> (fréquence conditionnelle)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(3x=12\\)<\/span>. Q5 : on divise par l'effectif des filles, pas par le total. Q6 : <span class=\"arithmatex\">\\(96\\div1{,}2\\)<\/span>."
   },
   {
    "id": "N03-A6",
    "serie": "A",
-   "theme": "Réduire, développer et factoriser",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Calculer <span class=\"arithmatex\">\\(A=2x^2-3\\)<\/span> pour <span class=\"arithmatex\">\\(x=-2\\)<\/span>.",
+   "enonce": "Après une hausse de <span class=\"arithmatex\">\\(20\\,\\%\\)<\/span>, un prix est <span class=\"arithmatex\">\\(96\\)<\/span> €. Calculer le prix initial.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(2(-2)^2-3=8-3=\\boxed{5}\\)<\/span>.",
-   "methode": "Développer revient à supprimer des parenthèses par distributivité ; factoriser est l'opération inverse."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{80}\\)<\/span> € (retrouver une valeur initiale)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(3x=12\\)<\/span>. Q5 : on divise par l'effectif des filles, pas par le total. Q6 : <span class=\"arithmatex\">\\(96\\div1{,}2\\)<\/span>."
   },
   {
    "id": "N03-B1",

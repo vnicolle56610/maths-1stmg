@@ -13,40 +13,37 @@ description: "24 questions d'automatismes de Première STMG (fonctions : registr
 [📖 Revoir la notion](../notions/N04-fonctions-registres-lectures.md){ .md-button }
 </div>
 
-## Série A — Formule, image et antécédent
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Utiliser la notation fonctionnelle avec précision.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
+<div class="auto-figure"><img src="../figures/N04-fonctions-registres-lectures-56d530017f.svg" alt="Figure de la série A" width="362"></div>
+
 <ol class="auto-questions">
-<li value="1">Soit <span class="arithmatex">\(f(x)=2x+3\)</span>. Calculer <span class="arithmatex">\(f(4)\)</span>.</li>
-<li value="2">Soit <span class="arithmatex">\(f(x)=2x+3\)</span>. Déterminer l'antécédent de <span class="arithmatex">\(9\)</span>.</li>
-<li value="3">Soit <span class="arithmatex">\(g(x)=x^2-4\)</span>. Calculer <span class="arithmatex">\(g(-2)\)</span>.</li>
-<li value="4">Compléter : si <span class="arithmatex">\(h(5)=12\)</span>, alors <span class="arithmatex">\(12\)</span> est l'… de <span class="arithmatex">\(5\)</span>.</li>
-<li value="5">Compléter : si <span class="arithmatex">\(h(5)=12\)</span>, alors <span class="arithmatex">\(5\)</span> est un … de <span class="arithmatex">\(12\)</span>.</li>
-<li value="6">Le coût de <span class="arithmatex">\(q\)</span> articles est <span class="arithmatex">\(C(q)=12q+150\)</span>. Calculer <span class="arithmatex">\(C(10)\)</span>.</li>
+<li value="1">Calculer <span class="arithmatex">\(2x^2-3x\)</span> pour <span class="arithmatex">\(x=-2\)</span>.</li>
+<li value="2">Donner les coordonnées du milieu de <span class="arithmatex">\([AB]\)</span>, <span class="arithmatex">\(A(-2\,;\,1)\)</span> et <span class="arithmatex">\(B(4\,;\,5)\)</span>.</li>
+<li value="3"><span class="arithmatex">\(18\)</span> élèves sur <span class="arithmatex">\(24\)</span> : quel pourcentage ?</li>
+<li value="4">Après une hausse de <span class="arithmatex">\(25\,\%\)</span>, quelle baisse ramène à la valeur initiale ?</li>
+<li value="5">Résoudre <span class="arithmatex">\((x-2)(x+5)=0\)</span>.</li>
+<li value="6">Figure 1 : résoudre graphiquement <span class="arithmatex">\(f(x)\leq3\)</span> sur <span class="arithmatex">\([0\,;\,6]\)</span>.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Pour une image, remplacer <span class="arithmatex">\(x\)</span>.</li><li>Pour un antécédent, résoudre une équation.</li><li>Respecter le vocabulaire.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Une image est une valeur obtenue ; un antécédent est une valeur de départ.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(f(4)=\)</span><wbr><span class="arithmatex">\(2\times4+3=\)</span><wbr><span class="arithmatex">\(\boxed{11}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(2x+3=9\Longleftrightarrow\)</span><wbr><span class="arithmatex">\( x=3\)</span> : antécédent <span class="arithmatex">\(\boxed{3}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(g(-2)=(-2)^2-4=\boxed{0}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(12\)</span> est l'<strong class="auto-resultat">image</strong> de <span class="arithmatex">\(5\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(5\)</span> est un <strong class="auto-resultat">antécédent</strong> de <span class="arithmatex">\(12\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(C(10)=\)</span><wbr><span class="arithmatex">\(12\times10+150=\)</span><wbr><span class="arithmatex">\(\boxed{270}\)</span> €.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{14}\)</span> (N03 : calcul d'une expression)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{(1\,;\,3)}\)</span> (Seconde : repère)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{75\,\%}\)</span> (N01 : proportion)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{20\,\%}\)</span> (N02 : évolution réciproque)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{2}\)</span> et <span class="arithmatex">\(\boxed{-5}\)</span> (produit nul)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{[0\,;\,2]}\)</span> (lecture graphique)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Calculer <span class="arithmatex">\(f(a)\)</span> signifie remplacer chaque <span class="arithmatex">\(x\)</span> par <span class="arithmatex">\(a\)</span>. Chercher un antécédent signifie résoudre <span class="arithmatex">\(f(x)=k\)</span>.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Toujours distinguer la fonction <span class="arithmatex">\(f\)</span>, sa courbe <span class="arithmatex">\(\mathcal C_f\)</span>, l'image et l'antécédent.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(2\times4+6\)</span>. Q4 : <span class="arithmatex">\(1{,}25\times c=1\)</span>, donc <span class="arithmatex">\(c=0{,}8\)</span>. Q6 : la courbe est sous la droite <span class="arithmatex">\(y=3\)</span> pour <span class="arithmatex">\(x\leq2\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q1 : <span class="arithmatex">\((-2)^2=+4\)</span>. Q4 : la baisse n'est pas de <span class="arithmatex">\(25\,\%\)</span>. Q5 : <span class="arithmatex">\(x+5=0\)</span> donne <span class="arithmatex">\(x=-5\)</span>.</div>
 
 ## Série B — Lectures graphiques
 
@@ -56,7 +53,7 @@ description: "24 questions d'automatismes de Première STMG (fonctions : registr
 **Consigne.** Lire graphiquement. Les réponses exactes sont visibles sur la courbe.
 </div>
 
-<div class="auto-figure"><img src="../figures/N04-fonctions-registres-lectures-0488a68c32.svg" alt="Figure de la série B" width="371"></div>
+<div class="auto-figure"><img src="../figures/N04-fonctions-registres-lectures-42acca29b1.svg" alt="Figure de la série B" width="371"></div>
 
 <ol class="auto-questions">
 <li value="1">Lire <span class="arithmatex">\(f(-4)\)</span>.</li>
@@ -74,7 +71,7 @@ description: "24 questions d'automatismes de Première STMG (fonctions : registr
 
 ??? success "Corrigé de la série B"
 
-    <div class="auto-figure"><img src="../figures/N04-fonctions-registres-lectures-0488a68c32.svg" alt="Figure de la série B" width="371"></div>
+    <div class="auto-figure"><img src="../figures/N04-fonctions-registres-lectures-42acca29b1.svg" alt="Figure de la série B" width="371"></div>
     <ol class="auto-corrige">
     <li value="1"><span class="arithmatex">\(f(-4)=\boxed{-2}\)</span>.</li>
     <li value="2"><span class="arithmatex">\(f(0)=\boxed{2}\)</span>.</li>

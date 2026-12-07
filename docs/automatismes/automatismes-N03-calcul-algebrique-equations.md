@@ -13,40 +13,39 @@ description: "24 questions d'automatismes de Première STMG (calcul algébrique,
 [📖 Revoir la notion](../notions/N03-calcul-algebrique-equations.md){ .md-button }
 </div>
 
-## Série A — Réduire, développer et factoriser
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Effectuer les transformations demandées et donner une expression simplifiée.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Réduire <span class="arithmatex">\(3x+5x\)</span>.</li>
-<li value="2">Développer <span class="arithmatex">\(4(x+3)\)</span>.</li>
-<li value="3">Réduire <span class="arithmatex">\(5x-2+3x+7\)</span>.</li>
-<li value="4">Factoriser <span class="arithmatex">\(6x+18\)</span>.</li>
-<li value="5">Développer puis réduire <span class="arithmatex">\(3(2x-1)-x\)</span>.</li>
-<li value="6">Calculer <span class="arithmatex">\(A=2x^2-3\)</span> pour <span class="arithmatex">\(x=-2\)</span>.</li>
+<li value="1">Développer et réduire <span class="arithmatex">\(3(x+4)-2x\)</span>.</li>
+<li value="2">Résoudre <span class="arithmatex">\(5x-3=2x+9\)</span>.</li>
+<li value="3">Traduire <span class="arithmatex">\(x\in[-2\,;\,5[\)</span> par des inégalités.</li>
+<li value="4">Calculer <span class="arithmatex">\(7^2-3\times5\)</span>.</li>
+<li value="5">Parmi <span class="arithmatex">\(40\)</span> filles, <span class="arithmatex">\(10\)</span> font du sport. Donner la fréquence des sportives parmi les filles.</li>
+<li value="6">Après une hausse de <span class="arithmatex">\(20\,\%\)</span>, un prix est <span class="arithmatex">\(96\)</span> €. Calculer le prix initial.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Regrouper seulement les termes semblables.</li><li>Distribuer le facteur à chaque terme.</li><li>Pour factoriser, chercher un facteur commun.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Dans <span class="arithmatex">\(2x^2\)</span>, le carré porte sur <span class="arithmatex">\(x\)</span>, pas sur le coefficient <span class="arithmatex">\(2\)</span>.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes et nature de la réponse.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(3x+5x=\boxed{8x}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(4(x+3)=\boxed{4x+12}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(5x-2+3x+7=\boxed{8x+5}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(6x+18=\boxed{6(x+3)}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(3(2x-1)-x=\)</span><wbr><span class="arithmatex">\(6x-3-x=\)</span><wbr><span class="arithmatex">\(\boxed{5x-3}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(2(-2)^2-3=8-3=\boxed{5}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{x+12}\)</span> (Seconde : développer)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{x=4}\)</span> (Seconde : équation du 1er degré)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{-2\leq x&lt;5}\)</span> (N01 : intervalles et inégalités)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{34}\)</span> (priorités)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{\dfrac14=25\,\%}\)</span> (fréquence conditionnelle)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{80}\)</span> € (retrouver une valeur initiale)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Développer revient à supprimer des parenthèses par distributivité ; factoriser est l'opération inverse.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Pour remplacer <span class="arithmatex">\(x\)</span> par un nombre négatif, conserver les parenthèses.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q2 : <span class="arithmatex">\(3x=12\)</span>. Q5 : on divise par l'effectif des filles, pas par le total. Q6 : <span class="arithmatex">\(96\div1{,}2\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : crochet fermé en <span class="arithmatex">\(-2\)</span>, ouvert en <span class="arithmatex">\(5\)</span>. Q6 : <span class="arithmatex">\(96\div1{,}2\)</span>, pas <span class="arithmatex">\(96\times0{,}8\)</span>.</div>
 
 ## Série B — Équations et produit nul
 
