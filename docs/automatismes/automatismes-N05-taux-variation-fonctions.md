@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Première STMG – Taux de variation et fonctions monotones : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Première STMG (taux de variation et fonctions monotones), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Première STMG – Taux de variation et fonctions monotones : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Première STMG (taux de variation et fonctions monotones), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N05 — Taux de variation et fonctions monotones
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Première STMG (taux de variation e
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N05-taux-variation-fonctions.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N05-taux-variation-fonctions.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N05_TAUX_VARIATION_FONCTIONS_MONOTONES.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N05-taux-variation-fonctions.md){ .md-button }
 </div>

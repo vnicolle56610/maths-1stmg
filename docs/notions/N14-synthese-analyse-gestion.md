@@ -35,7 +35,7 @@ Cette synthèse rassemble les outils d’analyse utiles dans des situations de g
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N14 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N14-synthese-analyse-gestion.md)
+- ⚡ [Automatismes N14 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N14-synthese-analyse-gestion.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Points essentiels à maîtriser

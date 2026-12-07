@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Première STMG – Variables aléatoires, espérance et simulation : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Première STMG (variables aléatoires, espérance et simulation), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Première STMG – Variables aléatoires, espérance et simulation : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Première STMG (variables aléatoires, espérance et simulation), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N19 — Variables aléatoires, espérance et simulation
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Première STMG (variables aléatoir
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N19-variables-aleatoires-esperance.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N19-variables-aleatoires-esperance.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N19_VARIABLES_ALEATOIRES_ESPERANCE_SIMULATION.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N19-variables-aleatoires-esperance.md){ .md-button }
 </div>

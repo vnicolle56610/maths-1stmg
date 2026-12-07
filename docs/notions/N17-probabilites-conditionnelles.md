@@ -34,7 +34,7 @@ Les probabilités conditionnelles servent à tenir compte d’une information d�
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N17 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N17-probabilites-conditionnelles.md)
+- ⚡ [Automatismes N17 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N17-probabilites-conditionnelles.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

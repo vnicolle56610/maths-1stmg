@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Première STMG – Ajustement affine, interpolation et extrapolation (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Première STMG (ajustement affine, interpolation et extrapolation) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Première STMG – Ajustement affine, interpolation et extrapolation : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Première STMG (ajustement affine, interpolation et extrapolation) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Ajustement affine, interpolation et extrapolation
+# Entraînement interactif — Ajustement affine, interpolation et extrapolation
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -339,4 +339,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N16-ajustement-affine/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N16-ajustement-affine/">en lecture</a>.</noscript>

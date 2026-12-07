@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Première STMG – Synthèse d’analyse et problèmes de gestion (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Première STMG (synthèse d’analyse et problèmes de gestion) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Première STMG – Synthèse d’analyse et problèmes de gestion : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Première STMG (synthèse d’analyse et problèmes de gestion) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Synthèse d’analyse et problèmes de gestion
+# Entraînement interactif — Synthèse d’analyse et problèmes de gestion
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -343,4 +343,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N14-synthese-analyse-gestion/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N14-synthese-analyse-gestion/">en lecture</a>.</noscript>

@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Première STMG – Synthèse annuelle et préparation à l’épreuve anticipée (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Première STMG (synthèse annuelle et préparation à l’épreuve anticipée) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Première STMG – Synthèse annuelle et préparation à l’épreuve anticipée : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Première STMG (synthèse annuelle et préparation à l’épreuve anticipée) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Synthèse annuelle et préparation à l’épreuve anticipée
+# Entraînement interactif — Synthèse annuelle et préparation à l’épreuve anticipée
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -348,4 +348,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N20-synthese-annuelle-epreuve/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N20-synthese-annuelle-epreuve/">en lecture</a>.</noscript>

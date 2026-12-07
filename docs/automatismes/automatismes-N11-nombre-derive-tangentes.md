@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Première STMG – Nombre dérivé : sécantes, tangentes, interprétation : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Première STMG (nombre dérivé : sécantes, tangentes, interprétation), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Première STMG – Nombre dérivé : sécantes, tangentes, interprétation : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Première STMG (nombre dérivé : sécantes, tangentes, interprétation), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N11 — Nombre dérivé : sécantes, tangentes, interprétation
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Première STMG (nombre dérivé : s
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N11-nombre-derive-tangentes.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N11-nombre-derive-tangentes.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N11_NOMBRE_DERIVE_SECANTES_TANGENTES_INTERPRETATION.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N11-nombre-derive-tangentes.md){ .md-button }
 </div>

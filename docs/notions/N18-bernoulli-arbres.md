@@ -35,7 +35,7 @@ Une épreuve de Bernoulli n’a que deux issues : succès ou échec. Les ressour
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N18 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N18-bernoulli-arbres.md)
+- ⚡ [Automatismes N18 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N18-bernoulli-arbres.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

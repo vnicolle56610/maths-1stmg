@@ -34,7 +34,7 @@ La forme factorisée rend visibles les racines d’une expression du second degr
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N07 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N07-second-degre-factorise.md)
+- ⚡ [Automatismes N07 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N07-second-degre-factorise.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

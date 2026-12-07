@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Première STMG – Fonction dérivée et polynômes de degré au plus 3 : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Première STMG (fonction dérivée et polynômes de degré au plus 3), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Première STMG – Fonction dérivée et polynômes de degré au plus 3 : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Première STMG (fonction dérivée et polynômes de degré au plus 3), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N12 — Fonction dérivée et polynômes de degré au plus 3
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Première STMG (fonction dérivée 
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N12-fonction-derivee-polynomes.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N12-fonction-derivee-polynomes.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N12_FONCTION_DERIVEE_POLYNOMES_DEGRE_3.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N12-fonction-derivee-polynomes.md){ .md-button }
 </div>

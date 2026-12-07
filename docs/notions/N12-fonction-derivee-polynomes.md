@@ -35,7 +35,7 @@ La fonction dérivée donne une méthode de calcul pour étudier les variations.
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N12 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N12-fonction-derivee-polynomes.md)
+- ⚡ [Automatismes N12 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N12-fonction-derivee-polynomes.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

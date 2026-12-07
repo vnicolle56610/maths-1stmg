@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Première STMG – Statistiques à deux variables : nuages et point moyen : exercices et QCM corrigés"
-description: "23 questions d'automatismes de Première STMG (statistiques à deux variables : nuages et point moyen), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Première STMG – Statistiques à deux variables : nuages et point moyen : exercices corrigés et entraînement interactif"
+description: "23 questions d'automatismes de Première STMG (statistiques à deux variables : nuages et point moyen), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N15 — Statistiques à deux variables : nuages et point moyen
@@ -8,7 +8,7 @@ description: "23 questions d'automatismes de Première STMG (statistiques à deu
 23 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N15-statistiques-deux-variables.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N15-statistiques-deux-variables.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N15_STATISTIQUES_DEUX_VARIABLES_NUAGE_POINT_MOYEN.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N15-statistiques-deux-variables.md){ .md-button }
 </div>

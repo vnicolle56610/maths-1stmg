@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Première STMG – Variations et extremums par dérivation : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Première STMG (variations et extremums par dérivation), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Première STMG – Variations et extremums par dérivation : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Première STMG (variations et extremums par dérivation), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N13 — Variations et extremums par dérivation
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Première STMG (variations et extre
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N13-variations-extremums.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N13-variations-extremums.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N13_VARIATIONS_EXTREMUMS_DERIVATION.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N13-variations-extremums.md){ .md-button }
 </div>

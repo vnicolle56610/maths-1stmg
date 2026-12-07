@@ -34,7 +34,7 @@ L’ajustement affine propose une droite pour résumer une tendance statistique.
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N16 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N16-ajustement-affine.md)
+- ⚡ [Automatismes N16 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N16-ajustement-affine.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

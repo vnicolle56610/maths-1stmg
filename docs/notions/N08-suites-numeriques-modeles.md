@@ -34,7 +34,7 @@ Une suite numérique décrit une grandeur observée par étapes, souvent année 
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N08 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N08-suites-numeriques-modeles.md)
+- ⚡ [Automatismes N08 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N08-suites-numeriques-modeles.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

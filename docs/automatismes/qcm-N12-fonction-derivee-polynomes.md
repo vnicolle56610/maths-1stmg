@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Première STMG – Fonction dérivée et polynômes de degré au plus 3 (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Première STMG (fonction dérivée et polynômes de degré au plus 3) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Première STMG – Fonction dérivée et polynômes de degré au plus 3 : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Première STMG (fonction dérivée et polynômes de degré au plus 3) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Fonction dérivée et polynômes de degré au plus 3
+# Entraînement interactif — Fonction dérivée et polynômes de degré au plus 3
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -344,4 +344,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N12-fonction-derivee-polynomes/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N12-fonction-derivee-polynomes/">en lecture</a>.</noscript>

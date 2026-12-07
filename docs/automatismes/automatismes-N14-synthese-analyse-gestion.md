@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Première STMG – Synthèse d’analyse et problèmes de gestion : exercices et QCM corrigés"
-description: "23 questions d'automatismes de Première STMG (synthèse d’analyse et problèmes de gestion), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Première STMG – Synthèse d’analyse et problèmes de gestion : exercices corrigés et entraînement interactif"
+description: "23 questions d'automatismes de Première STMG (synthèse d’analyse et problèmes de gestion), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N14 — Synthèse d’analyse et problèmes de gestion
@@ -8,7 +8,7 @@ description: "23 questions d'automatismes de Première STMG (synthèse d’analy
 23 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N14-synthese-analyse-gestion.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N14-synthese-analyse-gestion.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N14_SYNTHESE_ANALYSE_PROBLEMES_GESTION.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N14-synthese-analyse-gestion.md){ .md-button }
 </div>

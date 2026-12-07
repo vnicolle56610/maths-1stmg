@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Première STMG – Calcul algébrique, équations et signes : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Première STMG (calcul algébrique, équations et signes), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Première STMG – Calcul algébrique, équations et signes : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Première STMG (calcul algébrique, équations et signes), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N03 — Calcul algébrique, équations et signes
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Première STMG (calcul algébrique,
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N03-calcul-algebrique-equations.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N03-calcul-algebrique-equations.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N03_CALCUL_ALGEBRIQUE_EQUATIONS_SIGNES.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N03-calcul-algebrique-equations.md){ .md-button }
 </div>

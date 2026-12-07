@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Première STMG – Nombre dérivé : sécantes, tangentes, interprétation (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Première STMG (nombre dérivé : sécantes, tangentes, interprétation) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Première STMG – Nombre dérivé : sécantes, tangentes, interprétation : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Première STMG (nombre dérivé : sécantes, tangentes, interprétation) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Nombre dérivé : sécantes, tangentes, interprétation
+# Entraînement interactif — Nombre dérivé : sécantes, tangentes, interprétation
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -344,4 +344,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N11-nombre-derive-tangentes/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N11-nombre-derive-tangentes/">en lecture</a>.</noscript>

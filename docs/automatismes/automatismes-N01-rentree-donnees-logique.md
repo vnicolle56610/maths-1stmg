@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Première STMG – Rentrée, données, logique et automatismes : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Première STMG (rentrée, données, logique et automatismes), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Première STMG – Rentrée, données, logique et automatismes : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Première STMG (rentrée, données, logique et automatismes), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N01 — Rentrée, données, logique et automatismes
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Première STMG (rentrée, données,
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N01-rentree-donnees-logique.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N01-rentree-donnees-logique.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N01_RENTREE_DONNEES_LOGIQUE.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N01-rentree-donnees-logique.md){ .md-button }
 </div>

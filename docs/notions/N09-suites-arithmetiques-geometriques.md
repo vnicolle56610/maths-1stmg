@@ -35,7 +35,7 @@ Les suites arithmétiques et géométriques modélisent deux types d’évolutio
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N09 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N09-suites-arithmetiques-geometriques.md)
+- ⚡ [Automatismes N09 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N09-suites-arithmetiques-geometriques.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

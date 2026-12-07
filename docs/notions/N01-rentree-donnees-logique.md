@@ -30,7 +30,7 @@ Le début d’année sert à installer les routines de travail et à repérer le
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N01 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N01-rentree-donnees-logique.md)
+- ⚡ [Automatismes N01 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N01-rentree-donnees-logique.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 <!-- PARCOURS-GUIDE:START -->

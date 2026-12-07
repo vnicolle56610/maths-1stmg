@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Première STMG – Fonctions : registres et lectures graphiques : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Première STMG (fonctions : registres et lectures graphiques), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Première STMG – Fonctions : registres et lectures graphiques : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Première STMG (fonctions : registres et lectures graphiques), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N04 — Fonctions : registres et lectures graphiques
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Première STMG (fonctions : registr
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N04-fonctions-registres-lectures.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N04-fonctions-registres-lectures.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N04_FONCTIONS_REGISTRES_LECTURES_GRAPHIQUES.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N04-fonctions-registres-lectures.md){ .md-button }
 </div>

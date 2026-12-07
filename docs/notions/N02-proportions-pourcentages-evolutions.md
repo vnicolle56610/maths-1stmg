@@ -36,7 +36,7 @@ Un pourcentage permet de comparer des parts, mesurer une évolution et interpré
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N02 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N02-proportions-pourcentages-evolutions.md)
+- ⚡ [Automatismes N02 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N02-proportions-pourcentages-evolutions.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 <!-- PARCOURS-GUIDE:START -->

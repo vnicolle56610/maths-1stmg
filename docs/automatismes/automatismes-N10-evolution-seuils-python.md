@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Première STMG – Modèles d’évolution, seuils, tableur et Python : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Première STMG (modèles d’évolution, seuils, tableur et Python), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Première STMG – Modèles d’évolution, seuils, tableur et Python : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Première STMG (modèles d’évolution, seuils, tableur et Python), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N10 — Modèles d’évolution, seuils, tableur et Python
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Première STMG (modèles d’évolu
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N10-evolution-seuils-python.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N10-evolution-seuils-python.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N10_MODELES_EVOLUTION_SEUILS_TABLEUR_PYTHON.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N10-evolution-seuils-python.md){ .md-button }
 </div>

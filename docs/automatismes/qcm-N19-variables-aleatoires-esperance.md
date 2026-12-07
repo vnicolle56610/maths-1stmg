@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Première STMG – Variables aléatoires, espérance et simulation (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Première STMG (variables aléatoires, espérance et simulation) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Première STMG – Variables aléatoires, espérance et simulation : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Première STMG (variables aléatoires, espérance et simulation) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Variables aléatoires, espérance et simulation
+# Entraînement interactif — Variables aléatoires, espérance et simulation
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -367,4 +367,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N19-variables-aleatoires-esperance/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N19-variables-aleatoires-esperance/">en lecture</a>.</noscript>

@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Première STMG – Proportions, pourcentages et taux d’évolution : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Première STMG (proportions, pourcentages et taux d’évolution), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Première STMG – Proportions, pourcentages et taux d’évolution : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Première STMG (proportions, pourcentages et taux d’évolution), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N02 — Proportions, pourcentages et taux d’évolution
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Première STMG (proportions, pource
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N02-proportions-pourcentages-evolutions.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N02-proportions-pourcentages-evolutions.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N02_PROPORTIONS_POURCENTAGES_EVOLUTIONS.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N02-proportions-pourcentages-evolutions.md){ .md-button }
 </div>

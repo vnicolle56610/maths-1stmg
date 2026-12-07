@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Première STMG – Ajustement affine, interpolation et extrapolation : exercices et QCM corrigés"
-description: "23 questions d'automatismes de Première STMG (ajustement affine, interpolation et extrapolation), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Première STMG – Ajustement affine, interpolation et extrapolation : exercices corrigés et entraînement interactif"
+description: "23 questions d'automatismes de Première STMG (ajustement affine, interpolation et extrapolation), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N16 — Ajustement affine, interpolation et extrapolation
@@ -8,7 +8,7 @@ description: "23 questions d'automatismes de Première STMG (ajustement affine, 
 23 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N16-ajustement-affine.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N16-ajustement-affine.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N16_AJUSTEMENT_AFFINE_INTERPOLATION_EXTRAPOLATION.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N16-ajustement-affine.md){ .md-button }
 </div>

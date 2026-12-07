@@ -35,7 +35,7 @@ Le calcul algébrique permet de transformer des expressions et de résoudre des 
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N03 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N03-calcul-algebrique-equations.md)
+- ⚡ [Automatismes N03 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N03-calcul-algebrique-equations.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 <!-- PARCOURS-GUIDE:START -->

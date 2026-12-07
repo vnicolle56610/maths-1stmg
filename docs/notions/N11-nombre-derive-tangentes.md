@@ -35,7 +35,7 @@ Le nombre dérivé apparaît comme une pente limite : on part des sécantes pour
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N11 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N11-nombre-derive-tangentes.md)
+- ⚡ [Automatismes N11 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N11-nombre-derive-tangentes.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

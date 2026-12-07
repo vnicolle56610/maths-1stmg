@@ -34,7 +34,7 @@ Une série statistique à deux variables met en relation deux grandeurs observé
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N15 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N15-statistiques-deux-variables.md)
+- ⚡ [Automatismes N15 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N15-statistiques-deux-variables.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

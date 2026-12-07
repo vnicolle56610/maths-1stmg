@@ -34,7 +34,7 @@ Le signe de la dérivée permet d’organiser l’étude des variations d’une 
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N13 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N13-variations-extremums.md)
+- ⚡ [Automatismes N13 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N13-variations-extremums.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

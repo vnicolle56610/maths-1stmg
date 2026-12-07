@@ -35,7 +35,7 @@ Les modèles d’évolution servent à prévoir quand une quantité franchit un 
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N10 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N10-evolution-seuils-python.md)
+- ⚡ [Automatismes N10 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N10-evolution-seuils-python.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

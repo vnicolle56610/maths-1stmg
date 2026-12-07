@@ -38,7 +38,7 @@ Une fonction décrit la dépendance entre deux grandeurs. Les ressources font pa
 <!-- AUTO-EVAL:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N04 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N04-fonctions-registres-lectures.md)
+- ⚡ [Automatismes N04 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N04-fonctions-registres-lectures.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 <!-- PARCOURS-GUIDE:START -->

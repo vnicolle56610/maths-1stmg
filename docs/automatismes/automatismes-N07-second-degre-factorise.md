@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Première STMG – Second degré factorisé : racines, signe et problèmes : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Première STMG (second degré factorisé : racines, signe et problèmes), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Première STMG – Second degré factorisé : racines, signe et problèmes : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Première STMG (second degré factorisé : racines, signe et problèmes), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N07 — Second degré factorisé : racines, signe et problèmes
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Première STMG (second degré facto
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N07-second-degre-factorise.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N07-second-degre-factorise.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N07_SECOND_DEGRE_FACTORISE_RACINES_SIGNE_PROBLEMES.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N07-second-degre-factorise.md){ .md-button }
 </div>

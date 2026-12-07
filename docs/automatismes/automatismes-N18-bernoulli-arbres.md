@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Première STMG – Épreuves indépendantes de Bernoulli et arbres : exercices et QCM corrigés"
-description: "23 questions d'automatismes de Première STMG (épreuves indépendantes de Bernoulli et arbres), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Première STMG – Épreuves indépendantes de Bernoulli et arbres : exercices corrigés et entraînement interactif"
+description: "23 questions d'automatismes de Première STMG (épreuves indépendantes de Bernoulli et arbres), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N18 — Épreuves indépendantes de Bernoulli et arbres
@@ -8,7 +8,7 @@ description: "23 questions d'automatismes de Première STMG (épreuves indépend
 23 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N18-bernoulli-arbres.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N18-bernoulli-arbres.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N18_EPREUVES_INDEPENDANTES_BERNOULLI_ARBRES.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N18-bernoulli-arbres.md){ .md-button }
 </div>

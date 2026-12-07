@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Première STMG – Statistiques à deux variables : nuages et point moyen (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Première STMG (statistiques à deux variables : nuages et point moyen) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Première STMG – Statistiques à deux variables : nuages et point moyen : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Première STMG (statistiques à deux variables : nuages et point moyen) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Statistiques à deux variables : nuages et point moyen
+# Entraînement interactif — Statistiques à deux variables : nuages et point moyen
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -337,4 +337,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N15-statistiques-deux-variables/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N15-statistiques-deux-variables/">en lecture</a>.</noscript>

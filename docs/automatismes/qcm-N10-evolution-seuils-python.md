@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Première STMG – Modèles d’évolution, seuils, tableur et Python (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Première STMG (modèles d’évolution, seuils, tableur et Python) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Première STMG – Modèles d’évolution, seuils, tableur et Python : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Première STMG (modèles d’évolution, seuils, tableur et Python) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Modèles d’évolution, seuils, tableur et Python
+# Entraînement interactif — Modèles d’évolution, seuils, tableur et Python
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -344,4 +344,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N10-evolution-seuils-python/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N10-evolution-seuils-python/">en lecture</a>.</noscript>

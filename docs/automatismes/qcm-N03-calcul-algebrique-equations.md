@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Première STMG – Calcul algébrique, équations et signes (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Première STMG (calcul algébrique, équations et signes) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Première STMG – Calcul algébrique, équations et signes : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Première STMG (calcul algébrique, équations et signes) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Calcul algébrique, équations et signes
+# Entraînement interactif — Calcul algébrique, équations et signes
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -344,4 +344,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N03-calcul-algebrique-equations/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N03-calcul-algebrique-equations/">en lecture</a>.</noscript>

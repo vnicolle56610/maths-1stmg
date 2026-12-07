@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Première STMG – Épreuves indépendantes de Bernoulli et arbres (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Première STMG (épreuves indépendantes de Bernoulli et arbres) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Première STMG – Épreuves indépendantes de Bernoulli et arbres : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Première STMG (épreuves indépendantes de Bernoulli et arbres) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Épreuves indépendantes de Bernoulli et arbres
+# Entraînement interactif — Épreuves indépendantes de Bernoulli et arbres
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -353,4 +353,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N18-bernoulli-arbres/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N18-bernoulli-arbres/">en lecture</a>.</noscript>

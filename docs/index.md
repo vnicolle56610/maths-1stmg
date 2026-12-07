@@ -34,10 +34,10 @@ hide:
   <div class="maths-news-box">
     <h3>🆕 Nouveautés</h3>
     <ul class="maths-news-list">
+      <li><span class="maths-news-date">07/12</span><span><strong>Automatismes conformes à l&#x27;épreuve anticipée de juin 2027</strong> : selon les dernières directives (note de service du 17 septembre 2026), la série D de chaque notion (N01 à N20) se fait désormais en réponses courtes, sans QCM ni calculatrice, seul le résultat comptant — <a href="automatismes/">S&#x27;entraîner en ligne</a></span></li>
       <li><span class="maths-news-date">03/12</span><span><strong>Après le DS1</strong> : sujets, corrigés et remédiation — <a href="preparer-evaluation/">Préparer une évaluation</a></span></li>
       <li><span class="maths-news-date">02/12</span><span><strong>Devoir blanc MT3</strong> — <a href="preparer-evaluation/">Préparer une évaluation</a></span></li>
       <li><span class="maths-news-date">20/11</span><span><strong>Parcours guidés</strong> : <a href="notions/N04-fonctions-registres-lectures/#parcours-guide">N04</a> · <a href="notions/N05-taux-variation-fonctions/#parcours-guide">N05</a></span></li>
-      <li><span class="maths-news-date">19/11</span><span><strong>Corrigé du devoir blanc DS1</strong> — <a href="preparer-evaluation/">Préparer une évaluation</a></span></li>
     </ul>
   </div>
   <div class="maths-news-box maths-news-box--revise">

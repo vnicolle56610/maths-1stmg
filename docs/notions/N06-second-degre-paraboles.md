@@ -34,7 +34,7 @@ Une fonction du second degré se reconnaît souvent à sa parabole. Les ressourc
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N06 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N06-second-degre-paraboles.md)
+- ⚡ [Automatismes N06 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N06-second-degre-paraboles.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

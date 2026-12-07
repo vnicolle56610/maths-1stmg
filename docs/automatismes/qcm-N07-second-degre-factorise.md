@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Première STMG – Second degré factorisé : racines, signe et problèmes (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Première STMG (second degré factorisé : racines, signe et problèmes) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Première STMG – Second degré factorisé : racines, signe et problèmes : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Première STMG (second degré factorisé : racines, signe et problèmes) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Second degré factorisé : racines, signe et problèmes
+# Entraînement interactif — Second degré factorisé : racines, signe et problèmes
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -348,4 +348,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N07-second-degre-factorise/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N07-second-degre-factorise/">en lecture</a>.</noscript>

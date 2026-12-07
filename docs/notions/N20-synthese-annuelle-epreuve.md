@@ -29,7 +29,7 @@ La synthèse annuelle organise les révisions autour des automatismes et du form
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N20 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N20-synthese-annuelle-epreuve.md)
+- ⚡ [Automatismes N20 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N20-synthese-annuelle-epreuve.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Points essentiels à maîtriser

@@ -34,7 +34,7 @@ Une variable aléatoire associe une valeur numérique aux issues d’une expéri
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N19 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N19-variables-aleatoires-esperance.md)
+- ⚡ [Automatismes N19 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N19-variables-aleatoires-esperance.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles
