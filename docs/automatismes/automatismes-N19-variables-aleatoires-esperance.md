@@ -13,40 +13,37 @@ description: "24 questions d'automatismes de Première STMG (variables aléatoir
 [📖 Revoir la notion](../notions/N19-variables-aleatoires-esperance.md){ .md-button }
 </div>
 
-## Série A — N19 - Variables aléatoires, espérance et simulation
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Compléter une loi de probabilité et calculer une espérance simple.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
+<div class="auto-figure"><img src="../figures/N19-variables-aleatoires-esperance-cc80fe116a.svg" alt="Figure de la série A" width="373"></div>
+
 <ol class="auto-questions">
-<li value="1">Une variable <span class="arithmatex">\(X\)</span> prend les valeurs <span class="arithmatex">\(0\)</span> ; <span class="arithmatex">\(10\)</span> ; <span class="arithmatex">\(20\)</span> avec probabilités <span class="arithmatex">\(0{,}2\)</span> ; <span class="arithmatex">\(0{,}5\)</span> ; <span class="arithmatex">\(0{,}3\)</span>. Vérifier que c'est une loi.</li>
-<li value="2">Calculer <span class="arithmatex">\(P(X\geqslant 10)\)</span>.</li>
-<li value="3">Calculer <span class="arithmatex">\(P(X=0)\)</span>.</li>
-<li value="4">Calculer l'espérance <span class="arithmatex">\(E(X)\)</span>.</li>
-<li value="5">Un jeu coûte <span class="arithmatex">\(8\)</span> euros et le gain moyen brut vaut <span class="arithmatex">\(11\)</span> euros. Quel est le gain moyen net ?</li>
-<li value="6">Dire en une phrase ce que signifie <span class="arithmatex">\(E(X)=11\)</span> dans ce contexte.</li>
+<li value="1"><span class="arithmatex">\(P(A)=0{,}3\)</span>, <span class="arithmatex">\(P_A(B)=0{,}6\)</span> et <span class="arithmatex">\(P_{\overline A}(B)=0{,}2\)</span>. Calculer <span class="arithmatex">\(P(B)\)</span>.</li>
+<li value="2">Notes <span class="arithmatex">\(12\)</span> (coefficient <span class="arithmatex">\(3\)</span>) et <span class="arithmatex">\(8\)</span> (coefficient <span class="arithmatex">\(2\)</span>) : moyenne pondérée ?</li>
+<li value="3">Résoudre <span class="arithmatex">\(3x-7=5x+1\)</span>.</li>
+<li value="4">Figure 1 : donner l'image de <span class="arithmatex">\(1\)</span> et les antécédents de <span class="arithmatex">\(4\)</span>.</li>
+<li value="5">Tableau : un client abonné est choisi ; probabilité qu'il soit satisfait ?</li>
+<li value="6">Hausse de <span class="arithmatex">\(50\,\%\)</span> puis baisse de <span class="arithmatex">\(50\,\%\)</span> : taux global ?</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Une loi a des probabilités positives.</li><li>La somme des probabilités vaut <span class="arithmatex">\(1\)</span>.</li><li>Espérance : moyenne attendue sur beaucoup d'essais.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Ne pas confondre la valeur prise par <span class="arithmatex">\(X\)</span> et sa probabilité.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(0{,}2+0{,}5+0{,}3=1\)</span>, donc c'est une loi : <strong class="auto-resultat">oui</strong>.</li>
-    <li value="2"><span class="arithmatex">\(P(X\geqslant 10)=\)</span><wbr><span class="arithmatex">\(0{,}5+0{,}3=\)</span><wbr><span class="arithmatex">\(\boxed{0{,}8}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(P(X=0)=\boxed{0{,}2}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(E(X)=\)</span><wbr><span class="arithmatex">\(0\times0{,}2+10\times0{,}5+20\times0{,}3=\)</span><wbr><span class="arithmatex">\(\boxed{11}\)</span>.</li>
-    <li value="5">Gain net moyen : <span class="arithmatex">\(11-8=\boxed{3}\)</span> euros.</li>
-    <li value="6">Sur un grand nombre de jeux, le gain brut moyen est d'environ <strong class="auto-resultat">11 euros par jeu</strong>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{0{,}32}\)</span> (N18 : arbre)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{10{,}4}\)</span> (moyenne pondérée)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{x=-4}\)</span> (N03 : équation du 1er degré)</li>
+    <li value="4">image de <span class="arithmatex">\(1\)</span> : <span class="arithmatex">\(\boxed{4}\)</span> ; antécédents de <span class="arithmatex">\(4\)</span> : <span class="arithmatex">\(\boxed{1}\)</span> et <span class="arithmatex">\(\boxed{5}\)</span> (N04 : lecture)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{\tfrac34}\)</span> (probabilités)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{-25\,\%}\)</span> (évolutions successives)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> On calcule une moyenne pondérée. Chaque valeur est multipliée par sa probabilité.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> L'espérance n'est pas forcément une valeur réellement obtenue à chaque essai.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(0{,}18+0{,}14\)</span>. Q2 : <span class="arithmatex">\(\frac{36+16}{5}\)</span>. Q3 : <span class="arithmatex">\(-2x=8\)</span>. Q6 : <span class="arithmatex">\(1{,}5\times0{,}5=0{,}75\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : <span class="arithmatex">\(3x-5x=-2x\)</span> et <span class="arithmatex">\(1+7=8\)</span>. Q4 : l'image est unique, il peut y avoir plusieurs antécédents.</div>
 
 ## Série B — N19 - Variables aléatoires, espérance et simulation
 
@@ -131,8 +128,8 @@ description: "24 questions d'automatismes de Première STMG (variables aléatoir
 <li value="2"><span class="arithmatex">\(X\)</span> suit une loi de Bernoulli de paramètre <span class="arithmatex">\(0{,}4\)</span>. Calculer <span class="arithmatex">\(E(X)\)</span>.</li>
 <li value="3"><span class="arithmatex">\(X\)</span> vaut <span class="arithmatex">\(0;5;10\)</span> avec probabilités <span class="arithmatex">\(0{,}2;0{,}6;0{,}2\)</span>. Calculer <span class="arithmatex">\(E(X)\)</span>.</li>
 <li value="4">On observe <span class="arithmatex">\(31\)</span> succès en <span class="arithmatex">\(50\)</span> essais. Calculer la fréquence des succès.</li>
-<li value="5">Nommer les deux issues distinguées dans une épreuve de Bernoulli.</li>
-<li value="6">Le gain net moyen vaut <span class="arithmatex">\(-0{,}50\)</span> euro. Qualifier le jeu pour le joueur.</li>
+<li value="5">Termes <span class="arithmatex">\(7\,;10\,;13\,;16\)</span> : donner le modèle et la raison.</li>
+<li value="6"><span class="arithmatex">\(f'(x)&gt;0\)</span> sur <span class="arithmatex">\(]-\infty;2[\)</span> et <span class="arithmatex">\(f'(x)&lt;0\)</span> sur <span class="arithmatex">\(]2;+\infty[\)</span>. Quel extremum <span class="arithmatex">\(f\)</span> admet-elle en <span class="arithmatex">\(2\)</span> ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -147,8 +144,8 @@ description: "24 questions d'automatismes de Première STMG (variables aléatoir
     <li value="2"><span class="arithmatex">\(\boxed{E(X)=0{,}4}\)</span></li>
     <li value="3"><span class="arithmatex">\(\boxed{E(X)=5}\)</span></li>
     <li value="4"><span class="arithmatex">\(\boxed{0{,}62}\)</span></li>
-    <li value="5">Le succès et l'échec.</li>
-    <li value="6">Défavorable.</li>
+    <li value="5">arithmétique, raison <span class="arithmatex">\(\boxed{3}\)</span> (retour N09)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{\text{un maximum}}\)</span> (retour N13)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

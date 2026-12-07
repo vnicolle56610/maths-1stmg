@@ -20,9 +20,9 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Utiliser une droite d'ajustement",
+   "theme": "Réactivation — notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Calculer rapidement avec une droite donnée.",
+   "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.",
    "qcm": false,
    "figure": ""
   },
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N16-A1",
    "serie": "A",
-   "theme": "Utiliser une droite d'ajustement",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Pour la droite <span class=\"arithmatex\">\\(y=2x+5\\)<\/span>, calculer <span class=\"arithmatex\">\\(y\\)<\/span> si <span class=\"arithmatex\">\\(x=4\\)<\/span>.",
+   "enonce": "Nuage : <span class=\"arithmatex\">\\(x\\)<\/span> vaut <span class=\"arithmatex\">\\(1\\,;2\\,;3\\)<\/span> et <span class=\"arithmatex\">\\(y\\)<\/span> vaut <span class=\"arithmatex\">\\(2\\,;4\\,;9\\)<\/span>. Donner le point moyen.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(y=2\\times4+5=\\boxed{13}\\)<\/span>.",
-   "methode": "Une droite d'ajustement permet de prévoir une valeur par calcul sur le modèle."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{G(2\\,;5)}\\)<\/span> (N15 : point moyen)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\bar x=\\frac{1+2+3}{3}\\)<\/span>, <span class=\"arithmatex\">\\(\\bar y=\\frac{2+4+9}{3}\\)<\/span>. Q3 : les deux conditions à la fois."
   },
   {
    "id": "N16-A2",
    "serie": "A",
-   "theme": "Utiliser une droite d'ajustement",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Avec <span class=\"arithmatex\">\\(y=2x+5\\)<\/span>, calculer <span class=\"arithmatex\">\\(y\\)<\/span> si <span class=\"arithmatex\">\\(x=10\\)<\/span>.",
+   "enonce": "Coefficient directeur de <span class=\"arithmatex\">\\((AB)\\)<\/span>, <span class=\"arithmatex\">\\(A(0\\,;2)\\)<\/span> et <span class=\"arithmatex\">\\(B(5\\,;12)\\)<\/span> ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(y=2\\times10+5=\\boxed{25}\\)<\/span>.",
-   "methode": "Une droite d'ajustement permet de prévoir une valeur par calcul sur le modèle."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{2}\\)<\/span> (N05 : coefficient directeur)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\bar x=\\frac{1+2+3}{3}\\)<\/span>, <span class=\"arithmatex\">\\(\\bar y=\\frac{2+4+9}{3}\\)<\/span>. Q3 : les deux conditions à la fois."
   },
   {
    "id": "N16-A3",
    "serie": "A",
-   "theme": "Utiliser une droite d'ajustement",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Avec <span class=\"arithmatex\">\\(y=2x+5\\)<\/span>, résoudre <span class=\"arithmatex\">\\(y=25\\)<\/span>.",
+   "enonce": "Donner <span class=\"arithmatex\">\\([1\\,;5]\\cap[3\\,;9]\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(2x+5=25\\Longleftrightarrow\\)<\/span><wbr><span class=\"arithmatex\">\\( 2x=20\\Longleftrightarrow\\)<\/span><wbr><span class=\"arithmatex\">\\( x=\\boxed{10}\\)<\/span>.",
-   "methode": "Une droite d'ajustement permet de prévoir une valeur par calcul sur le modèle."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{[3;5]}\\)<\/span> (N01 : intersection)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\bar x=\\frac{1+2+3}{3}\\)<\/span>, <span class=\"arithmatex\">\\(\\bar y=\\frac{2+4+9}{3}\\)<\/span>. Q3 : les deux conditions à la fois."
   },
   {
    "id": "N16-A4",
    "serie": "A",
-   "theme": "Utiliser une droite d'ajustement",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Dans <span class=\"arithmatex\">\\(y=2x+5\\)<\/span>, quel est le coefficient directeur ?",
+   "enonce": "<span class=\"arithmatex\">\\(f(x)=3x^2-1\\)<\/span>. Donner le sommet et l'ouverture de la parabole.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Le coefficient directeur est <span class=\"arithmatex\">\\(\\boxed{2}\\)<\/span>.",
-   "methode": "Une droite d'ajustement permet de prévoir une valeur par calcul sur le modèle."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{S(0;-1)}\\)<\/span>, vers le haut (N06 : parabole)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\bar x=\\frac{1+2+3}{3}\\)<\/span>, <span class=\"arithmatex\">\\(\\bar y=\\frac{2+4+9}{3}\\)<\/span>. Q3 : les deux conditions à la fois."
   },
   {
    "id": "N16-A5",
    "serie": "A",
-   "theme": "Utiliser une droite d'ajustement",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Dans <span class=\"arithmatex\">\\(y=2x+5\\)<\/span>, quelle est l'ordonnée à l'origine ?",
+   "enonce": "Calculer la moyenne de <span class=\"arithmatex\">\\(5\\,;7\\,;7\\,;9\\,;12\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "L'ordonnée à l'origine est <span class=\"arithmatex\">\\(\\boxed{5}\\)<\/span>.",
-   "methode": "Une droite d'ajustement permet de prévoir une valeur par calcul sur le modèle."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{8}\\)<\/span> (statistiques)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\bar x=\\frac{1+2+3}{3}\\)<\/span>, <span class=\"arithmatex\">\\(\\bar y=\\frac{2+4+9}{3}\\)<\/span>. Q3 : les deux conditions à la fois."
   },
   {
    "id": "N16-A6",
    "serie": "A",
-   "theme": "Utiliser une droite d'ajustement",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Si <span class=\"arithmatex\">\\(x\\)<\/span> augmente de <span class=\"arithmatex\">\\(1\\)<\/span>, de combien <span class=\"arithmatex\">\\(y\\)<\/span> augmente-t-il ?",
+   "enonce": "Une urne contient <span class=\"arithmatex\">\\(4\\)<\/span> boules rouges et <span class=\"arithmatex\">\\(6\\)<\/span> noires. Donner la probabilité de tirer une rouge.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Quand <span class=\"arithmatex\">\\(x\\)<\/span> augmente de <span class=\"arithmatex\">\\(1\\)<\/span>, <span class=\"arithmatex\">\\(y\\)<\/span> augmente de <span class=\"arithmatex\">\\(\\boxed{2}\\)<\/span>.",
-   "methode": "Une droite d'ajustement permet de prévoir une valeur par calcul sur le modèle."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\tfrac25}\\)<\/span> (probabilités)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\bar x=\\frac{1+2+3}{3}\\)<\/span>, <span class=\"arithmatex\">\\(\\bar y=\\frac{2+4+9}{3}\\)<\/span>. Q3 : les deux conditions à la fois."
   },
   {
    "id": "N16-B1",
@@ -328,11 +328,23 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(y=0{,}5x+20\\)<\/span>, où <span class=\"arithmatex\">\\(x\\)<\/span> est le nombre d'années depuis 2020. Estimer <span class=\"arithmatex\">\\(y\\)<\/span> en 2030.",
+   "enonce": "Donner les racines de <span class=\"arithmatex\">\\(-2(x-1)(x+6)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{y=25}\\)<\/span>",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{1}\\)<\/span> et <span class=\"arithmatex\">\\(\\boxed{-6}\\)<\/span> (retour N07)",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
+  },
+  {
+   "id": "N16-D6",
+   "serie": "D",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\((u(n))\\)<\/span> est géométrique de raison <span class=\"arithmatex\">\\(2\\)<\/span> et <span class=\"arithmatex\">\\(u(0)=3\\)<\/span>. Calculer <span class=\"arithmatex\">\\(u(5)\\)<\/span>.",
+   "contexte": [],
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{96}\\)<\/span> (retour N09)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]

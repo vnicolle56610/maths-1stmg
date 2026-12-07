@@ -13,40 +13,37 @@ description: "24 questions d'automatismes de Première STMG (suites arithmétiqu
 [📖 Revoir la notion](../notions/N09-suites-arithmetiques-geometriques.md){ .md-button }
 </div>
 
-## Série A — Suites : réactiver les termes
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Calculer des termes et reconnaître un mode de génération.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
+<div class="auto-figure"><img src="../figures/N09-suites-arithmetiques-geometriques-155eed053f.svg" alt="Figure de la série A" width="349"></div>
+
 <ol class="auto-questions">
-<li value="1">Une suite vérifie <span class="arithmatex">\(u(0)=5\)</span> et <span class="arithmatex">\(u(n+1)=u(n)+3\)</span>. Calculer <span class="arithmatex">\(u(1)\)</span>.</li>
-<li value="2">Avec la même suite, calculer <span class="arithmatex">\(u(2)\)</span>.</li>
-<li value="3">Une suite vérifie <span class="arithmatex">\(v(0)=4\)</span> et <span class="arithmatex">\(v(n+1)=2v(n)\)</span>. Calculer <span class="arithmatex">\(v(1)\)</span>.</li>
-<li value="4">Avec la même suite, calculer <span class="arithmatex">\(v(2)\)</span>.</li>
-<li value="5">Dans le tableau <span class="arithmatex">\(n:0;1;2;3\)</span> et <span class="arithmatex">\(w(n):7;10;13;16\)</span>, quelle est la différence constante ?</li>
-<li value="6">Dans le tableau <span class="arithmatex">\(n:0;1;2;3\)</span> et <span class="arithmatex">\(z(n):3;6;12;24\)</span>, quel est le coefficient multiplicateur constant ?</li>
+<li value="1"><span class="arithmatex">\(u(0)=4\)</span> et <span class="arithmatex">\(u(n+1)=u(n)+5\)</span>. Calculer <span class="arithmatex">\(u(2)\)</span>.</li>
+<li value="2">Un prix de <span class="arithmatex">\(60\)</span> € augmente de <span class="arithmatex">\(20\,\%\)</span>. Donner le nouveau prix.</li>
+<li value="3">Une baisse de <span class="arithmatex">\(10\,\%\)</span> est suivie d'une baisse de <span class="arithmatex">\(10\,\%\)</span>. Donner le taux d'évolution global.</li>
+<li value="4"><span class="arithmatex">\(f(x)=-2x^2+3\)</span>. Donner le sommet de la parabole et son ouverture.</li>
+<li value="5">Réduire <span class="arithmatex">\(5x-(2x-3)\)</span>.</li>
+<li value="6">Figure 1 : donner l'équation réduite de la droite <span class="arithmatex">\(\mathscr{D}\)</span>.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Lire le rang de départ : ici <span class="arithmatex">\(0\)</span>.</li><li>Appliquer la relation une étape à la fois.</li><li>Différence constante : modèle arithmétique.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Ne pas confondre <span class="arithmatex">\(u(2)\)</span> avec le deuxième terme si le rang de départ est <span class="arithmatex">\(0\)</span>.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(u(1)=5+3=\boxed{8}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(u(2)=8+3=\boxed{11}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(v(1)=2\times4=\boxed{8}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(v(2)=2\times8=\boxed{16}\)</span>.</li>
-    <li value="5">La différence constante est <span class="arithmatex">\(\boxed{3}\)</span>.</li>
-    <li value="6">Le coefficient multiplicateur constant est <span class="arithmatex">\(\boxed{2}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{14}\)</span> (N08 : termes)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{72\ \text{€}}\)</span> (N02 : évolution)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{-19\,\%}\)</span> (N02 : évolutions successives)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{S(0;3)}\)</span>, ouverte vers le bas (N06 : parabole)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{3x+3}\)</span> (calcul)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{y=-2x+3}\)</span> (droite tracée)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Une relation de récurrence donne le terme suivant à partir du terme précédent.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Le premier rang doit toujours être repéré avant de calculer.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q3 : <span class="arithmatex">\(0{,}9\times0{,}9=0{,}81\)</span>. Q5 : <span class="arithmatex">\(-(2x-3)=-2x+3\)</span>. Q6 : ordonnée à l'origine <span class="arithmatex">\(3\)</span>, puis la pente.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : les taux ne s'additionnent pas. Q5 : le signe moins change les deux termes.</div>
 
 ## Série B — Suite arithmétique
 
@@ -131,8 +128,8 @@ description: "24 questions d'automatismes de Première STMG (suites arithmétiqu
 <li value="2">Les termes <span class="arithmatex">\(5;10;20;40\)</span> sont obtenus par un même multiplicateur. Donner la nature du modèle.</li>
 <li value="3"><span class="arithmatex">\(u(n)=30+4n\)</span>. Calculer <span class="arithmatex">\(u(5)\)</span>.</li>
 <li value="4"><span class="arithmatex">\(v(n)=80\times0{,}5^n\)</span>. Calculer <span class="arithmatex">\(v(2)\)</span>.</li>
-<li value="5">Donner le coefficient multiplicateur d'une baisse annuelle de <span class="arithmatex">\(12\,\%\)</span>.</li>
-<li value="6">Une suite arithmétique est strictement croissante. Donner le signe de sa raison.</li>
+<li value="5">Donner le signe de <span class="arithmatex">\((x-1)(x-5)\)</span> pour <span class="arithmatex">\(x=3\)</span>.</li>
+<li value="6"><span class="arithmatex">\(f(1)=4\)</span> et <span class="arithmatex">\(f(5)=12\)</span>. Donner le taux de variation de <span class="arithmatex">\(f\)</span> entre <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(5\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -147,8 +144,8 @@ description: "24 questions d'automatismes de Première STMG (suites arithmétiqu
     <li value="2">Géométrique, de raison <span class="arithmatex">\(2\)</span>.</li>
     <li value="3"><span class="arithmatex">\(\boxed{u(5)=50}\)</span></li>
     <li value="4"><span class="arithmatex">\(\boxed{v(2)=20}\)</span></li>
-    <li value="5"><span class="arithmatex">\(\boxed{0{,}88}\)</span></li>
-    <li value="6"><span class="arithmatex">\(\boxed{r&gt;0}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{\text{négatif}}\)</span> (retour N07)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{2}\)</span> (retour N05)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

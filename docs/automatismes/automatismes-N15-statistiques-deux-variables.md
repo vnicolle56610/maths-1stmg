@@ -1,11 +1,11 @@
 ---
 title: "Automatismes Première STMG – Statistiques à deux variables : nuages et point moyen : exercices corrigés et entraînement interactif"
-description: "23 questions d'automatismes de Première STMG (statistiques à deux variables : nuages et point moyen), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
+description: "24 questions d'automatismes de Première STMG (statistiques à deux variables : nuages et point moyen), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N15 — Statistiques à deux variables : nuages et point moyen
 
-23 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
+24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
 [⚡ Faire l'entraînement interactif](qcm-N15-statistiques-deux-variables.md){ .md-button .md-button--primary }
@@ -13,40 +13,37 @@ description: "23 questions d'automatismes de Première STMG (statistiques à deu
 [📖 Revoir la notion](../notions/N15-statistiques-deux-variables.md){ .md-button }
 </div>
 
-## Série A — Calculer un point moyen
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Calculer rapidement les coordonnées d'un point moyen.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
+<div class="auto-figure"><img src="../figures/N15-statistiques-deux-variables-61debcb7e5.svg" alt="Figure de la série A" width="373"></div>
+
 <ol class="auto-questions">
-<li value="1">Pour <span class="arithmatex">\(x:1;2;3;4\)</span>, calculer la moyenne de <span class="arithmatex">\(x\)</span>.</li>
-<li value="2">Pour <span class="arithmatex">\(y:12;15;16;21\)</span>, calculer la moyenne de <span class="arithmatex">\(y\)</span>.</li>
-<li value="3">Donner les coordonnées du point moyen <span class="arithmatex">\(G\)</span>.</li>
-<li value="4">Le point <span class="arithmatex">\(A(3;16)\)</span> est-il au-dessus ou au-dessous de <span class="arithmatex">\(G(2{,}5;16)\)</span> ?</li>
-<li value="5">Le point <span class="arithmatex">\(B(4;21)\)</span> a-t-il une ordonnée supérieure à la moyenne ?</li>
-<li value="6">Dans un nuage ventes/publicité, une tendance montante signifie quoi ?</li>
+<li value="1">Calculer la moyenne de <span class="arithmatex">\(4\,;7\,;9\,;12\)</span>.</li>
+<li value="2"><span class="arithmatex">\(A(-2\,;3)\)</span>. Donner les coordonnées de son symétrique par rapport à l'axe des ordonnées.</li>
+<li value="3">Écrire avec des inégalités : <span class="arithmatex">\(x\in[-1\,;3[\)</span>.</li>
+<li value="4">Réduire <span class="arithmatex">\(7x-(3x+5)\)</span>.</li>
+<li value="5">Pour quelles valeurs de <span class="arithmatex">\(x\)</span> a-t-on <span class="arithmatex">\(2x-8\geq0\)</span> ?</li>
+<li value="6">Figure 1 : résoudre graphiquement <span class="arithmatex">\(f(x)=4\)</span>.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Calculer séparément la moyenne des abscisses et des ordonnées.</li><li>Le point moyen résume le centre du nuage.</li><li>Comparer les ordonnées pour lire au-dessus ou au-dessous.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Le point moyen n'est pas forcément un point observé.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(\bar x=\)</span><wbr><span class="arithmatex">\(\frac{1+2+3+4}{4}=\)</span><wbr><span class="arithmatex">\(\frac{10}{4}=\)</span><wbr><span class="arithmatex">\(\boxed{2{,}5}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(\bar y=\)</span><wbr><span class="arithmatex">\(\frac{12+15+16+21}{4}=\)</span><wbr><span class="arithmatex">\(\frac{64}{4}=\)</span><wbr><span class="arithmatex">\(\boxed{16}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(G(\bar x;\bar y)=\)</span><wbr><span class="arithmatex">\(\boxed{(2{,}5;16)}\)</span>.</li>
-    <li value="4">Même ordonnée que <span class="arithmatex">\(G\)</span> : <strong class="auto-resultat">ni au-dessus ni au-dessous</strong>.</li>
-    <li value="5">Oui, <span class="arithmatex">\(21&gt;16\)</span> : <strong class="auto-resultat">supérieure</strong>.</li>
-    <li value="6">Quand la publicité augmente, les ventes ont tendance à <strong class="auto-resultat">augmenter</strong>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{8}\)</span> (statistiques)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{(2\,;3)}\)</span> (N04 : repère)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{-1\leq x&lt;3}\)</span> (N01 : intervalles)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{4x-5}\)</span> (N03 : signe moins devant une parenthèse)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{x\geq4}\)</span> (signe de <span class="arithmatex">\(ax+b\)</span>)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{S=\{1\,;5\}}\)</span> (lecture graphique)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Le point moyen a pour coordonnées les moyennes des deux séries.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Toujours écrire <span class="arithmatex">\(G(\bar x;\bar y)\)</span>, dans cet ordre.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(\frac{4+7+9+12}{4}\)</span>. Q4 : <span class="arithmatex">\(-(3x+5)=-3x-5\)</span>. Q5 : <span class="arithmatex">\(2x\geq8\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : crochet fermé en <span class="arithmatex">\(-1\)</span>, ouvert en <span class="arithmatex">\(3\)</span>. Q4 : le signe moins change les deux termes.</div>
 
 ## Série B — Lire un nuage de points
 
@@ -131,7 +128,8 @@ description: "23 questions d'automatismes de Première STMG (statistiques à deu
 <li value="2">Quel type d'ajustement peut-on envisager pour un nuage de points presque alignés sur une droite non verticale ?</li>
 <li value="3">Les valeurs de <span class="arithmatex">\(x\)</span> sont <span class="arithmatex">\(1;3;5;7\)</span>. Calculer <span class="arithmatex">\(\overline x\)</span>.</li>
 <li value="4">Les points <span class="arithmatex">\((0;5)\)</span>, <span class="arithmatex">\((2;9)\)</span> et <span class="arithmatex">\((4;13)\)</span> sont alignés. Donner l'équation réduite de la droite qui les porte.</li>
-<li value="5">Comment nomme-t-on un point très éloigné de la tendance générale du nuage ?</li>
+<li value="5"><span class="arithmatex">\(f(0)=2\)</span> et <span class="arithmatex">\(f(4)=14\)</span>. Donner le taux de variation de <span class="arithmatex">\(f\)</span> entre <span class="arithmatex">\(0\)</span> et <span class="arithmatex">\(4\)</span>.</li>
+<li value="6"><span class="arithmatex">\(f(x)=-3x^2+1\)</span>. Donner le sommet et l'ouverture de la parabole.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -146,7 +144,8 @@ description: "23 questions d'automatismes de Première STMG (statistiques à deu
     <li value="2">Un ajustement affine.</li>
     <li value="3"><span class="arithmatex">\(\boxed{\overline x=4}\)</span></li>
     <li value="4"><span class="arithmatex">\(\boxed{y=2x+5}\)</span></li>
-    <li value="5">Un point atypique.</li>
+    <li value="5"><span class="arithmatex">\(\boxed{3}\)</span> (retour N05)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{S(0;1)}\)</span>, vers le bas (retour N06)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

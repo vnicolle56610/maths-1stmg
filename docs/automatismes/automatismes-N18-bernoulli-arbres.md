@@ -1,11 +1,11 @@
 ---
 title: "Automatismes Première STMG – Épreuves indépendantes de Bernoulli et arbres : exercices corrigés et entraînement interactif"
-description: "23 questions d'automatismes de Première STMG (épreuves indépendantes de Bernoulli et arbres), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
+description: "24 questions d'automatismes de Première STMG (épreuves indépendantes de Bernoulli et arbres), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N18 — Épreuves indépendantes de Bernoulli et arbres
 
-23 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
+24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
 [⚡ Faire l'entraînement interactif](qcm-N18-bernoulli-arbres.md){ .md-button .md-button--primary }
@@ -13,40 +13,37 @@ description: "23 questions d'automatismes de Première STMG (épreuves indépend
 [📖 Revoir la notion](../notions/N18-bernoulli-arbres.md){ .md-button }
 </div>
 
-## Série A — Reconnaître une épreuve de Bernoulli
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Identifier succès, échec et probabilité du succès.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
+<div class="auto-figure"><img src="../figures/N18-bernoulli-arbres-3f29e35229.svg" alt="Figure de la série A" width="373"></div>
+
 <ol class="auto-questions">
-<li value="1">Un client répond oui ou non à une offre. Est-ce une épreuve de Bernoulli ?</li>
-<li value="2">Si la probabilité de succès est <span class="arithmatex">\(0{,}35\)</span>, quelle est la probabilité d'échec ?</li>
-<li value="3">Si <span class="arithmatex">\(p=0{,}4\)</span>, calculer la probabilité de deux succès successifs indépendants.</li>
-<li value="4">Si <span class="arithmatex">\(p=0{,}4\)</span>, calculer la probabilité de deux échecs successifs.</li>
-<li value="5">Si <span class="arithmatex">\(p=0{,}4\)</span>, calculer la probabilité du chemin succès puis échec.</li>
-<li value="6">Dans un arbre de <span class="arithmatex">\(3\)</span> épreuves, combien y a-t-il de niveaux de tirage ?</li>
+<li value="1"><span class="arithmatex">\(P(A)=0{,}5\)</span> et <span class="arithmatex">\(P_A(B)=0{,}4\)</span>. Calculer <span class="arithmatex">\(P(A\cap B)\)</span>.</li>
+<li value="2"><span class="arithmatex">\(P(S)=0{,}7\)</span>. Donner <span class="arithmatex">\(P(\overline S)\)</span>.</li>
+<li value="3">Un prix est multiplié par <span class="arithmatex">\(0{,}85\)</span>. Donner le taux d'évolution.</li>
+<li value="4"><span class="arithmatex">\(u(0)=1\)</span> et <span class="arithmatex">\(u(n+1)=2u(n)+3\)</span>. Calculer <span class="arithmatex">\(u(2)\)</span>.</li>
+<li value="5">Figure 1 : résoudre graphiquement <span class="arithmatex">\(f(x)\leq1\)</span>.</li>
+<li value="6">Série ordonnée <span class="arithmatex">\(3\,;5\,;6\,;8\,;9\,;12\,;14\)</span>. Donner la médiane et les quartiles.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Bernoulli : deux issues seulement.</li><li>Succès de probabilité <span class="arithmatex">\(p\)</span>, échec de probabilité <span class="arithmatex">\(1-p\)</span>.</li><li>Indépendance : on multiplie les probabilités.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Le succès n'est pas forcément un résultat positif dans le contexte : c'est l'événement choisi.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1">Oui : deux issues, oui/non. <strong class="auto-resultat">Bernoulli</strong>.</li>
-    <li value="2"><span class="arithmatex">\(1-0{,}35=\boxed{0{,}65}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(0{,}4\times0{,}4=\)</span><wbr><span class="arithmatex">\(\boxed{0{,}16}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(0{,}6\times0{,}6=\)</span><wbr><span class="arithmatex">\(\boxed{0{,}36}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(0{,}4\times0{,}6=\)</span><wbr><span class="arithmatex">\(\boxed{0{,}24}\)</span>.</li>
-    <li value="6">Il y a <span class="arithmatex">\(\boxed{3}\)</span> niveaux de tirage.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{0{,}2}\)</span> (N17 : arbres)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{0{,}3}\)</span> (événement contraire)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{-15\,\%}\)</span> (N02 : coefficient multiplicateur)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{13}\)</span> (N08 : suite récurrente)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{[0;3]}\)</span> (lecture graphique)</li>
+    <li value="6"><span class="arithmatex">\(Me=\boxed{8}\)</span>, <span class="arithmatex">\(Q_1=\boxed{5}\)</span>, <span class="arithmatex">\(Q_3=\boxed{12}\)</span> (statistiques)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Une répétition indépendante de Bernoulli répète la même expérience à deux issues.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Toujours écrire clairement ce qui est appelé succès.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q3 : <span class="arithmatex">\(0{,}85=1-0{,}15\)</span>. Q4 : <span class="arithmatex">\(u(1)=5\)</span> puis <span class="arithmatex">\(u(2)=13\)</span>. Q6 : rang de <span class="arithmatex">\(Q_1\)</span> : <span class="arithmatex">\(\lceil7/4\rceil=2\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : un coefficient inférieur à <span class="arithmatex">\(1\)</span> traduit une baisse. Q5 : bornes incluses (<span class="arithmatex">\(\leq\)</span>).</div>
 
 ## Série B — Calculer des chemins d'arbre
 
@@ -131,7 +128,8 @@ description: "23 questions d'automatismes de Première STMG (épreuves indépend
 <li value="2">La probabilité de succès vaut <span class="arithmatex">\(0{,}2\)</span>. Donner celle de l'échec.</li>
 <li value="3">Deux essais indépendants réussissent chacun avec probabilité <span class="arithmatex">\(0{,}5\)</span>. Calculer la probabilité de deux succès.</li>
 <li value="4">Donner l'événement contraire de « au moins un succès ».</li>
-<li value="5">Quelle opération utilise-t-on sur les branches d'un chemin d'arbre pour obtenir sa probabilité ?</li>
+<li value="5"><span class="arithmatex">\(f(x)=x^2-4x\)</span>. Calculer <span class="arithmatex">\(f'(3)\)</span>.</li>
+<li value="6"><span class="arithmatex">\(f'(x)=3-x\)</span>. Donner l'intervalle où <span class="arithmatex">\(f\)</span> est croissante.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -146,7 +144,8 @@ description: "23 questions d'automatismes de Première STMG (épreuves indépend
     <li value="2"><span class="arithmatex">\(\boxed{0{,}8}\)</span></li>
     <li value="3"><span class="arithmatex">\(\boxed{0{,}25}\)</span></li>
     <li value="4">Aucun succès.</li>
-    <li value="5">La multiplication.</li>
+    <li value="5"><span class="arithmatex">\(\boxed{2}\)</span> (retour N12 : <span class="arithmatex">\(f'(x)=2x-4\)</span>)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{]-\infty;3]}\)</span> (retour N13)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

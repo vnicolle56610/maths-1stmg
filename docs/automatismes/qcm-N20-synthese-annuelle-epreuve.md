@@ -20,11 +20,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "N20 - Synthèse annuelle et préparation à l'épreuve anticipée",
+   "theme": "Réactivation — notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Réactiver évolutions, calcul algébrique et lecture rapide.",
+   "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite. Tableau 3pt",
    "qcm": false,
-   "figure": ""
+   "figure": "<div class=\"auto-figure\"><table class=\"auto-tableau\"><tr><th><\/th><th>Satisfait<\/th><th>Insatisfait<\/th><\/tr><tr><th>Abonné<\/th><td><span class=\"arithmatex\">\\(30\\)<\/span><\/td><td><span class=\"arithmatex\">\\(10\\)<\/span><\/td><\/tr><tr><th>Non abonné<\/th><td><span class=\"arithmatex\">\\(20\\)<\/span><\/td><td><span class=\"arithmatex\">\\(40\\)<\/span><\/td><\/tr><tr><th><\/th><\/tr><\/table><\/div>"
   },
   {
    "lettre": "B",
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N20-A1",
    "serie": "A",
-   "theme": "N20 - Synthèse annuelle et préparation à l'épreuve anticipée",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Un prix de <span class=\"arithmatex\">\\(80\\)<\/span> euros augmente de <span class=\"arithmatex\">\\(25\\,\\%\\)<\/span>. Donner le nouveau prix.",
+   "enonce": "<span class=\"arithmatex\">\\(u(n)=4n-3\\)<\/span>. Calculer <span class=\"arithmatex\">\\(u(5)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(80\\times1{,}25=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{100}\\)<\/span> euros.",
-   "methode": "Les automatismes sécurisent les exercices longs. Écrire une étape claire suffit souvent."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{17}\\)<\/span> (N08 : terme explicite)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(3n&gt;18\\)<\/span> donc <span class=\"arithmatex\">\\(n&gt;6\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(\\frac{5-1}{4-2}\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{12}3\\)<\/span> et <span class=\"arithmatex\">\\(\\frac{18}3\\)<\/span>."
   },
   {
    "id": "N20-A2",
    "serie": "A",
-   "theme": "N20 - Synthèse annuelle et préparation à l'épreuve anticipée",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Une baisse de <span class=\"arithmatex\">\\(20\\,\\%\\)<\/span> correspond au coefficient multiplicateur <span class=\"arithmatex\">\\(\\ldots\\)<\/span>",
+   "enonce": "<span class=\"arithmatex\">\\(u(n)=12+3n\\)<\/span>. Donner le plus petit <span class=\"arithmatex\">\\(n\\)<\/span> tel que <span class=\"arithmatex\">\\(u(n)&gt;30\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Baisser de <span class=\"arithmatex\">\\(20\\,\\%\\)<\/span>, c'est multiplier par <span class=\"arithmatex\">\\(\\boxed{0{,}8}\\)<\/span>.",
-   "methode": "Les automatismes sécurisent les exercices longs. Écrire une étape claire suffit souvent."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{7}\\)<\/span> (N10 : seuil)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(3n&gt;18\\)<\/span> donc <span class=\"arithmatex\">\\(n&gt;6\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(\\frac{5-1}{4-2}\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{12}3\\)<\/span> et <span class=\"arithmatex\">\\(\\frac{18}3\\)<\/span>."
   },
   {
    "id": "N20-A3",
    "serie": "A",
-   "theme": "N20 - Synthèse annuelle et préparation à l'épreuve anticipée",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Développer : <span class=\"arithmatex\">\\(3(x-2)\\)<\/span>.",
+   "enonce": "La tangente en <span class=\"arithmatex\">\\(2\\)<\/span> passe par <span class=\"arithmatex\">\\((2\\,;1)\\)<\/span> et <span class=\"arithmatex\">\\((4\\,;5)\\)<\/span>. Donner <span class=\"arithmatex\">\\(f'(2)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(3(x-2)=\\boxed{3x-6}\\)<\/span>.",
-   "methode": "Les automatismes sécurisent les exercices longs. Écrire une étape claire suffit souvent."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{2}\\)<\/span> (N11 : pente de la tangente)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(3n&gt;18\\)<\/span> donc <span class=\"arithmatex\">\\(n&gt;6\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(\\frac{5-1}{4-2}\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{12}3\\)<\/span> et <span class=\"arithmatex\">\\(\\frac{18}3\\)<\/span>."
   },
   {
    "id": "N20-A4",
    "serie": "A",
-   "theme": "N20 - Synthèse annuelle et préparation à l'épreuve anticipée",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Factoriser : <span class=\"arithmatex\">\\(5x+15\\)<\/span>.",
+   "enonce": "Nuage : <span class=\"arithmatex\">\\(x=2\\,;4\\,;6\\)<\/span> et <span class=\"arithmatex\">\\(y=3\\,;5\\,;10\\)<\/span>. Point moyen ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(5x+15=\\boxed{5(x+3)}\\)<\/span>.",
-   "methode": "Les automatismes sécurisent les exercices longs. Écrire une étape claire suffit souvent."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{G(4\\,;6)}\\)<\/span> (N15 : point moyen)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(3n&gt;18\\)<\/span> donc <span class=\"arithmatex\">\\(n&gt;6\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(\\frac{5-1}{4-2}\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{12}3\\)<\/span> et <span class=\"arithmatex\">\\(\\frac{18}3\\)<\/span>."
   },
   {
    "id": "N20-A5",
    "serie": "A",
-   "theme": "N20 - Synthèse annuelle et préparation à l'épreuve anticipée",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Résoudre mentalement : <span class=\"arithmatex\">\\(2x-6=0\\)<\/span>.",
+   "enonce": "Droite <span class=\"arithmatex\">\\(y=1{,}5x+2\\)<\/span> : prévision pour <span class=\"arithmatex\">\\(x=10\\)<\/span> ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(2x-6=0\\Longleftrightarrow\\)<\/span><wbr><span class=\"arithmatex\">\\( x=\\boxed{3}\\)<\/span>.",
-   "methode": "Les automatismes sécurisent les exercices longs. Écrire une étape claire suffit souvent."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{17}\\)<\/span> (N16 : prévision)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(3n&gt;18\\)<\/span> donc <span class=\"arithmatex\">\\(n&gt;6\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(\\frac{5-1}{4-2}\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{12}3\\)<\/span> et <span class=\"arithmatex\">\\(\\frac{18}3\\)<\/span>."
   },
   {
    "id": "N20-A6",
    "serie": "A",
-   "theme": "N20 - Synthèse annuelle et préparation à l'épreuve anticipée",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Si <span class=\"arithmatex\">\\(f(x)=2x+1\\)<\/span>, calculer <span class=\"arithmatex\">\\(f(4)\\)<\/span>.",
+   "enonce": "Tableau : un client abonné est choisi ; probabilité qu'il soit satisfait ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(f(4)=\\)<\/span><wbr><span class=\"arithmatex\">\\(2\\times4+1=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{9}\\)<\/span>.",
-   "methode": "Les automatismes sécurisent les exercices longs. Écrire une étape claire suffit souvent."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\tfrac34}\\)<\/span> (N17 : probabilité conditionnelle)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(3n&gt;18\\)<\/span> donc <span class=\"arithmatex\">\\(n&gt;6\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(\\frac{5-1}{4-2}\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{12}3\\)<\/span> et <span class=\"arithmatex\">\\(\\frac{18}3\\)<\/span>."
   },
   {
    "id": "N20-B1",
@@ -277,11 +277,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "Donner le taux d'évolution global d'une hausse de <span class=\"arithmatex\">\\(10\\,\\%\\)<\/span> suivie d'une baisse de <span class=\"arithmatex\">\\(10\\,\\%\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(P(A)=0{,}6\\)<\/span> et <span class=\"arithmatex\">\\(P_A(B)=0{,}5\\)<\/span>. Calculer <span class=\"arithmatex\">\\(P(A\\cap B)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-1\\,\\%}\\)<\/span>",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{0{,}3}\\)<\/span> (N18 : probabilité d'un chemin)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
@@ -289,11 +289,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "Résoudre <span class=\"arithmatex\">\\((x-4)(x+1)=0\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(X\\)<\/span> prend les valeurs <span class=\"arithmatex\">\\(1\\,;2\\,;5\\)<\/span> avec les probabilités <span class=\"arithmatex\">\\(0{,}5\\,;0{,}3\\,;0{,}2\\)<\/span>. Calculer <span class=\"arithmatex\">\\(E(X)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\mathscr S=\\{-1;4\\}}\\)<\/span>",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{2{,}1}\\)<\/span> (N19 : espérance)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
@@ -301,11 +301,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(u_{n+1}=u_n+7\\)<\/span>. Donner la nature de la suite.",
+   "enonce": "<span class=\"arithmatex\">\\(f(x)=2x^3-x\\)<\/span>. Donner <span class=\"arithmatex\">\\(f'(x)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Arithmétique, de raison <span class=\"arithmatex\">\\(7\\)<\/span>.",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{6x^2-1}\\)<\/span> (N12 : dériver)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
@@ -313,11 +313,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(f(x)=2x^3-5x\\)<\/span>. Donner <span class=\"arithmatex\">\\(f'(x)\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(f'(x)=x-3\\)<\/span> sur <span class=\"arithmatex\">\\(]3\\,;+\\infty[\\)<\/span>. Quel est le sens de variation de <span class=\"arithmatex\">\\(f\\)<\/span> ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f'(x)=6x^2-5}\\)<\/span>",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\text{croissante}}\\)<\/span> (N13 : variations)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
@@ -325,11 +325,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(P_A(B)=0{,}25\\)<\/span>, <span class=\"arithmatex\">\\(P(A)=0{,}4\\)<\/span>. Calculer <span class=\"arithmatex\">\\(P(A\\cap B)\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\((u(n))\\)<\/span> est arithmétique de raison <span class=\"arithmatex\">\\(5\\)<\/span> et <span class=\"arithmatex\">\\(u(0)=2\\)<\/span>. Calculer <span class=\"arithmatex\">\\(u(6)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{0{,}10}\\)<\/span>",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{32}\\)<\/span> (N09 : terme de rang n)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
@@ -337,11 +337,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(X\\)<\/span> suit une loi de Bernoulli de paramètre <span class=\"arithmatex\">\\(0{,}3\\)<\/span>. Donner <span class=\"arithmatex\">\\(E(X)\\)<\/span>.",
+   "enonce": "Une hausse de <span class=\"arithmatex\">\\(10\\,\\%\\)<\/span> est suivie d'une hausse de <span class=\"arithmatex\">\\(20\\,\\%\\)<\/span>. Donner le taux global.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{E(X)=0{,}3}\\)<\/span>",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{+32\\,\\%}\\)<\/span> (N02 : évolutions successives)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]

@@ -13,40 +13,39 @@ description: "24 questions d'automatismes de Première STMG (nombre dérivé : s
 [📖 Revoir la notion](../notions/N11-nombre-derive-tangentes.md){ .md-button }
 </div>
 
-## Série A — Pente de sécante
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Calculer une pente entre deux points.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Calculer la pente entre <span class="arithmatex">\(A(1;4)\)</span> et <span class="arithmatex">\(B(3;10)\)</span>.</li>
-<li value="2">Calculer la pente entre <span class="arithmatex">\(A(0;8)\)</span> et <span class="arithmatex">\(B(4;0)\)</span>.</li>
-<li value="3">Calculer <span class="arithmatex">\(\dfrac{f(5)-f(2)}{5-2}\)</span> si <span class="arithmatex">\(f(2)=7\)</span> et <span class="arithmatex">\(f(5)=16\)</span>.</li>
-<li value="4">Un coût passe de <span class="arithmatex">\(120\)</span> à <span class="arithmatex">\(180\)</span> euros quand la quantité passe de <span class="arithmatex">\(2\)</span> à <span class="arithmatex">\(5\)</span>. Variation moyenne ?</li>
-<li value="5">Entre <span class="arithmatex">\(x=1\)</span> et <span class="arithmatex">\(x=4\)</span>, une fonction passe de <span class="arithmatex">\(9\)</span> à <span class="arithmatex">\(9\)</span>. Pente de la sécante ?</li>
-<li value="6">Une pente positive indique une variation moyenne <span class="arithmatex">\(\ldots\)</span></li>
+<li value="1"><span class="arithmatex">\(f(2)=3\)</span> et <span class="arithmatex">\(f(5)=12\)</span>. Taux de variation entre <span class="arithmatex">\(2\)</span> et <span class="arithmatex">\(5\)</span> ?</li>
+<li value="2">Donner le coefficient directeur de la droite d'équation <span class="arithmatex">\(y=-4x+7\)</span>.</li>
+<li value="3">Calculer <span class="arithmatex">\(15\,\%\)</span> de <span class="arithmatex">\(240\)</span>.</li>
+<li value="4">Coefficient directeur de <span class="arithmatex">\((AB)\)</span>, <span class="arithmatex">\(A(0\,;5)\)</span> et <span class="arithmatex">\(B(4\,;-3)\)</span> ?</li>
+<li value="5">De <span class="arithmatex">\(80\)</span> à <span class="arithmatex">\(100\)</span> : quel taux d'évolution en pourcentage ?</li>
+<li value="6">Calculer <span class="arithmatex">\(\dfrac34+\dfrac16\)</span> sans calculatrice.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Pente : différence des ordonnées divisée par différence des abscisses.</li><li>Commencer par <span class="arithmatex">\(y_B-y_A\)</span>.</li><li>Garder l'unité si le contexte en a une.</li></ul>
-    <p><strong>Vigilance</strong></p><p>La pente d'une sécante est une variation moyenne, pas encore une variation instantanée.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes et nature de la réponse.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(\dfrac{10-4}{3-1}=\)</span><wbr><span class="arithmatex">\(\dfrac{6}{2}=\)</span><wbr><span class="arithmatex">\(\boxed{3}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(\dfrac{0-8}{4-0}=\)</span><wbr><span class="arithmatex">\(\boxed{-2}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(\dfrac{16-7}{3}=\)</span><wbr><span class="arithmatex">\(\boxed{3}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(\dfrac{180-120}{5-2}=\)</span><wbr><span class="arithmatex">\(\boxed{20}\)</span> euros par unité.</li>
-    <li value="5"><span class="arithmatex">\(\dfrac{9-9}{4-1}=\)</span><wbr><span class="arithmatex">\(\boxed{0}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(\boxed{\text{positive / croissante en moyenne}}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{3}\)</span> (N05 : taux de variation)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{-4}\)</span> (N05 : coefficient directeur)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{36}\)</span> (N01 : pourcentage d'une quantité)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{-2}\)</span> (N05 : deux points)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{+25\,\%}\)</span> (évolutions)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{\tfrac{11}{12}}\)</span> (calcul fractionnaire)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Une sécante coupe la courbe en deux points : sa pente résume une variation moyenne.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Surveiller l'ordre des soustractions dans le numérateur et le dénominateur.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(\frac{12-3}{5-2}\)</span>. Q3 : <span class="arithmatex">\(0{,}15\times240\)</span>. Q5 : <span class="arithmatex">\(\frac{100-80}{80}\)</span>. Q6 : dénominateur commun <span class="arithmatex">\(12\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q4 : la droite descend, la pente est négative. Q5 : on divise par la valeur de départ.</div>
 
 ## Série B — Tangente et nombre dérivé
 
@@ -131,8 +130,8 @@ description: "24 questions d'automatismes de Première STMG (nombre dérivé : s
 <li value="2"><span class="arithmatex">\(f'(5)=7\)</span>. Donner la pente de la tangente en <span class="arithmatex">\(5\)</span>.</li>
 <li value="3">Donner le coefficient directeur d'une tangente horizontale.</li>
 <li value="4"><span class="arithmatex">\(f'(a)&lt;0\)</span>. Donner le signe du coefficient directeur de la tangente en <span class="arithmatex">\(a\)</span>.</li>
-<li value="5">Le coût marginal est donné par <span class="arithmatex">\(C'(q)\)</span>. À quelle grandeur géométrique correspond-il sur la courbe du coût ?</li>
-<li value="6">Comment nomme-t-on la droite passant par deux points distincts d'une courbe ?</li>
+<li value="5"><span class="arithmatex">\(u(0)=2\)</span> et <span class="arithmatex">\(u(n+1)=3u(n)-1\)</span>. Calculer <span class="arithmatex">\(u(2)\)</span>.</li>
+<li value="6"><span class="arithmatex">\((u(n))\)</span> est arithmétique de raison <span class="arithmatex">\(4\)</span> et <span class="arithmatex">\(u(0)=3\)</span>. Calculer <span class="arithmatex">\(u(10)\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -147,8 +146,8 @@ description: "24 questions d'automatismes de Première STMG (nombre dérivé : s
     <li value="2"><span class="arithmatex">\(\boxed{7}\)</span></li>
     <li value="3"><span class="arithmatex">\(\boxed{0}\)</span></li>
     <li value="4">Strictement négatif.</li>
-    <li value="5">La pente de la tangente au point d'abscisse <span class="arithmatex">\(q\)</span>.</li>
-    <li value="6">Une sécante.</li>
+    <li value="5"><span class="arithmatex">\(\boxed{14}\)</span> (retour N08 : <span class="arithmatex">\(5\)</span> puis <span class="arithmatex">\(14\)</span>)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{43}\)</span> (retour N09)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

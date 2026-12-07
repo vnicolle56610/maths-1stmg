@@ -13,40 +13,39 @@ description: "24 questions d'automatismes de Première STMG (modèles d’évolu
 [📖 Revoir la notion](../notions/N10-evolution-seuils-python.md){ .md-button }
 </div>
 
-## Série A — Termes et sommes finies
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Calculer rapidement des termes et des sommes courtes.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
+<div class="auto-figure"><img src="../figures/N10-evolution-seuils-python-c5b7477299.svg" alt="Figure de la série A" width="373"></div>
+
+<div class="auto-figure"><img src="../figures/N10-evolution-seuils-python-fcc3910940.svg" alt="Figure de la série A" width="331"></div>
+
 <ol class="auto-questions">
-<li value="1">Calculer <span class="arithmatex">\(120+15\times4\)</span>.</li>
-<li value="2">Calculer <span class="arithmatex">\(200\times1{,}05\)</span>.</li>
-<li value="3">Calculer <span class="arithmatex">\(50+55+60\)</span>.</li>
-<li value="4">Pour <span class="arithmatex">\(u(n)=30+8n\)</span>, calculer <span class="arithmatex">\(u(6)\)</span>.</li>
-<li value="5">Pour <span class="arithmatex">\(v(n)=100\times1{,}1^n\)</span>, calculer <span class="arithmatex">\(v(2)\)</span>.</li>
-<li value="6">Une offre coûte <span class="arithmatex">\(12\)</span> euros par mois pendant <span class="arithmatex">\(6\)</span> mois. Calculer le total.</li>
+<li value="1"><span class="arithmatex">\((u(n))\)</span> est géométrique de raison <span class="arithmatex">\(2\)</span> et <span class="arithmatex">\(u(0)=3\)</span>. Calculer <span class="arithmatex">\(u(4)\)</span>.</li>
+<li value="2">Une hausse de <span class="arithmatex">\(5\,\%\)</span> correspond à quel coefficient multiplicateur ?</li>
+<li value="3">Résoudre <span class="arithmatex">\(-2x+6&lt;0\)</span>.</li>
+<li value="4">Figure 1 : résoudre graphiquement <span class="arithmatex">\(f(x)=1\)</span>.</li>
+<li value="5">Diagramme : donner l'effectif total.</li>
+<li value="6">La probabilité qu'un client soit satisfait est <span class="arithmatex">\(0{,}82\)</span>. Donner la probabilité de l'événement contraire.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Identifier la formule avant de calculer.</li><li>Une somme finie additionne plusieurs termes.</li><li>Garder les unités : euros, clients, objets.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Ne pas confondre le rang <span class="arithmatex">\(n\)</span> avec le nombre de termes additionnés.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(\boxed{180}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(\boxed{210}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(\boxed{165}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(30+8\times6=\boxed{78}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(100\times1{,}21=\)</span><wbr><span class="arithmatex">\(\boxed{121}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(12\times6=\boxed{72}\)</span> euros.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{48}\)</span> (N09 : suite géométrique)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{1{,}05}\)</span> (N02 : taux)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{x&gt;3}\)</span> (N03 : signe de <span class="arithmatex">\(ax+b\)</span>)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{S=\{0\,;3\}}\)</span> (N04 : lecture graphique)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{20}\)</span> (diagramme en barres)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{0{,}18}\)</span> (événement contraire)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Pour un modèle explicite, remplacer <span class="arithmatex">\(n\)</span> par le rang demandé.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Dans une somme, compter les termes réellement additionnés.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(3\times2^4\)</span>. Q3 : <span class="arithmatex">\(-2x&lt;-6\)</span>, on divise par <span class="arithmatex">\(-2\)</span>. Q5 : <span class="arithmatex">\(3+6+8+3\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : diviser par un négatif change le sens de l'inégalité.</div>
 
 ## Série B — Rang seuil
 
@@ -131,8 +130,8 @@ description: "24 questions d'automatismes de Première STMG (modèles d’évolu
 <li value="2"><span class="arithmatex">\(u(n)=250-20n\)</span>, <span class="arithmatex">\(n\in\mathbb N\)</span>. Donner le premier rang tel que <span class="arithmatex">\(u(n)\leq150\)</span>.</li>
 <li value="3">À quelle évolution en pourcentage correspond la formule <code>=B2*1,07</code> ?</li>
 <li value="4">Calculer <span class="arithmatex">\(10+15+20+25\)</span>.</li>
-<li value="5">Dans une boucle de seuil, quel rôle joue le compteur <span class="arithmatex">\(n\)</span> ?</li>
-<li value="6"><span class="arithmatex">\(u(0)=500\)</span>, <span class="arithmatex">\(u(n+1)=0{,}8u(n)\)</span>. Donner le sens de variation de ce stock.</li>
+<li value="5">Donner les racines de <span class="arithmatex">\(3(x-2)(x+4)\)</span>.</li>
+<li value="6"><span class="arithmatex">\(u(n)=3n+2\)</span>. Calculer <span class="arithmatex">\(u(4)\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -147,8 +146,8 @@ description: "24 questions d'automatismes de Première STMG (modèles d’évolu
     <li value="2"><span class="arithmatex">\(\boxed{n=5}\)</span></li>
     <li value="3">Une hausse de <span class="arithmatex">\(7\,\%\)</span>.</li>
     <li value="4"><span class="arithmatex">\(\boxed{70}\)</span></li>
-    <li value="5">Il compte les étapes et donne le rang.</li>
-    <li value="6">Strictement décroissant.</li>
+    <li value="5"><span class="arithmatex">\(\boxed{2}\)</span> et <span class="arithmatex">\(\boxed{-4}\)</span> (retour N07)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{14}\)</span> (retour N08)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

@@ -1,11 +1,11 @@
 ---
 title: "Automatismes Première STMG – Synthèse d’analyse et problèmes de gestion : exercices corrigés et entraînement interactif"
-description: "23 questions d'automatismes de Première STMG (synthèse d’analyse et problèmes de gestion), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
+description: "24 questions d'automatismes de Première STMG (synthèse d’analyse et problèmes de gestion), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N14 — Synthèse d’analyse et problèmes de gestion
 
-23 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
+24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
 [⚡ Faire l'entraînement interactif](qcm-N14-synthese-analyse-gestion.md){ .md-button .md-button--primary }
@@ -13,40 +13,39 @@ description: "23 questions d'automatismes de Première STMG (synthèse d’analy
 [📖 Revoir la notion](../notions/N14-synthese-analyse-gestion.md){ .md-button }
 </div>
 
-## Série A — Choisir et calculer un modèle
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Réactiver rapidement fonctions, suites et interprétation en gestion.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Un coût est <span class="arithmatex">\(C(q)=2q+40\)</span> et une recette <span class="arithmatex">\(R(q)=6q\)</span>. Donner le bénéfice <span class="arithmatex">\(B(q)\)</span>.</li>
-<li value="2">Avec <span class="arithmatex">\(B(q)=4q-40\)</span>, résoudre mentalement <span class="arithmatex">\(B(q)&gt;0\)</span>.</li>
-<li value="3">Une fréquentation passe de <span class="arithmatex">\(200\)</span> à <span class="arithmatex">\(210\)</span>. Donner le taux d'évolution.</li>
-<li value="4">Une suite vérifie <span class="arithmatex">\(u(0)=200\)</span> et <span class="arithmatex">\(u(n+1)=1{,}05u(n)\)</span>. Calculer <span class="arithmatex">\(u(1)\)</span>.</li>
-<li value="5">Pour un relevé tous les lundis, choisir le modèle : fonction continue ou suite ?</li>
-<li value="6">Le prix dépend de toute valeur réelle <span class="arithmatex">\(x\)</span> entre <span class="arithmatex">\(0\)</span> et <span class="arithmatex">\(10\)</span>. Choisir : tableau discret ou fonction ?</li>
+<li value="1"><span class="arithmatex">\(f(x)=2x^2-3\)</span>. Calculer <span class="arithmatex">\(f(-2)\)</span>.</li>
+<li value="2"><span class="arithmatex">\(f(1)=3\)</span> et <span class="arithmatex">\(f(4)=12\)</span>. Taux de variation entre <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(4\)</span> ?</li>
+<li value="3"><span class="arithmatex">\(u(n)=5n-2\)</span>. Calculer <span class="arithmatex">\(u(6)\)</span>.</li>
+<li value="4"><span class="arithmatex">\((u(n))\)</span> est arithmétique de raison <span class="arithmatex">\(3\)</span>, <span class="arithmatex">\(u(0)=4\)</span>. Calculer <span class="arithmatex">\(u(10)\)</span>.</li>
+<li value="5"><span class="arithmatex">\(u(n+1)=1{,}04\,u(n)\)</span>. Donner le taux d'évolution d'un terme au suivant.</li>
+<li value="6">La tangente en <span class="arithmatex">\(x=1\)</span> passe par <span class="arithmatex">\((1\,;2)\)</span> et <span class="arithmatex">\((3\,;8)\)</span>. Donner <span class="arithmatex">\(f'(1)\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Identifier coût, recette et bénéfice.</li><li>Un bénéfice positif signifie recette supérieure au coût.</li><li>Discret : valeurs par rang ; continu : valeurs intermédiaires possibles.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Ne pas appliquer une formule avant d'avoir choisi le bon registre.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes et nature de la réponse.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(B(q)=\)</span><wbr><span class="arithmatex">\(R(q)-C(q)=\)</span><wbr><span class="arithmatex">\(6q-(2q+40)=\)</span><wbr><span class="arithmatex">\(\boxed{4q-40}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(4q-40&gt;0\Longleftrightarrow\)</span><wbr><span class="arithmatex">\( q&gt;10\)</span>. Donc <span class="arithmatex">\(\boxed{q&gt;10}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(\frac{210-200}{200}=\)</span><wbr><span class="arithmatex">\(0{,}05\)</span>, soit <span class="arithmatex">\(\boxed{5\,\%}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(u(1)=\)</span><wbr><span class="arithmatex">\(1{,}05\times200=\)</span><wbr><span class="arithmatex">\(\boxed{210}\)</span>.</li>
-    <li value="5">Relevé hebdomadaire : <strong class="auto-resultat">suite</strong>.</li>
-    <li value="6">Valeurs réelles possibles : <strong class="auto-resultat">fonction</strong>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{5}\)</span> (N04 : image par la formule)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{3}\)</span> (N05 : taux de variation)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{28}\)</span> (N08 : terme explicite)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{34}\)</span> (N09 : terme de rang n)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{+4\,\%}\)</span> (N10 : évolution d'un modèle)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{3}\)</span> (N11 : pente de la tangente)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Avant de calculer, décider si la situation est discrète, continue, algébrique ou graphique.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> L'interprétation finale fait partie de la réponse attendue.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(2\times4-3\)</span>. Q2 : <span class="arithmatex">\(\frac{12-3}{4-1}\)</span>. Q4 : <span class="arithmatex">\(u(0)+10r\)</span>. Q6 : <span class="arithmatex">\(\frac{8-2}{3-1}\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q1 : <span class="arithmatex">\((-2)^2=+4\)</span>.</div>
 
 ## Série B — Dériver pour optimiser
 
@@ -127,11 +126,12 @@ description: "23 questions d'automatismes de Première STMG (synthèse d’analy
 </div>
 
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\(u(n)=150\times1{,}02^n\)</span>. Calculer <span class="arithmatex">\(u(1)\)</span>.</li>
-<li value="2"><span class="arithmatex">\(f(x)=3x^2-5x+1\)</span>. Donner <span class="arithmatex">\(f'(x)\)</span>.</li>
-<li value="3"><span class="arithmatex">\(f'(x)&lt;0\)</span> sur un intervalle <span class="arithmatex">\(I\)</span>. Donner le sens de variation de <span class="arithmatex">\(f\)</span> sur <span class="arithmatex">\(I\)</span>.</li>
-<li value="4">Comment nomme-t-on une quantité produite pour laquelle le bénéfice est nul ?</li>
-<li value="5">Une quantité est relevée chaque mois, <span class="arithmatex">\(n=0;1;2;\ldots\)</span>. Quel objet mathématique permet de la modéliser ?</li>
+<li value="1"><span class="arithmatex">\(f(x)=x^3-6x+1\)</span>. Donner <span class="arithmatex">\(f'(x)\)</span>.</li>
+<li value="2"><span class="arithmatex">\(f'(x)=2-x\)</span>. Sur quel intervalle <span class="arithmatex">\(f\)</span> est-elle croissante ?</li>
+<li value="3">Résoudre <span class="arithmatex">\((x-3)(x+5)=0\)</span>.</li>
+<li value="4"><span class="arithmatex">\(f(x)=2x^2-5\)</span>. Donner le sommet de la parabole.</li>
+<li value="5">Une baisse de <span class="arithmatex">\(20\,\%\)</span> est suivie d'une hausse de <span class="arithmatex">\(25\,\%\)</span>. Donner le taux global.</li>
+<li value="6">Calculer la moyenne de <span class="arithmatex">\(6\,;8\,;10\,;12\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -142,11 +142,12 @@ description: "23 questions d'automatismes de Première STMG (synthèse d’analy
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(\boxed{u(1)=153}\)</span></li>
-    <li value="2"><span class="arithmatex">\(\boxed{f'(x)=6x-5}\)</span></li>
-    <li value="3">Strictement décroissante sur <span class="arithmatex">\(I\)</span>.</li>
-    <li value="4">Un seuil de rentabilité.</li>
-    <li value="5">Une suite numérique.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{3x^2-6}\)</span> (N12 : dériver)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{]-\infty;2]}\)</span> (N13 : variations)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{3}\)</span> et <span class="arithmatex">\(\boxed{-5}\)</span> (N07 : racines)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{S(0;-5)}\)</span> (N06 : sommet)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{0\,\%}\)</span> (N02 : évolutions successives)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{9}\)</span> (statistiques)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

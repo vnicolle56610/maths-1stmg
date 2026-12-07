@@ -20,11 +20,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Signe de la dérivée",
+   "theme": "Réactivation — notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Associer signe de <span class=\"arithmatex\">\\(f'\\)<\/span> et variations de <span class=\"arithmatex\">\\(f\\)<\/span>.",
+   "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite. Tableau 3pt",
    "qcm": false,
-   "figure": ""
+   "figure": "<div class=\"auto-figure\"><table class=\"auto-tableau\"><tr><th><\/th><th>Satisfait<\/th><th>Insatisfait<\/th><\/tr><tr><th>Abonné<\/th><td><span class=\"arithmatex\">\\(30\\)<\/span><\/td><td><span class=\"arithmatex\">\\(10\\)<\/span><\/td><\/tr><tr><th>Non abonné<\/th><td><span class=\"arithmatex\">\\(20\\)<\/span><\/td><td><span class=\"arithmatex\">\\(40\\)<\/span><\/td><\/tr><tr><th><\/th><\/tr><\/table><\/div>"
   },
   {
    "lettre": "B",
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N13-A1",
    "serie": "A",
-   "theme": "Signe de la dérivée",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Si <span class=\"arithmatex\">\\(f'(x)&gt;0\\)<\/span> sur un intervalle, <span class=\"arithmatex\">\\(f\\)<\/span> est <span class=\"arithmatex\">\\(\\ldots\\)<\/span>",
+   "enonce": "<span class=\"arithmatex\">\\(f(x)=x^3-3x^2+2\\)<\/span>. Donner <span class=\"arithmatex\">\\(f'(x)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\text{croissante}}\\)<\/span>.",
-   "methode": "Quand <span class=\"arithmatex\">\\(f'\\)<\/span> est positive, les pentes des tangentes sont positives : la fonction monte."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{3x^2-6x}\\)<\/span> (N12 : dériver)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\(\\frac1{1{,}25}=0{,}8\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(a&gt;0\\)<\/span> : négatif entre les racines. Q6 : <span class=\"arithmatex\">\\(250\\times0{,}88\\)<\/span>."
   },
   {
    "id": "N13-A2",
    "serie": "A",
-   "theme": "Signe de la dérivée",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Si <span class=\"arithmatex\">\\(f'(x)&lt;0\\)<\/span> sur un intervalle, <span class=\"arithmatex\">\\(f\\)<\/span> est <span class=\"arithmatex\">\\(\\ldots\\)<\/span>",
+   "enonce": "Donner le signe de <span class=\"arithmatex\">\\((x-2)(x+3)\\)<\/span> pour <span class=\"arithmatex\">\\(x=0\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\text{décroissante}}\\)<\/span>.",
-   "methode": "Quand <span class=\"arithmatex\">\\(f'\\)<\/span> est positive, les pentes des tangentes sont positives : la fonction monte."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\text{négatif}}\\)<\/span> (N07 : signe)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\(\\frac1{1{,}25}=0{,}8\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(a&gt;0\\)<\/span> : négatif entre les racines. Q6 : <span class=\"arithmatex\">\\(250\\times0{,}88\\)<\/span>."
   },
   {
    "id": "N13-A3",
    "serie": "A",
-   "theme": "Signe de la dérivée",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Si <span class=\"arithmatex\">\\(f'(x)=0\\)<\/span> sur tout un intervalle, <span class=\"arithmatex\">\\(f\\)<\/span> est <span class=\"arithmatex\">\\(\\ldots\\)<\/span>",
+   "enonce": "Une hausse de <span class=\"arithmatex\">\\(25\\,\\%\\)<\/span> est suivie de l'évolution réciproque. Donner son taux.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\text{constante}}\\)<\/span>.",
-   "methode": "Quand <span class=\"arithmatex\">\\(f'\\)<\/span> est positive, les pentes des tangentes sont positives : la fonction monte."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-20\\,\\%}\\)<\/span> (N02 : évolution réciproque)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\(\\frac1{1{,}25}=0{,}8\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(a&gt;0\\)<\/span> : négatif entre les racines. Q6 : <span class=\"arithmatex\">\\(250\\times0{,}88\\)<\/span>."
   },
   {
    "id": "N13-A4",
    "serie": "A",
-   "theme": "Signe de la dérivée",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Sur <span class=\"arithmatex\">\\([0;4]\\)<\/span>, <span class=\"arithmatex\">\\(f'\\)<\/span> est positive puis négative. <span class=\"arithmatex\">\\(f\\)<\/span> augmente puis <span class=\"arithmatex\">\\(\\ldots\\)<\/span>",
+   "enonce": "Sur quel intervalle <span class=\"arithmatex\">\\((x-1)(x-4)\\)<\/span> est-il négatif ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\text{diminue}}\\)<\/span>.",
-   "methode": "Quand <span class=\"arithmatex\">\\(f'\\)<\/span> est positive, les pentes des tangentes sont positives : la fonction monte."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{]1;4[}\\)<\/span> (N07 : signe d'une forme factorisée)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\(\\frac1{1{,}25}=0{,}8\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(a&gt;0\\)<\/span> : négatif entre les racines. Q6 : <span class=\"arithmatex\">\\(250\\times0{,}88\\)<\/span>."
   },
   {
    "id": "N13-A5",
    "serie": "A",
-   "theme": "Signe de la dérivée",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Sur <span class=\"arithmatex\">\\([0;5]\\)<\/span>, <span class=\"arithmatex\">\\(f'\\)<\/span> est négative puis positive. <span class=\"arithmatex\">\\(f\\)<\/span> diminue puis <span class=\"arithmatex\">\\(\\ldots\\)<\/span>",
+   "enonce": "Tableau : un client non abonné est choisi. Donner la probabilité qu'il soit satisfait.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\text{augmente}}\\)<\/span>.",
-   "methode": "Quand <span class=\"arithmatex\">\\(f'\\)<\/span> est positive, les pentes des tangentes sont positives : la fonction monte."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\tfrac{20}{60}=\\tfrac13}\\)<\/span> (probabilités)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\(\\frac1{1{,}25}=0{,}8\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(a&gt;0\\)<\/span> : négatif entre les racines. Q6 : <span class=\"arithmatex\">\\(250\\times0{,}88\\)<\/span>."
   },
   {
    "id": "N13-A6",
    "serie": "A",
-   "theme": "Signe de la dérivée",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Un maximum local apparaît souvent quand <span class=\"arithmatex\">\\(f'\\)<\/span> passe de <span class=\"arithmatex\">\\(+\\)<\/span> à <span class=\"arithmatex\">\\(\\ldots\\)<\/span>",
+   "enonce": "Une quantité de <span class=\"arithmatex\">\\(250\\)<\/span> baisse de <span class=\"arithmatex\">\\(12\\,\\%\\)<\/span>. Donner la valeur finale.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-}\\)<\/span>.",
-   "methode": "Quand <span class=\"arithmatex\">\\(f'\\)<\/span> est positive, les pentes des tangentes sont positives : la fonction monte."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{220}\\)<\/span> (valeur finale)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\(\\frac1{1{,}25}=0{,}8\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(a&gt;0\\)<\/span> : négatif entre les racines. Q6 : <span class=\"arithmatex\">\\(250\\times0{,}88\\)<\/span>."
   },
   {
    "id": "N13-B1",
@@ -323,11 +323,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(f'(x)=2x-4\\)<\/span>. Pour quelle valeur de <span class=\"arithmatex\">\\(x\\)<\/span> le signe de <span class=\"arithmatex\">\\(f'(x)\\)<\/span> change-t-il ?",
+   "enonce": "Une suite croissante a pour termes <span class=\"arithmatex\">\\(u(0)=12\\)<\/span>, <span class=\"arithmatex\">\\(u(1)=25\\)<\/span>, <span class=\"arithmatex\">\\(u(2)=40\\)<\/span>, <span class=\"arithmatex\">\\(u(3)=57\\)<\/span>. Donner le plus petit <span class=\"arithmatex\">\\(n\\)<\/span> tel que <span class=\"arithmatex\">\\(u(n)&gt;50\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x=2}\\)<\/span>",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{n=3}\\)<\/span> (retour N10 : seuil)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
@@ -335,11 +335,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "Que désigne le coût minimal : une quantité produite ou une valeur du coût ?",
+   "enonce": "<span class=\"arithmatex\">\\(f(x)=x^2\\)<\/span>. Donner le coefficient directeur de la sécante entre <span class=\"arithmatex\">\\(x=1\\)<\/span> et <span class=\"arithmatex\">\\(x=3\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "La plus petite valeur du coût.",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{4}\\)<\/span> (retour N11 : <span class=\"arithmatex\">\\(\\tfrac{9-1}{3-1}\\)<\/span>)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]

@@ -13,40 +13,37 @@ description: "24 questions d'automatismes de Première STMG (synthèse annuelle 
 [📖 Revoir la notion](../notions/N20-synthese-annuelle-epreuve.md){ .md-button }
 </div>
 
-## Série A — N20 - Synthèse annuelle et préparation à l'épreuve anticipée
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Réactiver évolutions, calcul algébrique et lecture rapide.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite. Tableau 3pt
 </div>
 
+<div class="auto-figure"><table class="auto-tableau"><tr><th></th><th>Satisfait</th><th>Insatisfait</th></tr><tr><th>Abonné</th><td><span class="arithmatex">\(30\)</span></td><td><span class="arithmatex">\(10\)</span></td></tr><tr><th>Non abonné</th><td><span class="arithmatex">\(20\)</span></td><td><span class="arithmatex">\(40\)</span></td></tr><tr><th></th></tr></table></div>
+
 <ol class="auto-questions">
-<li value="1">Un prix de <span class="arithmatex">\(80\)</span> euros augmente de <span class="arithmatex">\(25\,\%\)</span>. Donner le nouveau prix.</li>
-<li value="2">Une baisse de <span class="arithmatex">\(20\,\%\)</span> correspond au coefficient multiplicateur <span class="arithmatex">\(\ldots\)</span></li>
-<li value="3">Développer : <span class="arithmatex">\(3(x-2)\)</span>.</li>
-<li value="4">Factoriser : <span class="arithmatex">\(5x+15\)</span>.</li>
-<li value="5">Résoudre mentalement : <span class="arithmatex">\(2x-6=0\)</span>.</li>
-<li value="6">Si <span class="arithmatex">\(f(x)=2x+1\)</span>, calculer <span class="arithmatex">\(f(4)\)</span>.</li>
+<li value="1"><span class="arithmatex">\(u(n)=4n-3\)</span>. Calculer <span class="arithmatex">\(u(5)\)</span>.</li>
+<li value="2"><span class="arithmatex">\(u(n)=12+3n\)</span>. Donner le plus petit <span class="arithmatex">\(n\)</span> tel que <span class="arithmatex">\(u(n)&gt;30\)</span>.</li>
+<li value="3">La tangente en <span class="arithmatex">\(2\)</span> passe par <span class="arithmatex">\((2\,;1)\)</span> et <span class="arithmatex">\((4\,;5)\)</span>. Donner <span class="arithmatex">\(f'(2)\)</span>.</li>
+<li value="4">Nuage : <span class="arithmatex">\(x=2\,;4\,;6\)</span> et <span class="arithmatex">\(y=3\,;5\,;10\)</span>. Point moyen ?</li>
+<li value="5">Droite <span class="arithmatex">\(y=1{,}5x+2\)</span> : prévision pour <span class="arithmatex">\(x=10\)</span> ?</li>
+<li value="6">Tableau : un client abonné est choisi ; probabilité qu'il soit satisfait ?</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Pour une évolution, passer par le coefficient multiplicateur.</li><li>Factoriser, c'est faire apparaître un facteur commun.</li><li>Une image se calcule en remplaçant <span class="arithmatex">\(x\)</span>.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Une hausse de <span class="arithmatex">\(25\,\%\)</span> ne signifie pas multiplier par <span class="arithmatex">\(25\)</span>.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(80\times1{,}25=\)</span><wbr><span class="arithmatex">\(\boxed{100}\)</span> euros.</li>
-    <li value="2">Baisser de <span class="arithmatex">\(20\,\%\)</span>, c'est multiplier par <span class="arithmatex">\(\boxed{0{,}8}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(3(x-2)=\boxed{3x-6}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(5x+15=\boxed{5(x+3)}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(2x-6=0\Longleftrightarrow\)</span><wbr><span class="arithmatex">\( x=\boxed{3}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(f(4)=\)</span><wbr><span class="arithmatex">\(2\times4+1=\)</span><wbr><span class="arithmatex">\(\boxed{9}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{17}\)</span> (N08 : terme explicite)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{7}\)</span> (N10 : seuil)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{2}\)</span> (N11 : pente de la tangente)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{G(4\,;6)}\)</span> (N15 : point moyen)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{17}\)</span> (N16 : prévision)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{\tfrac34}\)</span> (N17 : probabilité conditionnelle)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Les automatismes sécurisent les exercices longs. Écrire une étape claire suffit souvent.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Ne pas confondre image <span class="arithmatex">\(f(4)\)</span> et antécédent de <span class="arithmatex">\(4\)</span>.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q2 : <span class="arithmatex">\(3n&gt;18\)</span> donc <span class="arithmatex">\(n&gt;6\)</span>. Q3 : <span class="arithmatex">\(\frac{5-1}{4-2}\)</span>. Q4 : <span class="arithmatex">\(\frac{12}3\)</span> et <span class="arithmatex">\(\frac{18}3\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q2 : <span class="arithmatex">\(n=6\)</span> donne exactement <span class="arithmatex">\(30\)</span>, pas plus.</div>
 
 ## Série B — N20 - Synthèse annuelle et préparation à l'épreuve anticipée
 
@@ -127,12 +124,12 @@ description: "24 questions d'automatismes de Première STMG (synthèse annuelle 
 </div>
 
 <ol class="auto-questions">
-<li value="1">Donner le taux d'évolution global d'une hausse de <span class="arithmatex">\(10\,\%\)</span> suivie d'une baisse de <span class="arithmatex">\(10\,\%\)</span>.</li>
-<li value="2">Résoudre <span class="arithmatex">\((x-4)(x+1)=0\)</span>.</li>
-<li value="3"><span class="arithmatex">\(u_{n+1}=u_n+7\)</span>. Donner la nature de la suite.</li>
-<li value="4"><span class="arithmatex">\(f(x)=2x^3-5x\)</span>. Donner <span class="arithmatex">\(f'(x)\)</span>.</li>
-<li value="5"><span class="arithmatex">\(P_A(B)=0{,}25\)</span>, <span class="arithmatex">\(P(A)=0{,}4\)</span>. Calculer <span class="arithmatex">\(P(A\cap B)\)</span>.</li>
-<li value="6"><span class="arithmatex">\(X\)</span> suit une loi de Bernoulli de paramètre <span class="arithmatex">\(0{,}3\)</span>. Donner <span class="arithmatex">\(E(X)\)</span>.</li>
+<li value="1"><span class="arithmatex">\(P(A)=0{,}6\)</span> et <span class="arithmatex">\(P_A(B)=0{,}5\)</span>. Calculer <span class="arithmatex">\(P(A\cap B)\)</span>.</li>
+<li value="2"><span class="arithmatex">\(X\)</span> prend les valeurs <span class="arithmatex">\(1\,;2\,;5\)</span> avec les probabilités <span class="arithmatex">\(0{,}5\,;0{,}3\,;0{,}2\)</span>. Calculer <span class="arithmatex">\(E(X)\)</span>.</li>
+<li value="3"><span class="arithmatex">\(f(x)=2x^3-x\)</span>. Donner <span class="arithmatex">\(f'(x)\)</span>.</li>
+<li value="4"><span class="arithmatex">\(f'(x)=x-3\)</span> sur <span class="arithmatex">\(]3\,;+\infty[\)</span>. Quel est le sens de variation de <span class="arithmatex">\(f\)</span> ?</li>
+<li value="5"><span class="arithmatex">\((u(n))\)</span> est arithmétique de raison <span class="arithmatex">\(5\)</span> et <span class="arithmatex">\(u(0)=2\)</span>. Calculer <span class="arithmatex">\(u(6)\)</span>.</li>
+<li value="6">Une hausse de <span class="arithmatex">\(10\,\%\)</span> est suivie d'une hausse de <span class="arithmatex">\(20\,\%\)</span>. Donner le taux global.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -143,12 +140,12 @@ description: "24 questions d'automatismes de Première STMG (synthèse annuelle 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(\boxed{-1\,\%}\)</span></li>
-    <li value="2"><span class="arithmatex">\(\boxed{\mathscr S=\{-1;4\}}\)</span></li>
-    <li value="3">Arithmétique, de raison <span class="arithmatex">\(7\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(\boxed{f'(x)=6x^2-5}\)</span></li>
-    <li value="5"><span class="arithmatex">\(\boxed{0{,}10}\)</span></li>
-    <li value="6"><span class="arithmatex">\(\boxed{E(X)=0{,}3}\)</span></li>
+    <li value="1"><span class="arithmatex">\(\boxed{0{,}3}\)</span> (N18 : probabilité d'un chemin)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{2{,}1}\)</span> (N19 : espérance)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{6x^2-1}\)</span> (N12 : dériver)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{\text{croissante}}\)</span> (N13 : variations)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{32}\)</span> (N09 : terme de rang n)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{+32\,\%}\)</span> (N02 : évolutions successives)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

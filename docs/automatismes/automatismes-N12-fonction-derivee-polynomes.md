@@ -13,40 +13,39 @@ description: "24 questions d'automatismes de Première STMG (fonction dérivée 
 [📖 Revoir la notion](../notions/N12-fonction-derivee-polynomes.md){ .md-button }
 </div>
 
-## Série A — Dérivées de base
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Calculer les dérivées de fonctions simples.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Si <span class="arithmatex">\(f(x)=x^2\)</span>, donner <span class="arithmatex">\(f'(x)\)</span>.</li>
-<li value="2">Si <span class="arithmatex">\(g(x)=x^3\)</span>, donner <span class="arithmatex">\(g'(x)\)</span>.</li>
-<li value="3">Si <span class="arithmatex">\(h(x)=7\)</span>, donner <span class="arithmatex">\(h'(x)\)</span>.</li>
-<li value="4">Si <span class="arithmatex">\(p(x)=5x\)</span>, donner <span class="arithmatex">\(p'(x)\)</span>.</li>
-<li value="5">Si <span class="arithmatex">\(q(x)=3x^2\)</span>, donner <span class="arithmatex">\(q'(x)\)</span>.</li>
-<li value="6">Si <span class="arithmatex">\(r(x)=-2x^3\)</span>, donner <span class="arithmatex">\(r'(x)\)</span>.</li>
+<li value="1">Tangente en <span class="arithmatex">\(2\)</span> : <span class="arithmatex">\(y=5x-3\)</span>. Donner <span class="arithmatex">\(f'(2)\)</span> et <span class="arithmatex">\(f(2)\)</span>.</li>
+<li value="2">Réduire <span class="arithmatex">\(4x-3(x-2)\)</span>.</li>
+<li value="3"><span class="arithmatex">\(f(x)=-x^2+5\)</span>. Calculer <span class="arithmatex">\(f(-2)\)</span>.</li>
+<li value="4">Termes <span class="arithmatex">\(5\,;10\,;20\,;40\)</span> : donner le modèle et la raison.</li>
+<li value="5">Coefficient directeur de <span class="arithmatex">\((AB)\)</span>, <span class="arithmatex">\(A(-1\,;1)\)</span> et <span class="arithmatex">\(B(2\,;7)\)</span> ?</li>
+<li value="6"><span class="arithmatex">\(14\)</span> gauchers sur <span class="arithmatex">\(40\)</span> élèves : fréquence en pourcentage ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Mémoriser : <span class="arithmatex">\((x^2)'=2x\)</span> et <span class="arithmatex">\((x^3)'=3x^2\)</span>.</li><li>Une constante a une dérivée nulle.</li><li>Le coefficient multiplicatif reste devant.</li></ul>
-    <p><strong>Vigilance</strong></p><p>La dérivée de <span class="arithmatex">\(x^3\)</span> n'est pas <span class="arithmatex">\(3x\)</span>, mais <span class="arithmatex">\(3x^2\)</span>.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes et nature de la réponse.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(\boxed{f'(x)=2x}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(\boxed{g'(x)=3x^2}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(\boxed{h'(x)=0}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(\boxed{p'(x)=5}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(\boxed{q'(x)=6x}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(\boxed{r'(x)=-6x^2}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{f'(2)=5}\)</span> et <span class="arithmatex">\(\boxed{f(2)=7}\)</span> (N11 : tangente)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{x+6}\)</span> (N03 : calcul algébrique)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{1}\)</span> (N06 : image par <span class="arithmatex">\(ax^2+c\)</span>)</li>
+    <li value="4">géométrique, raison <span class="arithmatex">\(\boxed{2}\)</span> (N09 : modèle et raison)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{2}\)</span> (N05 : coefficient directeur)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{35\,\%}\)</span> (fréquence)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> On dérive terme par terme en gardant les coefficients.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Une fonction constante a une courbe horizontale : pente nulle.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(f(2)=5\times2-3\)</span>. Q2 : <span class="arithmatex">\(-3\times(-2)=+6\)</span>. Q3 : <span class="arithmatex">\((-2)^2=4\)</span>. Q4 : <span class="arithmatex">\(\frac{10}5=\frac{20}{10}\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : <span class="arithmatex">\(-x^2\)</span> s'écrit <span class="arithmatex">\(-(-2)^2=-4\)</span>, puis <span class="arithmatex">\(-4+5\)</span>.</div>
 
 ## Série B — Linéarité
 
@@ -131,8 +130,8 @@ description: "24 questions d'automatismes de Première STMG (fonction dérivée 
 <li value="2"><span class="arithmatex">\(g(x)=3x^3\)</span>. Donner <span class="arithmatex">\(g'(x)\)</span>.</li>
 <li value="3"><span class="arithmatex">\(h(x)=4x-7\)</span>. Donner <span class="arithmatex">\(h'(x)\)</span>.</li>
 <li value="4"><span class="arithmatex">\(f'(2)=0\)</span>. Donner la direction de la tangente en <span class="arithmatex">\(2\)</span>.</li>
-<li value="5"><span class="arithmatex">\(f(x)=x^2+1\)</span>. Calculer <span class="arithmatex">\(f'(2)\)</span>.</li>
-<li value="6">Dans <span class="arithmatex">\(y=f'(a)(x-a)+f(a)\)</span>, que représente <span class="arithmatex">\(f'(a)\)</span> pour la tangente ?</li>
+<li value="5">Une suite géométrique a pour raison <span class="arithmatex">\(1{,}05\)</span>. Donner le taux d'évolution d'un terme au suivant.</li>
+<li value="6"><span class="arithmatex">\(u(0)=5\)</span> et <span class="arithmatex">\(u(n+1)=u(n)-3\)</span>. Calculer <span class="arithmatex">\(u(3)\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -147,8 +146,8 @@ description: "24 questions d'automatismes de Première STMG (fonction dérivée 
     <li value="2"><span class="arithmatex">\(\boxed{g'(x)=9x^2}\)</span></li>
     <li value="3"><span class="arithmatex">\(\boxed{h'(x)=4}\)</span></li>
     <li value="4">Horizontale.</li>
-    <li value="5"><span class="arithmatex">\(\boxed{f'(2)=4}\)</span></li>
-    <li value="6">Son coefficient directeur.</li>
+    <li value="5"><span class="arithmatex">\(\boxed{+5\,\%}\)</span> (retour N10)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{-4}\)</span> (retour N08)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

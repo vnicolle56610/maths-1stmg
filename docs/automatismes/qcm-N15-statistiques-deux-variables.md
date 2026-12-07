@@ -20,11 +20,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Calculer un point moyen",
+   "theme": "Réactivation — notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Calculer rapidement les coordonnées d'un point moyen.",
+   "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.",
    "qcm": false,
-   "figure": ""
+   "figure": "<div class=\"auto-figure\"><img src=\"../figures/N15-statistiques-deux-variables-61debcb7e5.svg\" alt=\"Figure de la série A\" width=\"373\"><\/div>"
   },
   {
    "lettre": "B",
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N15-A1",
    "serie": "A",
-   "theme": "Calculer un point moyen",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Pour <span class=\"arithmatex\">\\(x:1;2;3;4\\)<\/span>, calculer la moyenne de <span class=\"arithmatex\">\\(x\\)<\/span>.",
+   "enonce": "Calculer la moyenne de <span class=\"arithmatex\">\\(4\\,;7\\,;9\\,;12\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\bar x=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\frac{1+2+3+4}{4}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\frac{10}{4}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{2{,}5}\\)<\/span>.",
-   "methode": "Le point moyen a pour coordonnées les moyennes des deux séries."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{8}\\)<\/span> (statistiques)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\frac{4+7+9+12}{4}\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(-(3x+5)=-3x-5\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(2x\\geq8\\)<\/span>."
   },
   {
    "id": "N15-A2",
    "serie": "A",
-   "theme": "Calculer un point moyen",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Pour <span class=\"arithmatex\">\\(y:12;15;16;21\\)<\/span>, calculer la moyenne de <span class=\"arithmatex\">\\(y\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(A(-2\\,;3)\\)<\/span>. Donner les coordonnées de son symétrique par rapport à l'axe des ordonnées.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\bar y=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\frac{12+15+16+21}{4}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\frac{64}{4}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{16}\\)<\/span>.",
-   "methode": "Le point moyen a pour coordonnées les moyennes des deux séries."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{(2\\,;3)}\\)<\/span> (N04 : repère)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\frac{4+7+9+12}{4}\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(-(3x+5)=-3x-5\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(2x\\geq8\\)<\/span>."
   },
   {
    "id": "N15-A3",
    "serie": "A",
-   "theme": "Calculer un point moyen",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Donner les coordonnées du point moyen <span class=\"arithmatex\">\\(G\\)<\/span>.",
+   "enonce": "Écrire avec des inégalités : <span class=\"arithmatex\">\\(x\\in[-1\\,;3[\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(G(\\bar x;\\bar y)=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{(2{,}5;16)}\\)<\/span>.",
-   "methode": "Le point moyen a pour coordonnées les moyennes des deux séries."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-1\\leq x&lt;3}\\)<\/span> (N01 : intervalles)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\frac{4+7+9+12}{4}\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(-(3x+5)=-3x-5\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(2x\\geq8\\)<\/span>."
   },
   {
    "id": "N15-A4",
    "serie": "A",
-   "theme": "Calculer un point moyen",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Le point <span class=\"arithmatex\">\\(A(3;16)\\)<\/span> est-il au-dessus ou au-dessous de <span class=\"arithmatex\">\\(G(2{,}5;16)\\)<\/span> ?",
+   "enonce": "Réduire <span class=\"arithmatex\">\\(7x-(3x+5)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Même ordonnée que <span class=\"arithmatex\">\\(G\\)<\/span> : <strong class=\"auto-resultat\">ni au-dessus ni au-dessous<\/strong>.",
-   "methode": "Le point moyen a pour coordonnées les moyennes des deux séries."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{4x-5}\\)<\/span> (N03 : signe moins devant une parenthèse)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\frac{4+7+9+12}{4}\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(-(3x+5)=-3x-5\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(2x\\geq8\\)<\/span>."
   },
   {
    "id": "N15-A5",
    "serie": "A",
-   "theme": "Calculer un point moyen",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Le point <span class=\"arithmatex\">\\(B(4;21)\\)<\/span> a-t-il une ordonnée supérieure à la moyenne ?",
+   "enonce": "Pour quelles valeurs de <span class=\"arithmatex\">\\(x\\)<\/span> a-t-on <span class=\"arithmatex\">\\(2x-8\\geq0\\)<\/span> ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Oui, <span class=\"arithmatex\">\\(21&gt;16\\)<\/span> : <strong class=\"auto-resultat\">supérieure<\/strong>.",
-   "methode": "Le point moyen a pour coordonnées les moyennes des deux séries."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x\\geq4}\\)<\/span> (signe de <span class=\"arithmatex\">\\(ax+b\\)<\/span>)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\frac{4+7+9+12}{4}\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(-(3x+5)=-3x-5\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(2x\\geq8\\)<\/span>."
   },
   {
    "id": "N15-A6",
    "serie": "A",
-   "theme": "Calculer un point moyen",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Dans un nuage ventes/publicité, une tendance montante signifie quoi ?",
+   "enonce": "Figure 1 : résoudre graphiquement <span class=\"arithmatex\">\\(f(x)=4\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Quand la publicité augmente, les ventes ont tendance à <strong class=\"auto-resultat\">augmenter<\/strong>.",
-   "methode": "Le point moyen a pour coordonnées les moyennes des deux séries."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{S=\\{1\\,;5\\}}\\)<\/span> (lecture graphique)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\frac{4+7+9+12}{4}\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(-(3x+5)=-3x-5\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(2x\\geq8\\)<\/span>."
   },
   {
    "id": "N15-B1",
@@ -326,11 +326,23 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "Comment nomme-t-on un point très éloigné de la tendance générale du nuage ?",
+   "enonce": "<span class=\"arithmatex\">\\(f(0)=2\\)<\/span> et <span class=\"arithmatex\">\\(f(4)=14\\)<\/span>. Donner le taux de variation de <span class=\"arithmatex\">\\(f\\)<\/span> entre <span class=\"arithmatex\">\\(0\\)<\/span> et <span class=\"arithmatex\">\\(4\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Un point atypique.",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{3}\\)<\/span> (retour N05)",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
+  },
+  {
+   "id": "N15-D6",
+   "serie": "D",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(f(x)=-3x^2+1\\)<\/span>. Donner le sommet et l'ouverture de la parabole.",
+   "contexte": [],
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{S(0;1)}\\)<\/span>, vers le bas (retour N06)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]

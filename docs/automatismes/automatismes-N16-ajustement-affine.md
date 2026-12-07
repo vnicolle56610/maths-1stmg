@@ -1,11 +1,11 @@
 ---
 title: "Automatismes Première STMG – Ajustement affine, interpolation et extrapolation : exercices corrigés et entraînement interactif"
-description: "23 questions d'automatismes de Première STMG (ajustement affine, interpolation et extrapolation), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
+description: "24 questions d'automatismes de Première STMG (ajustement affine, interpolation et extrapolation), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N16 — Ajustement affine, interpolation et extrapolation
 
-23 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
+24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
 [⚡ Faire l'entraînement interactif](qcm-N16-ajustement-affine.md){ .md-button .md-button--primary }
@@ -13,40 +13,39 @@ description: "23 questions d'automatismes de Première STMG (ajustement affine, 
 [📖 Revoir la notion](../notions/N16-ajustement-affine.md){ .md-button }
 </div>
 
-## Série A — Utiliser une droite d'ajustement
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Calculer rapidement avec une droite donnée.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Pour la droite <span class="arithmatex">\(y=2x+5\)</span>, calculer <span class="arithmatex">\(y\)</span> si <span class="arithmatex">\(x=4\)</span>.</li>
-<li value="2">Avec <span class="arithmatex">\(y=2x+5\)</span>, calculer <span class="arithmatex">\(y\)</span> si <span class="arithmatex">\(x=10\)</span>.</li>
-<li value="3">Avec <span class="arithmatex">\(y=2x+5\)</span>, résoudre <span class="arithmatex">\(y=25\)</span>.</li>
-<li value="4">Dans <span class="arithmatex">\(y=2x+5\)</span>, quel est le coefficient directeur ?</li>
-<li value="5">Dans <span class="arithmatex">\(y=2x+5\)</span>, quelle est l'ordonnée à l'origine ?</li>
-<li value="6">Si <span class="arithmatex">\(x\)</span> augmente de <span class="arithmatex">\(1\)</span>, de combien <span class="arithmatex">\(y\)</span> augmente-t-il ?</li>
+<li value="1">Nuage : <span class="arithmatex">\(x\)</span> vaut <span class="arithmatex">\(1\,;2\,;3\)</span> et <span class="arithmatex">\(y\)</span> vaut <span class="arithmatex">\(2\,;4\,;9\)</span>. Donner le point moyen.</li>
+<li value="2">Coefficient directeur de <span class="arithmatex">\((AB)\)</span>, <span class="arithmatex">\(A(0\,;2)\)</span> et <span class="arithmatex">\(B(5\,;12)\)</span> ?</li>
+<li value="3">Donner <span class="arithmatex">\([1\,;5]\cap[3\,;9]\)</span>.</li>
+<li value="4"><span class="arithmatex">\(f(x)=3x^2-1\)</span>. Donner le sommet et l'ouverture de la parabole.</li>
+<li value="5">Calculer la moyenne de <span class="arithmatex">\(5\,;7\,;7\,;9\,;12\)</span>.</li>
+<li value="6">Une urne contient <span class="arithmatex">\(4\)</span> boules rouges et <span class="arithmatex">\(6\)</span> noires. Donner la probabilité de tirer une rouge.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Remplacer <span class="arithmatex">\(x\)</span> par la valeur demandée.</li><li>Dans <span class="arithmatex">\(y=ax+b\)</span>, <span class="arithmatex">\(a\)</span> est le coefficient directeur.</li><li>Résoudre <span class="arithmatex">\(2x+5=25\)</span> par équivalences.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Une valeur prévue par ajustement est une estimation, pas une certitude.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes et nature de la réponse.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(y=2\times4+5=\boxed{13}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(y=2\times10+5=\boxed{25}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(2x+5=25\Longleftrightarrow\)</span><wbr><span class="arithmatex">\( 2x=20\Longleftrightarrow\)</span><wbr><span class="arithmatex">\( x=\boxed{10}\)</span>.</li>
-    <li value="4">Le coefficient directeur est <span class="arithmatex">\(\boxed{2}\)</span>.</li>
-    <li value="5">L'ordonnée à l'origine est <span class="arithmatex">\(\boxed{5}\)</span>.</li>
-    <li value="6">Quand <span class="arithmatex">\(x\)</span> augmente de <span class="arithmatex">\(1\)</span>, <span class="arithmatex">\(y\)</span> augmente de <span class="arithmatex">\(\boxed{2}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{G(2\,;5)}\)</span> (N15 : point moyen)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{2}\)</span> (N05 : coefficient directeur)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{[3;5]}\)</span> (N01 : intersection)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{S(0;-1)}\)</span>, vers le haut (N06 : parabole)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{8}\)</span> (statistiques)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{\tfrac25}\)</span> (probabilités)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Une droite d'ajustement permet de prévoir une valeur par calcul sur le modèle.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Le calcul est exact dans le modèle, mais la prévision reste approximative pour les données réelles.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(\bar x=\frac{1+2+3}{3}\)</span>, <span class="arithmatex">\(\bar y=\frac{2+4+9}{3}\)</span>. Q3 : les deux conditions à la fois.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : l'intersection est plus petite que chaque intervalle.</div>
 
 ## Série B — Interpolation ou extrapolation
 
@@ -131,7 +130,8 @@ description: "23 questions d'automatismes de Première STMG (ajustement affine, 
 <li value="2">Pour <span class="arithmatex">\(y=3x-4\)</span> et <span class="arithmatex">\(x=5\)</span>, calculer <span class="arithmatex">\(y\)</span>.</li>
 <li value="3">Comment nomme-t-on une prévision hors de la plage de données observée ?</li>
 <li value="4">La droite <span class="arithmatex">\(y=2x+3\)</span> passe par le point moyen <span class="arithmatex">\(G(4;\overline y)\)</span>. Calculer <span class="arithmatex">\(\overline y\)</span>.</li>
-<li value="5"><span class="arithmatex">\(y=0{,}5x+20\)</span>, où <span class="arithmatex">\(x\)</span> est le nombre d'années depuis 2020. Estimer <span class="arithmatex">\(y\)</span> en 2030.</li>
+<li value="5">Donner les racines de <span class="arithmatex">\(-2(x-1)(x+6)\)</span>.</li>
+<li value="6"><span class="arithmatex">\((u(n))\)</span> est géométrique de raison <span class="arithmatex">\(2\)</span> et <span class="arithmatex">\(u(0)=3\)</span>. Calculer <span class="arithmatex">\(u(5)\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -146,7 +146,8 @@ description: "23 questions d'automatismes de Première STMG (ajustement affine, 
     <li value="2"><span class="arithmatex">\(\boxed{y=11}\)</span></li>
     <li value="3">Une extrapolation.</li>
     <li value="4"><span class="arithmatex">\(\boxed{\overline y=11}\)</span></li>
-    <li value="5"><span class="arithmatex">\(\boxed{y=25}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{1}\)</span> et <span class="arithmatex">\(\boxed{-6}\)</span> (retour N07)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{96}\)</span> (retour N09)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

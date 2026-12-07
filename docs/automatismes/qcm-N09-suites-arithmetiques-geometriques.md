@@ -20,11 +20,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Suites : réactiver les termes",
+   "theme": "Réactivation — notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Calculer des termes et reconnaître un mode de génération.",
+   "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.",
    "qcm": false,
-   "figure": ""
+   "figure": "<div class=\"auto-figure\"><img src=\"../figures/N09-suites-arithmetiques-geometriques-155eed053f.svg\" alt=\"Figure de la série A\" width=\"349\"><\/div>"
   },
   {
    "lettre": "B",
@@ -55,80 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N09-A1",
    "serie": "A",
-   "theme": "Suites : réactiver les termes",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Une suite vérifie <span class=\"arithmatex\">\\(u(0)=5\\)<\/span> et <span class=\"arithmatex\">\\(u(n+1)=u(n)+3\\)<\/span>. Calculer <span class=\"arithmatex\">\\(u(1)\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(u(0)=4\\)<\/span> et <span class=\"arithmatex\">\\(u(n+1)=u(n)+5\\)<\/span>. Calculer <span class=\"arithmatex\">\\(u(2)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(u(1)=5+3=\\boxed{8}\\)<\/span>.",
-   "methode": "Une relation de récurrence donne le terme suivant à partir du terme précédent."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{14}\\)<\/span> (N08 : termes)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\(0{,}9\\times0{,}9=0{,}81\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(-(2x-3)=-2x+3\\)<\/span>. Q6 : ordonnée à l'origine <span class=\"arithmatex\">\\(3\\)<\/span>, puis la pente."
   },
   {
    "id": "N09-A2",
    "serie": "A",
-   "theme": "Suites : réactiver les termes",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Avec la même suite, calculer <span class=\"arithmatex\">\\(u(2)\\)<\/span>.",
-   "contexte": [
-    "<strong>Q1.<\/strong> Une suite vérifie <span class=\"arithmatex\">\\(u(0)=5\\)<\/span> et <span class=\"arithmatex\">\\(u(n+1)=u(n)+3\\)<\/span>. Calculer <span class=\"arithmatex\">\\(u(1)\\)<\/span>."
-   ],
+   "enonce": "Un prix de <span class=\"arithmatex\">\\(60\\)<\/span> € augmente de <span class=\"arithmatex\">\\(20\\,\\%\\)<\/span>. Donner le nouveau prix.",
+   "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(u(2)=8+3=\\boxed{11}\\)<\/span>.",
-   "methode": "Une relation de récurrence donne le terme suivant à partir du terme précédent."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{72\\ \\text{€}}\\)<\/span> (N02 : évolution)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\(0{,}9\\times0{,}9=0{,}81\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(-(2x-3)=-2x+3\\)<\/span>. Q6 : ordonnée à l'origine <span class=\"arithmatex\">\\(3\\)<\/span>, puis la pente."
   },
   {
    "id": "N09-A3",
    "serie": "A",
-   "theme": "Suites : réactiver les termes",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Une suite vérifie <span class=\"arithmatex\">\\(v(0)=4\\)<\/span> et <span class=\"arithmatex\">\\(v(n+1)=2v(n)\\)<\/span>. Calculer <span class=\"arithmatex\">\\(v(1)\\)<\/span>.",
+   "enonce": "Une baisse de <span class=\"arithmatex\">\\(10\\,\\%\\)<\/span> est suivie d'une baisse de <span class=\"arithmatex\">\\(10\\,\\%\\)<\/span>. Donner le taux d'évolution global.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(v(1)=2\\times4=\\boxed{8}\\)<\/span>.",
-   "methode": "Une relation de récurrence donne le terme suivant à partir du terme précédent."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-19\\,\\%}\\)<\/span> (N02 : évolutions successives)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\(0{,}9\\times0{,}9=0{,}81\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(-(2x-3)=-2x+3\\)<\/span>. Q6 : ordonnée à l'origine <span class=\"arithmatex\">\\(3\\)<\/span>, puis la pente."
   },
   {
    "id": "N09-A4",
    "serie": "A",
-   "theme": "Suites : réactiver les termes",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Avec la même suite, calculer <span class=\"arithmatex\">\\(v(2)\\)<\/span>.",
-   "contexte": [
-    "<strong>Q1.<\/strong> Une suite vérifie <span class=\"arithmatex\">\\(u(0)=5\\)<\/span> et <span class=\"arithmatex\">\\(u(n+1)=u(n)+3\\)<\/span>. Calculer <span class=\"arithmatex\">\\(u(1)\\)<\/span>.",
-    "<strong>Q2.<\/strong> Avec la même suite, calculer <span class=\"arithmatex\">\\(u(2)\\)<\/span>.",
-    "<strong>Q3.<\/strong> Une suite vérifie <span class=\"arithmatex\">\\(v(0)=4\\)<\/span> et <span class=\"arithmatex\">\\(v(n+1)=2v(n)\\)<\/span>. Calculer <span class=\"arithmatex\">\\(v(1)\\)<\/span>."
-   ],
+   "enonce": "<span class=\"arithmatex\">\\(f(x)=-2x^2+3\\)<\/span>. Donner le sommet de la parabole et son ouverture.",
+   "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(v(2)=2\\times8=\\boxed{16}\\)<\/span>.",
-   "methode": "Une relation de récurrence donne le terme suivant à partir du terme précédent."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{S(0;3)}\\)<\/span>, ouverte vers le bas (N06 : parabole)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\(0{,}9\\times0{,}9=0{,}81\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(-(2x-3)=-2x+3\\)<\/span>. Q6 : ordonnée à l'origine <span class=\"arithmatex\">\\(3\\)<\/span>, puis la pente."
   },
   {
    "id": "N09-A5",
    "serie": "A",
-   "theme": "Suites : réactiver les termes",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Dans le tableau <span class=\"arithmatex\">\\(n:0;1;2;3\\)<\/span> et <span class=\"arithmatex\">\\(w(n):7;10;13;16\\)<\/span>, quelle est la différence constante ?",
+   "enonce": "Réduire <span class=\"arithmatex\">\\(5x-(2x-3)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "La différence constante est <span class=\"arithmatex\">\\(\\boxed{3}\\)<\/span>.",
-   "methode": "Une relation de récurrence donne le terme suivant à partir du terme précédent."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{3x+3}\\)<\/span> (calcul)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\(0{,}9\\times0{,}9=0{,}81\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(-(2x-3)=-2x+3\\)<\/span>. Q6 : ordonnée à l'origine <span class=\"arithmatex\">\\(3\\)<\/span>, puis la pente."
   },
   {
    "id": "N09-A6",
    "serie": "A",
-   "theme": "Suites : réactiver les termes",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Dans le tableau <span class=\"arithmatex\">\\(n:0;1;2;3\\)<\/span> et <span class=\"arithmatex\">\\(z(n):3;6;12;24\\)<\/span>, quel est le coefficient multiplicateur constant ?",
+   "enonce": "Figure 1 : donner l'équation réduite de la droite <span class=\"arithmatex\">\\(\\mathscr{D}\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Le coefficient multiplicateur constant est <span class=\"arithmatex\">\\(\\boxed{2}\\)<\/span>.",
-   "methode": "Une relation de récurrence donne le terme suivant à partir du terme précédent."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{y=-2x+3}\\)<\/span> (droite tracée)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\(0{,}9\\times0{,}9=0{,}81\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(-(2x-3)=-2x+3\\)<\/span>. Q6 : ordonnée à l'origine <span class=\"arithmatex\">\\(3\\)<\/span>, puis la pente."
   },
   {
    "id": "N09-B1",
@@ -331,11 +325,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "Donner le coefficient multiplicateur d'une baisse annuelle de <span class=\"arithmatex\">\\(12\\,\\%\\)<\/span>.",
+   "enonce": "Donner le signe de <span class=\"arithmatex\">\\((x-1)(x-5)\\)<\/span> pour <span class=\"arithmatex\">\\(x=3\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{0{,}88}\\)<\/span>",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\text{négatif}}\\)<\/span> (retour N07)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
@@ -343,11 +337,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "Une suite arithmétique est strictement croissante. Donner le signe de sa raison.",
+   "enonce": "<span class=\"arithmatex\">\\(f(1)=4\\)<\/span> et <span class=\"arithmatex\">\\(f(5)=12\\)<\/span>. Donner le taux de variation de <span class=\"arithmatex\">\\(f\\)<\/span> entre <span class=\"arithmatex\">\\(1\\)<\/span> et <span class=\"arithmatex\">\\(5\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{r&gt;0}\\)<\/span>",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{2}\\)<\/span> (retour N05)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]

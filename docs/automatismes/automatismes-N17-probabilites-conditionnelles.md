@@ -1,11 +1,11 @@
 ---
 title: "Automatismes Première STMG – Probabilités conditionnelles et indépendance : exercices corrigés et entraînement interactif"
-description: "23 questions d'automatismes de Première STMG (probabilités conditionnelles et indépendance), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
+description: "24 questions d'automatismes de Première STMG (probabilités conditionnelles et indépendance), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N17 — Probabilités conditionnelles et indépendance
 
-23 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
+24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
 [⚡ Faire l'entraînement interactif](qcm-N17-probabilites-conditionnelles.md){ .md-button .md-button--primary }
@@ -13,40 +13,37 @@ description: "23 questions d'automatismes de Première STMG (probabilités condi
 [📖 Revoir la notion](../notions/N17-probabilites-conditionnelles.md){ .md-button }
 </div>
 
-## Série A — Distinguer intersection et conditionnement
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Identifier la probabilité demandée avant de calculer.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite. Tableau 3pt
 </div>
 
+<div class="auto-figure"><table class="auto-tableau"><tr><th></th><th>Satisfait</th><th>Insatisfait</th></tr><tr><th>Abonné</th><td><span class="arithmatex">\(30\)</span></td><td><span class="arithmatex">\(10\)</span></td></tr><tr><th>Non abonné</th><td><span class="arithmatex">\(20\)</span></td><td><span class="arithmatex">\(40\)</span></td></tr><tr><th></th></tr></table></div>
+
 <ol class="auto-questions">
-<li value="1">Traduire <span class="arithmatex">\(P(A\cap B)\)</span> en phrase courte.</li>
-<li value="2">Traduire <span class="arithmatex">\(P_A(B)\)</span> en phrase courte.</li>
-<li value="3">Si <span class="arithmatex">\(P(A)=0{,}6\)</span> et <span class="arithmatex">\(P_A(B)=0{,}3\)</span>, calculer <span class="arithmatex">\(P(A\cap B)\)</span>.</li>
-<li value="4">Si <span class="arithmatex">\(P(B)=0{,}4\)</span> et <span class="arithmatex">\(P_B(A)=0{,}5\)</span>, calculer <span class="arithmatex">\(P(A\cap B)\)</span>.</li>
-<li value="5">Si <span class="arithmatex">\(P(A\cap B)=0{,}18\)</span> et <span class="arithmatex">\(P(A)=0{,}6\)</span>, calculer <span class="arithmatex">\(P_A(B)\)</span>.</li>
-<li value="6">Si <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> sont indépendants, quelle égalité utilise-t-on ?</li>
+<li value="1">Tableau : probabilité qu'un client soit abonné et satisfait ?</li>
+<li value="2"><span class="arithmatex">\(12\)</span> filles sur <span class="arithmatex">\(30\)</span> élèves : proportion en pourcentage ?</li>
+<li value="3">Résoudre <span class="arithmatex">\((x-4)(2x+6)=0\)</span>.</li>
+<li value="4"><span class="arithmatex">\(u(n+1)=0{,}92\,u(n)\)</span> : taux d'évolution d'un terme au suivant ?</li>
+<li value="5">Après une hausse de <span class="arithmatex">\(20\,\%\)</span>, la valeur est <span class="arithmatex">\(84\)</span>. Valeur initiale ?</li>
+<li value="6">Résoudre <span class="arithmatex">\(x(x-5)=0\)</span>.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li><span class="arithmatex">\(P_A(B)\)</span> signifie : parmi les cas de <span class="arithmatex">\(A\)</span>.</li><li>Intersection : les deux événements se produisent.</li><li>Indépendance : le conditionnement ne change pas la probabilité.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Ne pas confondre <span class="arithmatex">\(P(A\cap B)\)</span> et <span class="arithmatex">\(P_A(B)\)</span>.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(P(A\cap B)\)</span> : <strong class="auto-resultat"><span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span></strong>.</li>
-    <li value="2"><span class="arithmatex">\(P_A(B)\)</span> : <strong class="auto-resultat">probabilité de <span class="arithmatex">\(B\)</span> sachant <span class="arithmatex">\(A\)</span></strong>.</li>
-    <li value="3"><span class="arithmatex">\(P(A\cap B)=\)</span><wbr><span class="arithmatex">\(0{,}6\times0{,}3=\)</span><wbr><span class="arithmatex">\(\boxed{0{,}18}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(P(A\cap B)=\)</span><wbr><span class="arithmatex">\(0{,}4\times0{,}5=\)</span><wbr><span class="arithmatex">\(\boxed{0{,}20}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(P_A(B)=\)</span><wbr><span class="arithmatex">\(\frac{0{,}18}{0{,}6}=\)</span><wbr><span class="arithmatex">\(\boxed{0{,}3}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> indépendants : <span class="arithmatex">\(\boxed{P(A\cap B)=P(A)P(B)}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{0{,}3}\)</span> (tableau croisé)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{40\,\%}\)</span> (N01 : proportion)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{4}\)</span> et <span class="arithmatex">\(\boxed{-3}\)</span> (N07 : racines)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{-8\,\%}\)</span> (N10 : évolution d'un modèle)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{70}\)</span> (valeur initiale)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{0}\)</span> et <span class="arithmatex">\(\boxed{5}\)</span> (produit nul)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Pour une probabilité conditionnelle, diviser par la probabilité de l'événement qui est déjà réalisé.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> La notation <span class="arithmatex">\(P_A(B)\)</span> se lit toujours de gauche à droite : sachant <span class="arithmatex">\(A\)</span>, probabilité de <span class="arithmatex">\(B\)</span>.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(\frac{30}{100}\)</span>. Q3 : chaque facteur peut être nul. Q5 : <span class="arithmatex">\(84\div1{,}2\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : <span class="arithmatex">\(2x+6=0\)</span> donne <span class="arithmatex">\(x=-3\)</span>. Q5 : on divise par <span class="arithmatex">\(1{,}2\)</span>.</div>
 
 ## Série B — Lire un arbre pondéré
 
@@ -131,7 +128,8 @@ description: "23 questions d'automatismes de Première STMG (probabilités condi
 <li value="2"><span class="arithmatex">\(P(A)=0{,}5\)</span>, <span class="arithmatex">\(P_A(B)=0{,}2\)</span>. Calculer <span class="arithmatex">\(P(A\cap B)\)</span>.</li>
 <li value="3">Lire <span class="arithmatex">\(P_A(B)\)</span> en une courte expression.</li>
 <li value="4">Quelle opération donne la probabilité d'un chemin dans un arbre pondéré ?</li>
-<li value="5"><span class="arithmatex">\(P(A\cap B)=P(A)P(B)\)</span>. Quelle relation lie <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> ?</li>
+<li value="5"><span class="arithmatex">\(f(x)=x^2+1\)</span>. Donner le coefficient directeur de la sécante entre <span class="arithmatex">\(x=2\)</span> et <span class="arithmatex">\(x=5\)</span>.</li>
+<li value="6"><span class="arithmatex">\(f(x)=4x^3-2x^2+x\)</span>. Donner <span class="arithmatex">\(f'(x)\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -146,7 +144,8 @@ description: "23 questions d'automatismes de Première STMG (probabilités condi
     <li value="2"><span class="arithmatex">\(\boxed{0{,}1}\)</span></li>
     <li value="3">La probabilité de <span class="arithmatex">\(B\)</span> sachant <span class="arithmatex">\(A\)</span>.</li>
     <li value="4">Le produit des probabilités des branches.</li>
-    <li value="5">Ils sont indépendants.</li>
+    <li value="5"><span class="arithmatex">\(\boxed{7}\)</span> (retour N11 : <span class="arithmatex">\(\tfrac{26-5}{3}\)</span>)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{12x^2-4x+1}\)</span> (retour N12)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

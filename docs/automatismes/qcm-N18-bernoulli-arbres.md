@@ -20,11 +20,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Reconnaître une épreuve de Bernoulli",
+   "theme": "Réactivation — notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Identifier succès, échec et probabilité du succès.",
+   "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.",
    "qcm": false,
-   "figure": ""
+   "figure": "<div class=\"auto-figure\"><img src=\"../figures/N18-bernoulli-arbres-3f29e35229.svg\" alt=\"Figure de la série A\" width=\"373\"><\/div>"
   },
   {
    "lettre": "B",
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N18-A1",
    "serie": "A",
-   "theme": "Reconnaître une épreuve de Bernoulli",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Un client répond oui ou non à une offre. Est-ce une épreuve de Bernoulli ?",
+   "enonce": "<span class=\"arithmatex\">\\(P(A)=0{,}5\\)<\/span> et <span class=\"arithmatex\">\\(P_A(B)=0{,}4\\)<\/span>. Calculer <span class=\"arithmatex\">\\(P(A\\cap B)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Oui : deux issues, oui/non. <strong class=\"auto-resultat\">Bernoulli<\/strong>.",
-   "methode": "Une répétition indépendante de Bernoulli répète la même expérience à deux issues."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{0{,}2}\\)<\/span> (N17 : arbres)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\(0{,}85=1-0{,}15\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(u(1)=5\\)<\/span> puis <span class=\"arithmatex\">\\(u(2)=13\\)<\/span>. Q6 : rang de <span class=\"arithmatex\">\\(Q_1\\)<\/span> : <span class=\"arithmatex\">\\(\\lceil7/4\\rceil=2\\)<\/span>."
   },
   {
    "id": "N18-A2",
    "serie": "A",
-   "theme": "Reconnaître une épreuve de Bernoulli",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Si la probabilité de succès est <span class=\"arithmatex\">\\(0{,}35\\)<\/span>, quelle est la probabilité d'échec ?",
+   "enonce": "<span class=\"arithmatex\">\\(P(S)=0{,}7\\)<\/span>. Donner <span class=\"arithmatex\">\\(P(\\overline S)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(1-0{,}35=\\boxed{0{,}65}\\)<\/span>.",
-   "methode": "Une répétition indépendante de Bernoulli répète la même expérience à deux issues."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{0{,}3}\\)<\/span> (événement contraire)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\(0{,}85=1-0{,}15\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(u(1)=5\\)<\/span> puis <span class=\"arithmatex\">\\(u(2)=13\\)<\/span>. Q6 : rang de <span class=\"arithmatex\">\\(Q_1\\)<\/span> : <span class=\"arithmatex\">\\(\\lceil7/4\\rceil=2\\)<\/span>."
   },
   {
    "id": "N18-A3",
    "serie": "A",
-   "theme": "Reconnaître une épreuve de Bernoulli",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Si <span class=\"arithmatex\">\\(p=0{,}4\\)<\/span>, calculer la probabilité de deux succès successifs indépendants.",
+   "enonce": "Un prix est multiplié par <span class=\"arithmatex\">\\(0{,}85\\)<\/span>. Donner le taux d'évolution.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(0{,}4\\times0{,}4=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{0{,}16}\\)<\/span>.",
-   "methode": "Une répétition indépendante de Bernoulli répète la même expérience à deux issues."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-15\\,\\%}\\)<\/span> (N02 : coefficient multiplicateur)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\(0{,}85=1-0{,}15\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(u(1)=5\\)<\/span> puis <span class=\"arithmatex\">\\(u(2)=13\\)<\/span>. Q6 : rang de <span class=\"arithmatex\">\\(Q_1\\)<\/span> : <span class=\"arithmatex\">\\(\\lceil7/4\\rceil=2\\)<\/span>."
   },
   {
    "id": "N18-A4",
    "serie": "A",
-   "theme": "Reconnaître une épreuve de Bernoulli",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Si <span class=\"arithmatex\">\\(p=0{,}4\\)<\/span>, calculer la probabilité de deux échecs successifs.",
+   "enonce": "<span class=\"arithmatex\">\\(u(0)=1\\)<\/span> et <span class=\"arithmatex\">\\(u(n+1)=2u(n)+3\\)<\/span>. Calculer <span class=\"arithmatex\">\\(u(2)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(0{,}6\\times0{,}6=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{0{,}36}\\)<\/span>.",
-   "methode": "Une répétition indépendante de Bernoulli répète la même expérience à deux issues."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{13}\\)<\/span> (N08 : suite récurrente)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\(0{,}85=1-0{,}15\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(u(1)=5\\)<\/span> puis <span class=\"arithmatex\">\\(u(2)=13\\)<\/span>. Q6 : rang de <span class=\"arithmatex\">\\(Q_1\\)<\/span> : <span class=\"arithmatex\">\\(\\lceil7/4\\rceil=2\\)<\/span>."
   },
   {
    "id": "N18-A5",
    "serie": "A",
-   "theme": "Reconnaître une épreuve de Bernoulli",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Si <span class=\"arithmatex\">\\(p=0{,}4\\)<\/span>, calculer la probabilité du chemin succès puis échec.",
+   "enonce": "Figure 1 : résoudre graphiquement <span class=\"arithmatex\">\\(f(x)\\leq1\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(0{,}4\\times0{,}6=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{0{,}24}\\)<\/span>.",
-   "methode": "Une répétition indépendante de Bernoulli répète la même expérience à deux issues."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{[0;3]}\\)<\/span> (lecture graphique)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\(0{,}85=1-0{,}15\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(u(1)=5\\)<\/span> puis <span class=\"arithmatex\">\\(u(2)=13\\)<\/span>. Q6 : rang de <span class=\"arithmatex\">\\(Q_1\\)<\/span> : <span class=\"arithmatex\">\\(\\lceil7/4\\rceil=2\\)<\/span>."
   },
   {
    "id": "N18-A6",
    "serie": "A",
-   "theme": "Reconnaître une épreuve de Bernoulli",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Dans un arbre de <span class=\"arithmatex\">\\(3\\)<\/span> épreuves, combien y a-t-il de niveaux de tirage ?",
+   "enonce": "Série ordonnée <span class=\"arithmatex\">\\(3\\,;5\\,;6\\,;8\\,;9\\,;12\\,;14\\)<\/span>. Donner la médiane et les quartiles.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Il y a <span class=\"arithmatex\">\\(\\boxed{3}\\)<\/span> niveaux de tirage.",
-   "methode": "Une répétition indépendante de Bernoulli répète la même expérience à deux issues."
+   "corrige": "<span class=\"arithmatex\">\\(Me=\\boxed{8}\\)<\/span>, <span class=\"arithmatex\">\\(Q_1=\\boxed{5}\\)<\/span>, <span class=\"arithmatex\">\\(Q_3=\\boxed{12}\\)<\/span> (statistiques)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\(0{,}85=1-0{,}15\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(u(1)=5\\)<\/span> puis <span class=\"arithmatex\">\\(u(2)=13\\)<\/span>. Q6 : rang de <span class=\"arithmatex\">\\(Q_1\\)<\/span> : <span class=\"arithmatex\">\\(\\lceil7/4\\rceil=2\\)<\/span>."
   },
   {
    "id": "N18-B1",
@@ -342,11 +342,23 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "Quelle opération utilise-t-on sur les branches d'un chemin d'arbre pour obtenir sa probabilité ?",
+   "enonce": "<span class=\"arithmatex\">\\(f(x)=x^2-4x\\)<\/span>. Calculer <span class=\"arithmatex\">\\(f'(3)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "La multiplication.",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{2}\\)<\/span> (retour N12 : <span class=\"arithmatex\">\\(f'(x)=2x-4\\)<\/span>)",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
+  },
+  {
+   "id": "N18-D6",
+   "serie": "D",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(f'(x)=3-x\\)<\/span>. Donner l'intervalle où <span class=\"arithmatex\">\\(f\\)<\/span> est croissante.",
+   "contexte": [],
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{]-\\infty;3]}\\)<\/span> (retour N13)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]

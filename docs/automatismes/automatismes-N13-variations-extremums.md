@@ -13,40 +13,37 @@ description: "24 questions d'automatismes de Première STMG (variations et extre
 [📖 Revoir la notion](../notions/N13-variations-extremums.md){ .md-button }
 </div>
 
-## Série A — Signe de la dérivée
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Associer signe de <span class="arithmatex">\(f'\)</span> et variations de <span class="arithmatex">\(f\)</span>.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite. Tableau 3pt
 </div>
 
+<div class="auto-figure"><table class="auto-tableau"><tr><th></th><th>Satisfait</th><th>Insatisfait</th></tr><tr><th>Abonné</th><td><span class="arithmatex">\(30\)</span></td><td><span class="arithmatex">\(10\)</span></td></tr><tr><th>Non abonné</th><td><span class="arithmatex">\(20\)</span></td><td><span class="arithmatex">\(40\)</span></td></tr><tr><th></th></tr></table></div>
+
 <ol class="auto-questions">
-<li value="1">Si <span class="arithmatex">\(f'(x)&gt;0\)</span> sur un intervalle, <span class="arithmatex">\(f\)</span> est <span class="arithmatex">\(\ldots\)</span></li>
-<li value="2">Si <span class="arithmatex">\(f'(x)&lt;0\)</span> sur un intervalle, <span class="arithmatex">\(f\)</span> est <span class="arithmatex">\(\ldots\)</span></li>
-<li value="3">Si <span class="arithmatex">\(f'(x)=0\)</span> sur tout un intervalle, <span class="arithmatex">\(f\)</span> est <span class="arithmatex">\(\ldots\)</span></li>
-<li value="4">Sur <span class="arithmatex">\([0;4]\)</span>, <span class="arithmatex">\(f'\)</span> est positive puis négative. <span class="arithmatex">\(f\)</span> augmente puis <span class="arithmatex">\(\ldots\)</span></li>
-<li value="5">Sur <span class="arithmatex">\([0;5]\)</span>, <span class="arithmatex">\(f'\)</span> est négative puis positive. <span class="arithmatex">\(f\)</span> diminue puis <span class="arithmatex">\(\ldots\)</span></li>
-<li value="6">Un maximum local apparaît souvent quand <span class="arithmatex">\(f'\)</span> passe de <span class="arithmatex">\(+\)</span> à <span class="arithmatex">\(\ldots\)</span></li>
+<li value="1"><span class="arithmatex">\(f(x)=x^3-3x^2+2\)</span>. Donner <span class="arithmatex">\(f'(x)\)</span>.</li>
+<li value="2">Donner le signe de <span class="arithmatex">\((x-2)(x+3)\)</span> pour <span class="arithmatex">\(x=0\)</span>.</li>
+<li value="3">Une hausse de <span class="arithmatex">\(25\,\%\)</span> est suivie de l'évolution réciproque. Donner son taux.</li>
+<li value="4">Sur quel intervalle <span class="arithmatex">\((x-1)(x-4)\)</span> est-il négatif ?</li>
+<li value="5">Tableau : un client non abonné est choisi. Donner la probabilité qu'il soit satisfait.</li>
+<li value="6">Une quantité de <span class="arithmatex">\(250\)</span> baisse de <span class="arithmatex">\(12\,\%\)</span>. Donner la valeur finale.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Le signe de <span class="arithmatex">\(f'\)</span> donne le sens de variation.</li><li>Lire les signes dans l'ordre des <span class="arithmatex">\(x\)</span>.</li><li>Un changement de signe peut signaler un extremum.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Le signe de <span class="arithmatex">\(f'\)</span>, pas le signe de <span class="arithmatex">\(f\)</span>, pilote les variations.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(\boxed{\text{croissante}}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(\boxed{\text{décroissante}}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(\boxed{\text{constante}}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(\boxed{\text{diminue}}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(\boxed{\text{augmente}}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(\boxed{-}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{3x^2-6x}\)</span> (N12 : dériver)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{\text{négatif}}\)</span> (N07 : signe)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{-20\,\%}\)</span> (N02 : évolution réciproque)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{]1;4[}\)</span> (N07 : signe d'une forme factorisée)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{\tfrac{20}{60}=\tfrac13}\)</span> (probabilités)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{220}\)</span> (valeur finale)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Quand <span class="arithmatex">\(f'\)</span> est positive, les pentes des tangentes sont positives : la fonction monte.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Une fonction peut être positive et décroissante : ne pas confondre signe et variation.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q3 : <span class="arithmatex">\(\frac1{1{,}25}=0{,}8\)</span>. Q4 : <span class="arithmatex">\(a&gt;0\)</span> : négatif entre les racines. Q6 : <span class="arithmatex">\(250\times0{,}88\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : l'évolution réciproque d'une hausse de <span class="arithmatex">\(25\,\%\)</span> n'est pas une baisse de <span class="arithmatex">\(25\,\%\)</span>.</div>
 
 ## Série B — Tableau de variations
 
@@ -131,8 +128,8 @@ description: "24 questions d'automatismes de Première STMG (variations et extre
 <li value="2"><span class="arithmatex">\(f'\)</span> passe de <span class="arithmatex">\(+\)</span> à <span class="arithmatex">\(-\)</span> en <span class="arithmatex">\(a\)</span>. Quel extremum <span class="arithmatex">\(f\)</span> admet-elle en <span class="arithmatex">\(a\)</span> ?</li>
 <li value="3">Le maximum de <span class="arithmatex">\(f\)</span> est atteint en <span class="arithmatex">\(a\)</span>. Exprimer cette valeur maximale à l'aide de <span class="arithmatex">\(f\)</span>.</li>
 <li value="4"><span class="arithmatex">\(f(x)=x^2-4x+7\)</span>. Donner <span class="arithmatex">\(f'(x)\)</span>.</li>
-<li value="5"><span class="arithmatex">\(f'(x)=2x-4\)</span>. Pour quelle valeur de <span class="arithmatex">\(x\)</span> le signe de <span class="arithmatex">\(f'(x)\)</span> change-t-il ?</li>
-<li value="6">Que désigne le coût minimal : une quantité produite ou une valeur du coût ?</li>
+<li value="5">Une suite croissante a pour termes <span class="arithmatex">\(u(0)=12\)</span>, <span class="arithmatex">\(u(1)=25\)</span>, <span class="arithmatex">\(u(2)=40\)</span>, <span class="arithmatex">\(u(3)=57\)</span>. Donner le plus petit <span class="arithmatex">\(n\)</span> tel que <span class="arithmatex">\(u(n)&gt;50\)</span>.</li>
+<li value="6"><span class="arithmatex">\(f(x)=x^2\)</span>. Donner le coefficient directeur de la sécante entre <span class="arithmatex">\(x=1\)</span> et <span class="arithmatex">\(x=3\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -147,8 +144,8 @@ description: "24 questions d'automatismes de Première STMG (variations et extre
     <li value="2">Un maximum local.</li>
     <li value="3"><span class="arithmatex">\(\boxed{f(a)}\)</span></li>
     <li value="4"><span class="arithmatex">\(\boxed{f'(x)=2x-4}\)</span></li>
-    <li value="5"><span class="arithmatex">\(\boxed{x=2}\)</span></li>
-    <li value="6">La plus petite valeur du coût.</li>
+    <li value="5"><span class="arithmatex">\(\boxed{n=3}\)</span> (retour N10 : seuil)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{4}\)</span> (retour N11 : <span class="arithmatex">\(\tfrac{9-1}{3-1}\)</span>)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
