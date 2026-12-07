@@ -118,40 +118,40 @@ description: "24 questions d'automatismes de Première STMG (nombre dérivé : s
     <div class="auto-methode"><strong>Méthode.</strong> Interpréter <span class="arithmatex">\(f'(a)\)</span>, c'est donner un sens à une pente au voisinage de <span class="arithmatex">\(a\)</span>.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Ne pas oublier l'unité : euros par objet, km/h, points par mois, etc.</div>
 
-## Série D — QCM : lecture rapide
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir la bonne réponse.
+**Consigne.** Donner le résultat, sans justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1">La pente entre <span class="arithmatex">\((1;2)\)</span> et <span class="arithmatex">\((4;11)\)</span> vaut<ol class="auto-choix" type="A"><li><span class="arithmatex">\(3\)</span></li><li><span class="arithmatex">\(9\)</span></li><li><span class="arithmatex">\(\frac13\)</span></li><li><span class="arithmatex">\(13\)</span></li></ol></li>
-<li value="2">Si <span class="arithmatex">\(f'(5)=7\)</span>, alors la tangente en <span class="arithmatex">\(x=5\)</span> a pour pente<ol class="auto-choix" type="A"><li><span class="arithmatex">\(5\)</span></li><li><span class="arithmatex">\(7\)</span></li><li><span class="arithmatex">\(12\)</span></li><li><span class="arithmatex">\(0\)</span></li></ol></li>
-<li value="3">Une tangente horizontale a pour coefficient directeur<ol class="auto-choix" type="A"><li><span class="arithmatex">\(-1\)</span></li><li><span class="arithmatex">\(0\)</span></li><li><span class="arithmatex">\(1\)</span></li><li>impossible</li></ol></li>
-<li value="4">Si <span class="arithmatex">\(f'(a)&lt;0\)</span>, la courbe est localement<ol class="auto-choix" type="A"><li>montante</li><li>descendante</li><li>horizontale</li><li>constante partout</li></ol></li>
-<li value="5">Un coût marginal se lit comme<ol class="auto-choix" type="A"><li>une pente locale</li><li>une ordonnée</li><li>un pourcentage</li><li>une aire</li></ol></li>
-<li value="6">La pente entre deux points est associée à<ol class="auto-choix" type="A"><li>une tangente</li><li>une sécante</li><li>un sommet</li><li>une probabilité</li></ol></li>
+<li value="1">Calculer le coefficient directeur de la droite passant par <span class="arithmatex">\((1;2)\)</span> et <span class="arithmatex">\((4;11)\)</span>.</li>
+<li value="2"><span class="arithmatex">\(f'(5)=7\)</span>. Donner la pente de la tangente en <span class="arithmatex">\(5\)</span>.</li>
+<li value="3">Donner le coefficient directeur d'une tangente horizontale.</li>
+<li value="4"><span class="arithmatex">\(f'(a)&lt;0\)</span>. Donner le signe du coefficient directeur de la tangente en <span class="arithmatex">\(a\)</span>.</li>
+<li value="5">Le coût marginal est donné par <span class="arithmatex">\(C'(q)\)</span>. À quelle grandeur géométrique correspond-il sur la courbe du coût ?</li>
+<li value="6">Comment nomme-t-on la droite passant par deux points distincts d'une courbe ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Pente de sécante : deux points.</li><li>Pente de tangente : un point et une direction locale.</li><li>Relier le signe à l'allure graphique.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Le nombre dérivé n'est pas une image : <span class="arithmatex">\(f'(a)\neq f(a)\)</span> en général.</p>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(\frac{11-2}{4-1}=3\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(7\)</span></li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(0\)</span></li>
-    <li value="4"><strong class="auto-resultat">Réponse B</strong> : descendante</li>
-    <li value="5"><strong class="auto-resultat">Réponse A</strong> : une pente locale</li>
-    <li value="6"><strong class="auto-resultat">Réponse B</strong> : une sécante</li>
+    <li value="1"><span class="arithmatex">\(\boxed{3}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{7}\)</span></li>
+    <li value="3"><span class="arithmatex">\(\boxed{0}\)</span></li>
+    <li value="4">Strictement négatif.</li>
+    <li value="5">La pente de la tangente au point d'abscisse <span class="arithmatex">\(q\)</span>.</li>
+    <li value="6">Une sécante.</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Le vocabulaire graphique est essentiel : sécante, tangente, pente.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Ne pas confondre position du point et pente de la droite.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

@@ -44,10 +44,10 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   },
   {
    "lettre": "D",
-   "theme": "QCM type épreuve",
+   "theme": "Réponses courtes — type épreuve",
    "duree": "6 min",
-   "consigne": "Choisir une seule réponse. Aucune justification demandée.",
-   "qcm": true,
+   "consigne": "Donner le résultat, sans justification.",
+   "qcm": false,
    "figure": ""
   }
  ],
@@ -278,87 +278,62 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N16-D1",
    "serie": "D",
-   "theme": "QCM type épreuve",
-   "type": "qcm",
-   "enonce": "Dans <span class=\"arithmatex\">\\(y=3x-4\\)<\/span>, le coefficient directeur est",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Donner le coefficient directeur de la droite <span class=\"arithmatex\">\\(y=3x-4\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(3\\)<\/span>",
-    "<span class=\"arithmatex\">\\(-4\\)<\/span>",
-    "<span class=\"arithmatex\">\\(x\\)<\/span>",
-    "<span class=\"arithmatex\">\\(y\\)<\/span>"
-   ],
-   "bonne": 0,
-   "corrige": "Réponse : coefficient directeur <span class=\"arithmatex\">\\(3\\)<\/span>.",
-   "methode": "En QCM, associer rapidement chaque mot à son registre : droite, prévision, modèle."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{3}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N16-D2",
    "serie": "D",
-   "theme": "QCM type épreuve",
-   "type": "qcm",
-   "enonce": "Avec <span class=\"arithmatex\">\\(y=3x-4\\)<\/span>, pour <span class=\"arithmatex\">\\(x=5\\)<\/span>, <span class=\"arithmatex\">\\(y=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Pour <span class=\"arithmatex\">\\(y=3x-4\\)<\/span> et <span class=\"arithmatex\">\\(x=5\\)<\/span>, calculer <span class=\"arithmatex\">\\(y\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(11\\)<\/span>",
-    "<span class=\"arithmatex\">\\(15\\)<\/span>",
-    "<span class=\"arithmatex\">\\(19\\)<\/span>",
-    "<span class=\"arithmatex\">\\(-1\\)<\/span>"
-   ],
-   "bonne": 0,
-   "corrige": "Réponse : <span class=\"arithmatex\">\\(3\\times5-4=11\\)<\/span>.",
-   "methode": "En QCM, associer rapidement chaque mot à son registre : droite, prévision, modèle."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{y=11}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N16-D3",
    "serie": "D",
-   "theme": "QCM type épreuve",
-   "type": "qcm",
-   "enonce": "Prévoir hors de la plage observée s'appelle",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Comment nomme-t-on une prévision hors de la plage de données observée ?",
    "contexte": [],
-   "choix": [
-    "interpolation",
-    "extrapolation",
-    "dérivation",
-    "factorisation"
-   ],
-   "bonne": 1,
-   "corrige": "Réponse : extrapolation.",
-   "methode": "En QCM, associer rapidement chaque mot à son registre : droite, prévision, modèle."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Une extrapolation.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N16-D4",
    "serie": "D",
-   "theme": "QCM type épreuve",
-   "type": "qcm",
-   "enonce": "Un ajustement affine est représenté par",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "La droite <span class=\"arithmatex\">\\(y=2x+3\\)<\/span> passe par le point moyen <span class=\"arithmatex\">\\(G(4;\\overline y)\\)<\/span>. Calculer <span class=\"arithmatex\">\\(\\overline y\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "une droite",
-    "un cercle",
-    "un arbre",
-    "un tableau de signes"
-   ],
-   "bonne": 0,
-   "corrige": "Réponse : une droite.",
-   "methode": "En QCM, associer rapidement chaque mot à son registre : droite, prévision, modèle."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\overline y=11}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N16-D5",
    "serie": "D",
-   "theme": "QCM type épreuve",
-   "type": "qcm",
-   "enonce": "Une extrapolation très lointaine est",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(y=0{,}5x+20\\)<\/span>, où <span class=\"arithmatex\">\\(x\\)<\/span> est le nombre d'années depuis 2020. Estimer <span class=\"arithmatex\">\\(y\\)<\/span> en 2030.",
    "contexte": [],
-   "choix": [
-    "toujours exacte",
-    "à interpréter avec prudence",
-    "impossible à écrire",
-    "une probabilité"
-   ],
-   "bonne": 1,
-   "corrige": "Réponse : prudence.",
-   "methode": "En QCM, associer rapidement chaque mot à son registre : droite, prévision, modèle."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{y=25}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]
 }

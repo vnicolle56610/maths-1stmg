@@ -118,40 +118,40 @@ description: "24 questions d'automatismes de Première STMG (suites arithmétiqu
     <div class="auto-methode"><strong>Méthode.</strong> Pour une suite géométrique à termes positifs, on multiplie toujours par le même nombre.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Si <span class="arithmatex">\(0&lt;q&lt;1\)</span>, les termes positifs diminuent.</div>
 
-## Série D — QCM : choisir le modèle
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Pour chaque question, choisir A, B, C ou D. Une seule réponse est correcte.
+**Consigne.** Donner le résultat, sans justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Suite <span class="arithmatex">\(12;18;24;30\)</span>.<ol class="auto-choix" type="A"><li>arithmétique</li><li>géométrique</li><li>les deux</li><li>aucune</li></ol></li>
-<li value="2">Suite <span class="arithmatex">\(5;10;20;40\)</span>.<ol class="auto-choix" type="A"><li>arithmétique</li><li>géométrique</li><li>constante</li><li>aucune</li></ol></li>
-<li value="3">Si <span class="arithmatex">\(u(n)=30+4n\)</span>, alors <span class="arithmatex">\(u(5)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(34\)</span></li><li><span class="arithmatex">\(50\)</span></li><li><span class="arithmatex">\(150\)</span></li><li><span class="arithmatex">\(20\)</span></li></ol></li>
-<li value="4">Si <span class="arithmatex">\(v(n)=80\times0{,}5^n\)</span>, alors <span class="arithmatex">\(v(2)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(40\)</span></li><li><span class="arithmatex">\(20\)</span></li><li><span class="arithmatex">\(160\)</span></li><li><span class="arithmatex">\(82\)</span></li></ol></li>
-<li value="5">Une baisse annuelle de <span class="arithmatex">\(12\%\)</span> donne <span class="arithmatex">\(q=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(1{,}12\)</span></li><li><span class="arithmatex">\(0{,}12\)</span></li><li><span class="arithmatex">\(0{,}88\)</span></li><li><span class="arithmatex">\(-12\)</span></li></ol></li>
-<li value="6">Une suite arithmétique croissante a une raison<ol class="auto-choix" type="A"><li>nulle</li><li>positive</li><li>négative</li><li>inférieure à <span class="arithmatex">\(1\)</span></li></ol></li>
+<li value="1">Les termes <span class="arithmatex">\(12;18;24;30\)</span> sont obtenus par un même ajout. Donner la nature du modèle.</li>
+<li value="2">Les termes <span class="arithmatex">\(5;10;20;40\)</span> sont obtenus par un même multiplicateur. Donner la nature du modèle.</li>
+<li value="3"><span class="arithmatex">\(u(n)=30+4n\)</span>. Calculer <span class="arithmatex">\(u(5)\)</span>.</li>
+<li value="4"><span class="arithmatex">\(v(n)=80\times0{,}5^n\)</span>. Calculer <span class="arithmatex">\(v(2)\)</span>.</li>
+<li value="5">Donner le coefficient multiplicateur d'une baisse annuelle de <span class="arithmatex">\(12\,\%\)</span>.</li>
+<li value="6">Une suite arithmétique est strictement croissante. Donner le signe de sa raison.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Repérer : ajout constant ou multiplication constante.</li><li>Dans un QCM, tester deux étapes suffit souvent.</li><li>Vérifier l'ordre de grandeur.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Une augmentation régulière en euros n'est pas une augmentation régulière en pourcentage.</p>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse A</strong> : on ajoute <span class="arithmatex">\(6\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse B</strong> : on multiplie par <span class="arithmatex">\(2\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(30+4\times5=50\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(80\times0{,}25=20\)</span>.</li>
-    <li value="5"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(1-0{,}12=0{,}88\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(r&gt;0\)</span>.</li>
+    <li value="1">Arithmétique, de raison <span class="arithmatex">\(6\)</span>.</li>
+    <li value="2">Géométrique, de raison <span class="arithmatex">\(2\)</span>.</li>
+    <li value="3"><span class="arithmatex">\(\boxed{u(5)=50}\)</span></li>
+    <li value="4"><span class="arithmatex">\(\boxed{v(2)=20}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{0{,}88}\)</span></li>
+    <li value="6"><span class="arithmatex">\(\boxed{r&gt;0}\)</span></li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Le type de suite dépend de la façon dont on passe d'un terme au suivant.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Le mot « raison » désigne <span class="arithmatex">\(r\)</span> pour l'arithmétique et <span class="arithmatex">\(q\)</span> pour la géométrique.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

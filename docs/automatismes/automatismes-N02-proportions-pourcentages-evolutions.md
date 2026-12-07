@@ -118,40 +118,40 @@ description: "24 questions d'automatismes de Première STMG (proportions, pource
     <div class="auto-methode"><strong>Méthode.</strong> Dans un contexte, identifier d'abord la valeur initiale, la valeur finale et le sens de l'évolution.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Le symbole <span class="arithmatex">\(]\)</span> exclut une borne ; le symbole <span class="arithmatex">\([\)</span> l'inclut.</div>
 
-## Série D — Type épreuve anticipée – QCM cumulatif
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Pour chaque question, choisir une seule réponse. Aucune justification n'est demandée.
+**Consigne.** Donner le résultat, sans justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Une baisse de <span class="arithmatex">\(30\,\%\)</span> correspond à :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(0{,}30\)</span></li><li><span class="arithmatex">\(0{,}70\)</span></li><li><span class="arithmatex">\(1{,}30\)</span></li><li><span class="arithmatex">\(1{,}70\)</span></li></ol></li>
-<li value="2">Après une hausse de <span class="arithmatex">\(20\,\%\)</span>, le taux réciproque est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(-20\,\%\)</span></li><li><span class="arithmatex">\(-16{,}7\,\%\)</span></li><li><span class="arithmatex">\(+16{,}7\,\%\)</span></li><li><span class="arithmatex">\(+25\,\%\)</span></li></ol></li>
-<li value="3"><span class="arithmatex">\(25\,\%\)</span> de <span class="arithmatex">\(48\)</span> vaut :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(8\)</span></li><li><span class="arithmatex">\(10\)</span></li><li><span class="arithmatex">\(12\)</span></li><li><span class="arithmatex">\(16\)</span></li></ol></li>
-<li value="4"><span class="arithmatex">\(7-2\times3\)</span> vaut :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(1\)</span></li><li><span class="arithmatex">\(15\)</span></li><li><span class="arithmatex">\(9\)</span></li><li><span class="arithmatex">\(3\)</span></li></ol></li>
-<li value="5">Le nombre <span class="arithmatex">\(2\)</span> appartient à :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(]2;5]\)</span></li><li><span class="arithmatex">\([-1;2[\)</span></li><li><span class="arithmatex">\([-1;2]\)</span></li><li><span class="arithmatex">\(]2;+\infty[\)</span></li></ol></li>
-<li value="6">« <span class="arithmatex">\(x&gt;1\)</span> et <span class="arithmatex">\(x\leqslant4\)</span> » s'écrit :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(]1;4]\)</span></li><li><span class="arithmatex">\([1;4]\)</span></li><li><span class="arithmatex">\(]-\infty;1]\)</span></li><li><span class="arithmatex">\(]4;+\infty[\)</span></li></ol></li>
+<li value="1">Donner le coefficient multiplicateur d'une baisse de <span class="arithmatex">\(30\,\%\)</span>.</li>
+<li value="2">Après une hausse de <span class="arithmatex">\(20\,\%\)</span>, donner le taux réciproque sous forme de fraction.</li>
+<li value="3">Calculer <span class="arithmatex">\(25\,\%\)</span> de <span class="arithmatex">\(48\)</span>.</li>
+<li value="4">Calculer <span class="arithmatex">\(7-2\times3\)</span>.</li>
+<li value="5">Compléter avec <span class="arithmatex">\(\in\)</span> ou <span class="arithmatex">\(\notin\)</span> : <span class="arithmatex">\(2\ldots[-1;2]\)</span>.</li>
+<li value="6">Écrire « <span class="arithmatex">\(x&gt;1\)</span> et <span class="arithmatex">\(x\leq4\)</span> » sous forme d'appartenance à un intervalle.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Éliminer les réponses impossibles.</li><li>Vérifier les ordres de grandeur.</li><li>Une seule réponse est correcte.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Ne pas confondre taux, coefficient multiplicateur et montant de l'évolution.</p>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(1-0{,}30=0{,}70\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(\frac1{1{,}20}\approx0{,}833\)</span>, soit <span class="arithmatex">\(-16{,}7\,\%\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse C</strong> : un quart de <span class="arithmatex">\(48\)</span> vaut <span class="arithmatex">\(12\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse A</strong> : le produit est prioritaire.</li>
-    <li value="5"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(2\)</span> est une borne incluse.</li>
-    <li value="6"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(1\)</span> exclu, <span class="arithmatex">\(4\)</span> inclus.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{0{,}70}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{-\dfrac16}\)</span></li>
+    <li value="3"><span class="arithmatex">\(\boxed{12}\)</span></li>
+    <li value="4"><span class="arithmatex">\(\boxed{1}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{2\in[-1;2]}\)</span></li>
+    <li value="6"><span class="arithmatex">\(\boxed{x\in]1;4]}\)</span></li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> En QCM, une estimation rapide permet souvent de rejeter plusieurs propositions avant le calcul exact.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Une réponse sans justification doit néanmoins être contrôlée mentalement.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

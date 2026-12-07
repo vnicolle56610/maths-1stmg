@@ -44,10 +44,10 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   },
   {
    "lettre": "D",
-   "theme": "QCM - second degré factorisé",
+   "theme": "Réponses courtes — type épreuve",
    "duree": "7 min",
-   "consigne": "Choisir une seule réponse. Aucune justification demandée.",
-   "qcm": true,
+   "consigne": "Donner le résultat, sans justification.",
+   "qcm": false,
    "figure": ""
   }
  ],
@@ -275,104 +275,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N07-D1",
    "serie": "D",
-   "theme": "QCM - second degré factorisé",
-   "type": "qcm",
-   "enonce": "Les racines de <span class=\"arithmatex\">\\(2(x+1)(x-5)\\)<\/span> sont :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Donner les racines de <span class=\"arithmatex\">\\(2(x+1)(x-5)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(1\\)<\/span> et <span class=\"arithmatex\">\\(5\\)<\/span>",
-    "<span class=\"arithmatex\">\\(-1\\)<\/span> et <span class=\"arithmatex\">\\(5\\)<\/span>",
-    "<span class=\"arithmatex\">\\(-1\\)<\/span> et <span class=\"arithmatex\">\\(-5\\)<\/span>",
-    "<span class=\"arithmatex\">\\(2\\)<\/span> et <span class=\"arithmatex\">\\(5\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "Réponse : <span class=\"arithmatex\">\\(x=-1\\)<\/span> ou <span class=\"arithmatex\">\\(x=5\\)<\/span>.",
-   "methode": "QCM de signe : racines, intervalles, test de signe."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-1\\text{ et }5}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N07-D2",
    "serie": "D",
-   "theme": "QCM - second degré factorisé",
-   "type": "qcm",
-   "enonce": "Pour <span class=\"arithmatex\">\\(P(x)=(x-3)(x-7)\\)<\/span>, <span class=\"arithmatex\">\\(P(5)\\)<\/span> est :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(P(x)=(x-3)(x-7)\\)<\/span>. Donner le signe de <span class=\"arithmatex\">\\(P(5)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "positif",
-    "négatif",
-    "nul",
-    "impossible"
-   ],
-   "bonne": 1,
-   "corrige": "Réponse : <span class=\"arithmatex\">\\((2)(-2)&lt;0\\)<\/span>.",
-   "methode": "QCM de signe : racines, intervalles, test de signe."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Strictement négatif.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N07-D3",
    "serie": "D",
-   "theme": "QCM - second degré factorisé",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\((x+4)(x-2)=0\\)<\/span> a pour ensemble solution :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Résoudre <span class=\"arithmatex\">\\((x+4)(x-2)=0\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(\\{-4;2\\}\\)<\/span>",
-    "<span class=\"arithmatex\">\\(\\{4;2\\}\\)<\/span>",
-    "<span class=\"arithmatex\">\\(\\{-4;-2\\}\\)<\/span>",
-    "<span class=\"arithmatex\">\\(\\{0;2\\}\\)<\/span>"
-   ],
-   "bonne": 0,
-   "corrige": "Réponse : <span class=\"arithmatex\">\\(\\{-4;2\\}\\)<\/span>.",
-   "methode": "QCM de signe : racines, intervalles, test de signe."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\mathscr S=\\{-4;2\\}}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N07-D4",
    "serie": "D",
-   "theme": "QCM - second degré factorisé",
-   "type": "qcm",
-   "enonce": "Si <span class=\"arithmatex\">\\(B(q)&gt;0\\)<\/span> pour <span class=\"arithmatex\">\\(3&lt;q&lt;9\\)<\/span>, le bénéfice est positif :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(B(q)=-2(q-3)(q-9)\\)<\/span>. Calculer <span class=\"arithmatex\">\\(B(6)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "aux bornes",
-    "entre les bornes",
-    "partout",
-    "jamais"
-   ],
-   "bonne": 1,
-   "corrige": "Réponse : entre les bornes.",
-   "methode": "QCM de signe : racines, intervalles, test de signe."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{B(6)=18}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N07-D5",
    "serie": "D",
-   "theme": "QCM - second degré factorisé",
-   "type": "qcm",
-   "enonce": "La forme <span class=\"arithmatex\">\\(-3(x-1)(x+6)\\)<\/span> possède :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Donner les racines de <span class=\"arithmatex\">\\(-3(x-1)(x+6)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "aucune racine",
-    "une racine",
-    "deux racines visibles",
-    "trois racines"
-   ],
-   "bonne": 2,
-   "corrige": "Réponse : <span class=\"arithmatex\">\\(1\\)<\/span> et <span class=\"arithmatex\">\\(-6\\)<\/span>.",
-   "methode": "QCM de signe : racines, intervalles, test de signe."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{1\\text{ et }-6}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N07-D6",
    "serie": "D",
-   "theme": "QCM - second degré factorisé",
-   "type": "qcm",
-   "enonce": "Pour trouver le signe, on doit d'abord repérer :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Quels nombres faut-il repérer pour placer les zéros dans un tableau de signes d'un polynôme factorisé ?",
    "contexte": [],
-   "choix": [
-    "les unités",
-    "les racines",
-    "le nombre de questions",
-    "le discriminant"
-   ],
-   "bonne": 1,
-   "corrige": "Réponse : les racines.",
-   "methode": "QCM de signe : racines, intervalles, test de signe."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Les racines du polynôme.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]
 }

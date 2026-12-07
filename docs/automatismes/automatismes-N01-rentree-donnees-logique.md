@@ -91,7 +91,7 @@ description: "24 questions d'automatismes de Première STMG (rentrée, données,
 **Consigne.** Lire le nombre mensuel de commandes sur le graphique.
 </div>
 
-<div class="auto-figure"><img src="../figures/N01-rentree-donnees-logique-5f7a41a151.svg" alt="Figure de la série C" width="373"></div>
+<div class="auto-figure"><img src="../figures/N01-rentree-donnees-logique-346faf3428.svg" alt="Figure de la série C" width="373"></div>
 
 <ol class="auto-questions">
 <li value="1">Nombre de commandes en janvier ?</li>
@@ -109,7 +109,7 @@ description: "24 questions d'automatismes de Première STMG (rentrée, données,
 
 ??? success "Corrigé de la série C"
 
-    <div class="auto-figure"><img src="../figures/N01-rentree-donnees-logique-5f7a41a151.svg" alt="Figure de la série C" width="373"></div>
+    <div class="auto-figure"><img src="../figures/N01-rentree-donnees-logique-346faf3428.svg" alt="Figure de la série C" width="373"></div>
     <ol class="auto-corrige">
     <li value="1">En janvier : <span class="arithmatex">\(\boxed{120}\)</span> commandes.</li>
     <li value="2">En avril : <span class="arithmatex">\(\boxed{180}\)</span> commandes.</li>
@@ -121,40 +121,40 @@ description: "24 questions d'automatismes de Première STMG (rentrée, données,
     <div class="auto-methode"><strong>Méthode.</strong> Pour comparer deux périodes, calculer « valeur finale - valeur initiale ». Le signe indique hausse ou baisse.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Ne pas confondre la valeur lue et l'écart entre deux valeurs.</div>
 
-## Série D — QCM diagnostic - type épreuve anticipée
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 9 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Une seule réponse par question. Aucune justification.
+**Consigne.** Donner le résultat, sans justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\(5+3\times4=\ ?\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(32\)</span></li><li><span class="arithmatex">\(17\)</span></li><li><span class="arithmatex">\(20\)</span></li><li><span class="arithmatex">\(12\)</span></li></ol></li>
-<li value="2"><span class="arithmatex">\(30\,\%\)</span> de <span class="arithmatex">\(150\)</span> vaut :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(30\)</span></li><li><span class="arithmatex">\(45\)</span></li><li><span class="arithmatex">\(50\)</span></li><li><span class="arithmatex">\(120\)</span></li></ol></li>
-<li value="3">Les réels vérifiant <span class="arithmatex">\(-3&lt;x\leqslant2\)</span> appartiennent à :<ol class="auto-choix" type="A"><li><span class="arithmatex">\([-3\,;2]\)</span></li><li><span class="arithmatex">\(]-3\,;2]\)</span></li><li><span class="arithmatex">\([-3\,;2[\)</span></li><li><span class="arithmatex">\(]-3\,;2[\)</span></li></ol></li>
-<li value="4">Si <span class="arithmatex">\(A=[0\,;5]\)</span> et <span class="arithmatex">\(B=[3\,;7]\)</span>, alors <span class="arithmatex">\(A\cap B=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\([0\,;7]\)</span></li><li><span class="arithmatex">\([3\,;5]\)</span></li><li><span class="arithmatex">\([0\,;3]\)</span></li><li><span class="arithmatex">\([5\,;7]\)</span></li></ol></li>
-<li value="5"><span class="arithmatex">\(\begin{array}{c|cc|c} &amp; \text{Web} &amp; \text{Mag.} &amp; \text{Total}\\ \hline \text{Carte} &amp; 30 &amp; 20 &amp; 50\\ \text{Sans} &amp; 18 &amp; 52 &amp; 70\\ \hline \text{Total} &amp; 48 &amp; 72 &amp; 120 \end{array}\)</span> Part des commandes en ligne :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(40\,\%\)</span></li><li><span class="arithmatex">\(48\,\%\)</span></li><li><span class="arithmatex">\(60\,\%\)</span></li><li><span class="arithmatex">\(72\,\%\)</span></li></ol></li>
-<li value="6">Contre-exemple à « <span class="arithmatex">\(x^2\geqslant x\)</span> pour tout réel <span class="arithmatex">\(x\)</span> » :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(-1\)</span></li><li><span class="arithmatex">\(0\)</span></li><li><span class="arithmatex">\(\dfrac12\)</span></li><li><span class="arithmatex">\(2\)</span></li></ol></li>
+<li value="1">Calculer <span class="arithmatex">\(5+3\times4\)</span>.</li>
+<li value="2">Calculer <span class="arithmatex">\(30\,\%\)</span> de <span class="arithmatex">\(150\)</span>.</li>
+<li value="3">Écrire <span class="arithmatex">\(-3&lt;x\leq2\)</span> sous forme d'appartenance à un intervalle.</li>
+<li value="4"><span class="arithmatex">\(A=[0;5]\)</span>, <span class="arithmatex">\(B=[3;7]\)</span>. Donner <span class="arithmatex">\(A\cap B\)</span>.</li>
+<li value="5">Sur <span class="arithmatex">\(120\)</span> commandes, <span class="arithmatex">\(48\)</span> sont passées en ligne. Donner leur proportion en pourcentage.</li>
+<li value="6">Donner un contre-exemple à « <span class="arithmatex">\(x^2\geq x\)</span> pour tout réel <span class="arithmatex">\(x\)</span> ».</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Lire toutes les réponses.</li><li>Éliminer les choix impossibles.</li><li>Contrôler l'ordre de grandeur.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Une seule réponse est correcte.</li><li>Crochets et totaux doivent être lus avec précision.</li></ul>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(5+3\times4=5+12=17\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(\dfrac{30}{100}\times150=\)</span><wbr><span class="arithmatex">\(45\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(-3\)</span> est exclu et <span class="arithmatex">\(2\)</span> est inclus.</li>
-    <li value="4"><strong class="auto-resultat">Réponse B</strong> : la partie commune est <span class="arithmatex">\([3\,;5]\)</span>.</li>
-    <li value="5"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(\dfrac{48}{120}=\)</span><wbr><span class="arithmatex">\(0{,}4=\)</span><wbr><span class="arithmatex">\(40\,\%\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse C</strong> : pour <span class="arithmatex">\(x=\dfrac12\)</span>, <span class="arithmatex">\(x^2=\dfrac14&lt;\dfrac12\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{17}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{45}\)</span></li>
+    <li value="3"><span class="arithmatex">\(\boxed{x\in]-3;2]}\)</span></li>
+    <li value="4"><span class="arithmatex">\(\boxed{[3;5]}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{40\,\%}\)</span></li>
+    <li value="6"><span class="arithmatex">\(\boxed{x=\dfrac12\quad\text{(par exemple)}}\)</span></li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> En QCM, reconnaître la structure avant de calculer : priorité, proportion, intervalle, intersection, lecture de tableau ou contre-exemple.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Une réponse rapide doit rester contrôlée. En cas de doute, tester le choix dans l'énoncé.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

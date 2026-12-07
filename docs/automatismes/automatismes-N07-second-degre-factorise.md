@@ -118,40 +118,40 @@ description: "24 questions d'automatismes de Première STMG (second degré facto
     <div class="auto-methode"><strong>Méthode.</strong> Quand une racine est connue, on exploite une factorisation simple ou visible.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Le discriminant ne doit pas être introduit en Première STMG.</div>
 
-## Série D — QCM - second degré factorisé
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir une seule réponse. Aucune justification demandée.
+**Consigne.** Donner le résultat, sans justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Les racines de <span class="arithmatex">\(2(x+1)(x-5)\)</span> sont :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(5\)</span></li><li><span class="arithmatex">\(-1\)</span> et <span class="arithmatex">\(5\)</span></li><li><span class="arithmatex">\(-1\)</span> et <span class="arithmatex">\(-5\)</span></li><li><span class="arithmatex">\(2\)</span> et <span class="arithmatex">\(5\)</span></li></ol></li>
-<li value="2">Pour <span class="arithmatex">\(P(x)=(x-3)(x-7)\)</span>, <span class="arithmatex">\(P(5)\)</span> est :<ol class="auto-choix" type="A"><li>positif</li><li>négatif</li><li>nul</li><li>impossible</li></ol></li>
-<li value="3"><span class="arithmatex">\((x+4)(x-2)=0\)</span> a pour ensemble solution :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(\{-4;2\}\)</span></li><li><span class="arithmatex">\(\{4;2\}\)</span></li><li><span class="arithmatex">\(\{-4;-2\}\)</span></li><li><span class="arithmatex">\(\{0;2\}\)</span></li></ol></li>
-<li value="4">Si <span class="arithmatex">\(B(q)&gt;0\)</span> pour <span class="arithmatex">\(3&lt;q&lt;9\)</span>, le bénéfice est positif :<ol class="auto-choix" type="A"><li>aux bornes</li><li>entre les bornes</li><li>partout</li><li>jamais</li></ol></li>
-<li value="5">La forme <span class="arithmatex">\(-3(x-1)(x+6)\)</span> possède :<ol class="auto-choix" type="A"><li>aucune racine</li><li>une racine</li><li>deux racines visibles</li><li>trois racines</li></ol></li>
-<li value="6">Pour trouver le signe, on doit d'abord repérer :<ol class="auto-choix" type="A"><li>les unités</li><li>les racines</li><li>le nombre de questions</li><li>le discriminant</li></ol></li>
+<li value="1">Donner les racines de <span class="arithmatex">\(2(x+1)(x-5)\)</span>.</li>
+<li value="2"><span class="arithmatex">\(P(x)=(x-3)(x-7)\)</span>. Donner le signe de <span class="arithmatex">\(P(5)\)</span>.</li>
+<li value="3">Résoudre <span class="arithmatex">\((x+4)(x-2)=0\)</span>.</li>
+<li value="4"><span class="arithmatex">\(B(q)=-2(q-3)(q-9)\)</span>. Calculer <span class="arithmatex">\(B(6)\)</span>.</li>
+<li value="5">Donner les racines de <span class="arithmatex">\(-3(x-1)(x+6)\)</span>.</li>
+<li value="6">Quels nombres faut-il repérer pour placer les zéros dans un tableau de signes d'un polynôme factorisé ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Traiter chaque facteur séparément.</li><li>Entre deux racines, tester une valeur simple.</li><li>Une seule réponse est correcte.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Ne pas choisir une méthode hors programme.</p>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : Réponse : <span class="arithmatex">\(x=-1\)</span> ou <span class="arithmatex">\(x=5\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse B</strong> : Réponse : <span class="arithmatex">\((2)(-2)&lt;0\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse A</strong> : Réponse : <span class="arithmatex">\(\{-4;2\}\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse B</strong> : Réponse : entre les bornes.</li>
-    <li value="5"><strong class="auto-resultat">Réponse C</strong> : Réponse : <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(-6\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse B</strong> : Réponse : les racines.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{-1\text{ et }5}\)</span></li>
+    <li value="2">Strictement négatif.</li>
+    <li value="3"><span class="arithmatex">\(\boxed{\mathscr S=\{-4;2\}}\)</span></li>
+    <li value="4"><span class="arithmatex">\(\boxed{B(6)=18}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{1\text{ et }-6}\)</span></li>
+    <li value="6">Les racines du polynôme.</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> QCM de signe : racines, intervalles, test de signe.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Le mot « factorisé » signale souvent une lecture directe.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

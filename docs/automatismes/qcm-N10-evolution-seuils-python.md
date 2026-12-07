@@ -44,10 +44,10 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   },
   {
    "lettre": "D",
-   "theme": "QCM : évolutions et seuils",
+   "theme": "Réponses courtes — type épreuve",
    "duree": "7 min",
-   "consigne": "Choisir la bonne réponse sans calculatrice.",
-   "qcm": true,
+   "consigne": "Donner le résultat, sans justification.",
+   "qcm": false,
    "figure": ""
   }
  ],
@@ -271,104 +271,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N10-D1",
    "serie": "D",
-   "theme": "QCM : évolutions et seuils",
-   "type": "qcm",
-   "enonce": "Un capital de <span class=\"arithmatex\">\\(1000\\)<\/span> augmente de <span class=\"arithmatex\">\\(3\\%\\)<\/span>.",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Un capital de <span class=\"arithmatex\">\\(1\\,000\\)<\/span> euros augmente de <span class=\"arithmatex\">\\(3\\,\\%\\)<\/span>. Donner sa nouvelle valeur.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(1030\\)<\/span>",
-    "<span class=\"arithmatex\">\\(1003\\)<\/span>",
-    "<span class=\"arithmatex\">\\(970\\)<\/span>",
-    "<span class=\"arithmatex\">\\(3000\\)<\/span>"
-   ],
-   "bonne": 0,
-   "corrige": "<span class=\"arithmatex\">\\(1000\\times1{,}03=1030\\)<\/span>.",
-   "methode": "Les automatismes de seuil combinent calcul, comparaison et interprétation."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{1\\,030\\text{ euros}}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N10-D2",
    "serie": "D",
-   "theme": "QCM : évolutions et seuils",
-   "type": "qcm",
-   "enonce": "Modèle <span class=\"arithmatex\">\\(u(n)=250-20n\\)<\/span>. Le seuil <span class=\"arithmatex\">\\(u(n)\\leqslant150\\)<\/span> est atteint au rang",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(u(n)=250-20n\\)<\/span>, <span class=\"arithmatex\">\\(n\\in\\mathbb N\\)<\/span>. Donner le premier rang tel que <span class=\"arithmatex\">\\(u(n)\\leq150\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(4\\)<\/span>",
-    "<span class=\"arithmatex\">\\(5\\)<\/span>",
-    "<span class=\"arithmatex\">\\(6\\)<\/span>",
-    "<span class=\"arithmatex\">\\(100\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(250-20\\times5=150\\)<\/span>.",
-   "methode": "Les automatismes de seuil combinent calcul, comparaison et interprétation."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{n=5}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N10-D3",
    "serie": "D",
-   "theme": "QCM : évolutions et seuils",
-   "type": "qcm",
-   "enonce": "Une formule <code>=B2*1,07<\/code> correspond à",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "À quelle évolution en pourcentage correspond la formule <code>=B2*1,07<\/code> ?",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(+7\\)<\/span>",
-    "<span class=\"arithmatex\">\\(+7\\%\\)<\/span>",
-    "<span class=\"arithmatex\">\\(-7\\%\\)<\/span>",
-    "<span class=\"arithmatex\">\\(\\times7\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "coefficient <span class=\"arithmatex\">\\(1{,}07\\)<\/span>.",
-   "methode": "Les automatismes de seuil combinent calcul, comparaison et interprétation."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Une hausse de <span class=\"arithmatex\">\\(7\\,\\%\\)<\/span>.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N10-D4",
    "serie": "D",
-   "theme": "QCM : évolutions et seuils",
-   "type": "qcm",
-   "enonce": "La somme <span class=\"arithmatex\">\\(10+15+20+25\\)<\/span> vaut",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Calculer <span class=\"arithmatex\">\\(10+15+20+25\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(60\\)<\/span>",
-    "<span class=\"arithmatex\">\\(70\\)<\/span>",
-    "<span class=\"arithmatex\">\\(75\\)<\/span>",
-    "<span class=\"arithmatex\">\\(80\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(10+15+20+25=70\\)<\/span>.",
-   "methode": "Les automatismes de seuil combinent calcul, comparaison et interprétation."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{70}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N10-D5",
    "serie": "D",
-   "theme": "QCM : évolutions et seuils",
-   "type": "qcm",
-   "enonce": "Dans une boucle de seuil, la variable <span class=\"arithmatex\">\\(n\\)<\/span> sert à",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Dans une boucle de seuil, quel rôle joue le compteur <span class=\"arithmatex\">\\(n\\)<\/span> ?",
    "contexte": [],
-   "choix": [
-    "compter les rangs",
-    "stocker le seuil",
-    "calculer un pourcentage",
-    "écrire le titre"
-   ],
-   "bonne": 0,
-   "corrige": "compter les rangs",
-   "methode": "Les automatismes de seuil combinent calcul, comparaison et interprétation."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Il compte les étapes et donne le rang.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N10-D6",
    "serie": "D",
-   "theme": "QCM : évolutions et seuils",
-   "type": "qcm",
-   "enonce": "Si <span class=\"arithmatex\">\\(u(0)=500\\)<\/span> et <span class=\"arithmatex\">\\(u(n+1)=0{,}8u(n)\\)<\/span>, le stock",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(u(0)=500\\)<\/span>, <span class=\"arithmatex\">\\(u(n+1)=0{,}8u(n)\\)<\/span>. Donner le sens de variation de ce stock.",
    "contexte": [],
-   "choix": [
-    "augmente",
-    "diminue",
-    "reste constant",
-    "double"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(0&lt;0{,}8&lt;1\\)<\/span>.",
-   "methode": "Les automatismes de seuil combinent calcul, comparaison et interprétation."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Strictement décroissant.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]
 }

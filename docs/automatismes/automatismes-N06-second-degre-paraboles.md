@@ -118,40 +118,40 @@ description: "24 questions d'automatismes de Première STMG (fonctions du second
     <div class="auto-methode"><strong>Méthode.</strong> La forme factorisée est faite pour lire les zéros.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Un facteur comme <span class="arithmatex">\(x+2\)</span> s'annule pour <span class="arithmatex">\(x=-2\)</span>.</div>
 
-## Série D — QCM - second degré simple
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir une seule réponse. Aucune justification demandée.
+**Consigne.** Donner le résultat, sans justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1">La courbe de <span class="arithmatex">\(x\mapsto -x^2+4\)</span> est :<ol class="auto-choix" type="A"><li>une droite</li><li>une parabole ouverte vers le haut</li><li>une parabole ouverte vers le bas</li><li>un point</li></ol></li>
-<li value="2">Le sommet de <span class="arithmatex">\(x\mapsto x^2-6\)</span> est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\((0;6)\)</span></li><li><span class="arithmatex">\((0;-6)\)</span></li><li><span class="arithmatex">\((-6;0)\)</span></li><li><span class="arithmatex">\((6;0)\)</span></li></ol></li>
-<li value="3">Les racines de <span class="arithmatex">\((x-3)(x+1)\)</span> sont :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(3\)</span> et <span class="arithmatex">\(1\)</span></li><li><span class="arithmatex">\(-3\)</span> et <span class="arithmatex">\(1\)</span></li><li><span class="arithmatex">\(3\)</span> et <span class="arithmatex">\(-1\)</span></li><li><span class="arithmatex">\(-3\)</span> et <span class="arithmatex">\(-1\)</span></li></ol></li>
-<li value="4">Pour <span class="arithmatex">\(f(x)=x^2+2\)</span>, on a :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(f(-1)=1\)</span></li><li><span class="arithmatex">\(f(-1)=3\)</span></li><li><span class="arithmatex">\(f(-1)=-3\)</span></li><li><span class="arithmatex">\(f(-1)=-1\)</span></li></ol></li>
-<li value="5">L'axe de symétrie de <span class="arithmatex">\(y=-3x^2+7\)</span> est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(x=7\)</span></li><li><span class="arithmatex">\(y=7\)</span></li><li><span class="arithmatex">\(x=0\)</span></li><li><span class="arithmatex">\(y=0\)</span></li></ol></li>
-<li value="6">La forme qui donne directement les racines est :<ol class="auto-choix" type="A"><li>développée</li><li>factorisée</li><li>décimale</li><li>graphique seulement</li></ol></li>
+<li value="1">Préciser la nature et l'ouverture de la courbe de <span class="arithmatex">\(x\mapsto-x^2+4\)</span>.</li>
+<li value="2">Donner le sommet de la parabole <span class="arithmatex">\(y=x^2-6\)</span>.</li>
+<li value="3">Donner les racines de <span class="arithmatex">\((x-3)(x+1)\)</span>.</li>
+<li value="4"><span class="arithmatex">\(f(x)=x^2+2\)</span>. Calculer <span class="arithmatex">\(f(-1)\)</span>.</li>
+<li value="5">Donner l'axe de symétrie de la parabole <span class="arithmatex">\(y=-3x^2+7\)</span>.</li>
+<li value="6">Quelle forme d'un polynôme du second degré donne directement ses racines ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Identifier d'abord la forme.</li><li>Le signe placé devant <span class="arithmatex">\(x^2\)</span> donne l'ouverture.</li><li>Un facteur nul donne une racine.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Le discriminant est hors programme : ne pas le chercher.</p>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse C</strong> : Réponse : le coefficient de <span class="arithmatex">\(x^2\)</span> est négatif.</li>
-    <li value="2"><strong class="auto-resultat">Réponse B</strong> : Réponse : sommet <span class="arithmatex">\((0;-6)\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse C</strong> : Réponse : <span class="arithmatex">\(x=3\)</span> ou <span class="arithmatex">\(x=-1\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse B</strong> : Réponse : <span class="arithmatex">\((-1)^2+2=3\)</span>.</li>
-    <li value="5"><strong class="auto-resultat">Réponse C</strong> : Réponse : axe <span class="arithmatex">\(x=0\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse B</strong> : Réponse : la forme factorisée.</li>
+    <li value="1">Une parabole ouverte vers le bas.</li>
+    <li value="2"><span class="arithmatex">\(\boxed{S(0;-6)}\)</span></li>
+    <li value="3"><span class="arithmatex">\(\boxed{3\text{ et }-1}\)</span></li>
+    <li value="4"><span class="arithmatex">\(\boxed{f(-1)=3}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{x=0}\)</span></li>
+    <li value="6">La forme factorisée.</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Lire ce que la forme donne directement : sommet, ouverture ou racines.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Ne pas développer si la réponse est lisible sans calcul long.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

@@ -118,40 +118,40 @@ description: "24 questions d'automatismes de Première STMG (variations et extre
     <div class="auto-methode"><strong>Méthode.</strong> En optimisation, le calcul mathématique doit aboutir à une décision interprétable.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Une réponse sans unité ou sans contexte est incomplète.</div>
 
-## Série D — QCM : avant DS
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir la bonne réponse.
+**Consigne.** Donner le résultat, sans justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Si <span class="arithmatex">\(f'(x)&gt;0\)</span> sur <span class="arithmatex">\([1;6]\)</span>, alors <span class="arithmatex">\(f\)</span> est<ol class="auto-choix" type="A"><li>décroissante</li><li>croissante</li><li>négative</li><li>nulle</li></ol></li>
-<li value="2">Si <span class="arithmatex">\(f'\)</span> passe de <span class="arithmatex">\(+\)</span> à <span class="arithmatex">\(-\)</span>, <span class="arithmatex">\(f\)</span> admet<ol class="auto-choix" type="A"><li>un minimum</li><li>un maximum</li><li>aucune variation</li><li>une racine</li></ol></li>
-<li value="3">La valeur maximale de <span class="arithmatex">\(f\)</span> est<ol class="auto-choix" type="A"><li>une abscisse</li><li>une image</li><li>une pente</li><li>un coefficient</li></ol></li>
-<li value="4">Pour <span class="arithmatex">\(f(x)=x^2-4x+7\)</span>, <span class="arithmatex">\(f'(x)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(x-4\)</span></li><li><span class="arithmatex">\(2x-4\)</span></li><li><span class="arithmatex">\(2x+7\)</span></li><li><span class="arithmatex">\(x^2-4\)</span></li></ol></li>
-<li value="5">Si <span class="arithmatex">\(f'(x)=2x-4\)</span>, le changement de signe se fait en<ol class="auto-choix" type="A"><li><span class="arithmatex">\(x=0\)</span></li><li><span class="arithmatex">\(x=2\)</span></li><li><span class="arithmatex">\(x=4\)</span></li><li><span class="arithmatex">\(x=-2\)</span></li></ol></li>
-<li value="6">Un coût minimal correspond à<ol class="auto-choix" type="A"><li>la plus petite valeur du coût</li><li>la plus grande quantité</li><li>une pente positive</li><li>un taux d'évolution</li></ol></li>
+<li value="1"><span class="arithmatex">\(f'(x)&gt;0\)</span> sur <span class="arithmatex">\([1;6]\)</span>. Donner le sens de variation de <span class="arithmatex">\(f\)</span> sur cet intervalle.</li>
+<li value="2"><span class="arithmatex">\(f'\)</span> passe de <span class="arithmatex">\(+\)</span> à <span class="arithmatex">\(-\)</span> en <span class="arithmatex">\(a\)</span>. Quel extremum <span class="arithmatex">\(f\)</span> admet-elle en <span class="arithmatex">\(a\)</span> ?</li>
+<li value="3">Le maximum de <span class="arithmatex">\(f\)</span> est atteint en <span class="arithmatex">\(a\)</span>. Exprimer cette valeur maximale à l'aide de <span class="arithmatex">\(f\)</span>.</li>
+<li value="4"><span class="arithmatex">\(f(x)=x^2-4x+7\)</span>. Donner <span class="arithmatex">\(f'(x)\)</span>.</li>
+<li value="5"><span class="arithmatex">\(f'(x)=2x-4\)</span>. Pour quelle valeur de <span class="arithmatex">\(x\)</span> le signe de <span class="arithmatex">\(f'(x)\)</span> change-t-il ?</li>
+<li value="6">Que désigne le coût minimal : une quantité produite ou une valeur du coût ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Commencer par dériver si nécessaire.</li><li>Étudier ensuite le signe de <span class="arithmatex">\(f'\)</span>.</li><li>Terminer par l'interprétation.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Un tableau de variations ne remplace pas la phrase de conclusion.</p>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : croissante</li>
-    <li value="2"><strong class="auto-resultat">Réponse B</strong> : un maximum</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : une image</li>
-    <li value="4"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(2x-4\)</span></li>
-    <li value="5"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(2x-4=0\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse A</strong> : la plus petite valeur du coût</li>
+    <li value="1">Strictement croissante sur <span class="arithmatex">\([1;6]\)</span>.</li>
+    <li value="2">Un maximum local.</li>
+    <li value="3"><span class="arithmatex">\(\boxed{f(a)}\)</span></li>
+    <li value="4"><span class="arithmatex">\(\boxed{f'(x)=2x-4}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{x=2}\)</span></li>
+    <li value="6">La plus petite valeur du coût.</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Le schéma fiable : dérivée <span class="arithmatex">\(\rightarrow\)</span> signe <span class="arithmatex">\(\rightarrow\)</span> variations <span class="arithmatex">\(\rightarrow\)</span> extremum <span class="arithmatex">\(\rightarrow\)</span> contexte.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Le signe de <span class="arithmatex">\(f'\)</span> n'est pas le signe de <span class="arithmatex">\(f\)</span>.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

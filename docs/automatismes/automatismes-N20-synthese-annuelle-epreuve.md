@@ -118,40 +118,40 @@ description: "24 questions d'automatismes de Première STMG (synthèse annuelle 
     <div class="auto-methode"><strong>Méthode.</strong> Chaque registre impose sa méthode. Identifier la formule avant de commencer le calcul.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Dans une prévision par ajustement, garder un regard critique sur l'extrapolation.</div>
 
-## Série D — N20 - Synthèse annuelle et préparation à l'épreuve anticipée
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 8 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** QCM type épreuve anticipée : une seule réponse correcte, aucune justification.
+**Consigne.** Donner le résultat, sans justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Augmenter de <span class="arithmatex">\(10\,\%\)</span> puis baisser de <span class="arithmatex">\(10\,\%\)</span> revient à<ol class="auto-choix" type="A"><li>aucune évolution</li><li>baisser de <span class="arithmatex">\(1\,\%\)</span></li><li>augmenter de <span class="arithmatex">\(1\,\%\)</span></li><li>baisser de <span class="arithmatex">\(10\,\%\)</span></li></ol></li>
-<li value="2">L'équation <span class="arithmatex">\((x-4)(x+1)=0\)</span> a pour solutions<ol class="auto-choix" type="A"><li><span class="arithmatex">\(-4\)</span> et <span class="arithmatex">\(1\)</span></li><li><span class="arithmatex">\(4\)</span> et <span class="arithmatex">\(-1\)</span></li><li><span class="arithmatex">\(4\)</span> et <span class="arithmatex">\(1\)</span></li><li><span class="arithmatex">\(-4\)</span> et <span class="arithmatex">\(-1\)</span></li></ol></li>
-<li value="3">Si <span class="arithmatex">\(u_{n+1}=u_n+7\)</span>, la suite est<ol class="auto-choix" type="A"><li>géométrique</li><li>arithmétique</li><li>constante</li><li>quadratique</li></ol></li>
-<li value="4">La dérivée de <span class="arithmatex">\(2x^3-5x\)</span> est<ol class="auto-choix" type="A"><li><span class="arithmatex">\(6x^2-5\)</span></li><li><span class="arithmatex">\(2x^2-5\)</span></li><li><span class="arithmatex">\(6x-5\)</span></li><li><span class="arithmatex">\(x^3-5\)</span></li></ol></li>
-<li value="5">Si <span class="arithmatex">\(P_A(B)=0{,}25\)</span> et <span class="arithmatex">\(P(A)=0{,}4\)</span>, alors <span class="arithmatex">\(P(A\cap B)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(0{,}65\)</span></li><li><span class="arithmatex">\(0{,}10\)</span></li><li><span class="arithmatex">\(0{,}625\)</span></li><li><span class="arithmatex">\(0{,}25\)</span></li></ol></li>
-<li value="6">Une Bernoulli de paramètre <span class="arithmatex">\(0{,}3\)</span> a pour espérance<ol class="auto-choix" type="A"><li><span class="arithmatex">\(0{,}7\)</span></li><li><span class="arithmatex">\(3\)</span></li><li><span class="arithmatex">\(0{,}3\)</span></li><li><span class="arithmatex">\(1\)</span></li></ol></li>
+<li value="1">Donner le taux d'évolution global d'une hausse de <span class="arithmatex">\(10\,\%\)</span> suivie d'une baisse de <span class="arithmatex">\(10\,\%\)</span>.</li>
+<li value="2">Résoudre <span class="arithmatex">\((x-4)(x+1)=0\)</span>.</li>
+<li value="3"><span class="arithmatex">\(u_{n+1}=u_n+7\)</span>. Donner la nature de la suite.</li>
+<li value="4"><span class="arithmatex">\(f(x)=2x^3-5x\)</span>. Donner <span class="arithmatex">\(f'(x)\)</span>.</li>
+<li value="5"><span class="arithmatex">\(P_A(B)=0{,}25\)</span>, <span class="arithmatex">\(P(A)=0{,}4\)</span>. Calculer <span class="arithmatex">\(P(A\cap B)\)</span>.</li>
+<li value="6"><span class="arithmatex">\(X\)</span> suit une loi de Bernoulli de paramètre <span class="arithmatex">\(0{,}3\)</span>. Donner <span class="arithmatex">\(E(X)\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Lire les mots-clés : évolution, équation, suite, dérivée, probabilité, espérance.</li><li>Éliminer les réponses qui ne respectent pas la nature demandée.</li><li>Contrôler mentalement l'ordre de grandeur.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Les questions mélangent les chapitres : la première tâche est de reconnaître le bon outil.</p>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(1{,}1\times0{,}9=0{,}99\)</span>, soit une baisse de <span class="arithmatex">\(1\,\%\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse B</strong> : produit nul, <span class="arithmatex">\(x=4\)</span> ou <span class="arithmatex">\(x=-1\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : on ajoute toujours <span class="arithmatex">\(7\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\((2x^3-5x)'=6x^2-5\)</span>.</li>
-    <li value="5"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(P(A\cap B)=\)</span><wbr><span class="arithmatex">\(0{,}4\times0{,}25=\)</span><wbr><span class="arithmatex">\(0{,}10\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse C</strong> : pour une Bernoulli, <span class="arithmatex">\(E(X)=p\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{-1\,\%}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{\mathscr S=\{-1;4\}}\)</span></li>
+    <li value="3">Arithmétique, de raison <span class="arithmatex">\(7\)</span>.</li>
+    <li value="4"><span class="arithmatex">\(\boxed{f'(x)=6x^2-5}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{0{,}10}\)</span></li>
+    <li value="6"><span class="arithmatex">\(\boxed{E(X)=0{,}3}\)</span></li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Le QCM final mesure surtout la reconnaissance rapide. Les calculs doivent être courts et fiables.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Une bonne préparation consiste à refaire les erreurs classiques sans calculatrice.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

@@ -118,40 +118,40 @@ description: "24 questions d'automatismes de Première STMG (fonction dérivée 
     <div class="auto-methode"><strong>Méthode.</strong> Pour une tangente, on remplace <span class="arithmatex">\(a\)</span> par l'abscisse du point de contact.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Ne pas confondre <span class="arithmatex">\(f(a)\)</span>, l'ordonnée, avec <span class="arithmatex">\(f'(a)\)</span>, la pente.</div>
 
-## Série D — QCM : dériver vite
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir la bonne réponse.
+**Consigne.** Donner le résultat, sans justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1">La dérivée de <span class="arithmatex">\(x^2+5\)</span> est<ol class="auto-choix" type="A"><li><span class="arithmatex">\(2x+5\)</span></li><li><span class="arithmatex">\(2x\)</span></li><li><span class="arithmatex">\(x\)</span></li><li><span class="arithmatex">\(2\)</span></li></ol></li>
-<li value="2">La dérivée de <span class="arithmatex">\(3x^3\)</span> est<ol class="auto-choix" type="A"><li><span class="arithmatex">\(3x^2\)</span></li><li><span class="arithmatex">\(9x^2\)</span></li><li><span class="arithmatex">\(9x\)</span></li><li><span class="arithmatex">\(x^2\)</span></li></ol></li>
-<li value="3">La dérivée de <span class="arithmatex">\(4x-7\)</span> est<ol class="auto-choix" type="A"><li><span class="arithmatex">\(4x\)</span></li><li><span class="arithmatex">\(4\)</span></li><li><span class="arithmatex">\(-7\)</span></li><li><span class="arithmatex">\(0\)</span></li></ol></li>
-<li value="4">Si <span class="arithmatex">\(f'(2)=0\)</span>, la tangente en <span class="arithmatex">\(x=2\)</span> est<ol class="auto-choix" type="A"><li>verticale</li><li>horizontale</li><li>croissante</li><li>absente</li></ol></li>
-<li value="5">Pour <span class="arithmatex">\(f(x)=x^2+1\)</span>, <span class="arithmatex">\(f'(2)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(2\)</span></li><li><span class="arithmatex">\(4\)</span></li><li><span class="arithmatex">\(5\)</span></li><li><span class="arithmatex">\(0\)</span></li></ol></li>
-<li value="6">Dans <span class="arithmatex">\(y=f'(a)(x-a)+f(a)\)</span>, <span class="arithmatex">\(f'(a)\)</span> est<ol class="auto-choix" type="A"><li>une ordonnée</li><li>une pente</li><li>une abscisse</li><li>un intervalle</li></ol></li>
+<li value="1"><span class="arithmatex">\(f(x)=x^2+5\)</span>. Donner <span class="arithmatex">\(f'(x)\)</span>.</li>
+<li value="2"><span class="arithmatex">\(g(x)=3x^3\)</span>. Donner <span class="arithmatex">\(g'(x)\)</span>.</li>
+<li value="3"><span class="arithmatex">\(h(x)=4x-7\)</span>. Donner <span class="arithmatex">\(h'(x)\)</span>.</li>
+<li value="4"><span class="arithmatex">\(f'(2)=0\)</span>. Donner la direction de la tangente en <span class="arithmatex">\(2\)</span>.</li>
+<li value="5"><span class="arithmatex">\(f(x)=x^2+1\)</span>. Calculer <span class="arithmatex">\(f'(2)\)</span>.</li>
+<li value="6">Dans <span class="arithmatex">\(y=f'(a)(x-a)+f(a)\)</span>, que représente <span class="arithmatex">\(f'(a)\)</span> pour la tangente ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Dériver terme par terme.</li><li>La constante disparaît.</li><li>Pour une tangente, repérer pente et point.</li></ul>
-    <p><strong>Vigilance</strong></p><p>La dérivée est une fonction : on peut ensuite l'évaluer en un nombre.</p>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(2x\)</span></li>
-    <li value="2"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(9x^2\)</span></li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(4\)</span></li>
-    <li value="4"><strong class="auto-resultat">Réponse B</strong> : horizontale</li>
-    <li value="5"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(f'(x)=2x\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse B</strong> : une pente</li>
+    <li value="1"><span class="arithmatex">\(\boxed{f'(x)=2x}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{g'(x)=9x^2}\)</span></li>
+    <li value="3"><span class="arithmatex">\(\boxed{h'(x)=4}\)</span></li>
+    <li value="4">Horizontale.</li>
+    <li value="5"><span class="arithmatex">\(\boxed{f'(2)=4}\)</span></li>
+    <li value="6">Son coefficient directeur.</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Les dérivées de polynômes de degré au plus <span class="arithmatex">\(3\)</span> doivent devenir automatiques.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Une erreur fréquente consiste à oublier le carré dans <span class="arithmatex">\((x^3)'=3x^2\)</span>.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

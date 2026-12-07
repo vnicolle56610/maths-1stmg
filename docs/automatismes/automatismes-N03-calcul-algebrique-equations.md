@@ -118,40 +118,40 @@ description: "24 questions d'automatismes de Première STMG (calcul algébrique,
     <div class="auto-methode"><strong>Méthode.</strong> Pour le signe d'un produit, placer ses zéros, puis combiner les signes des facteurs.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Dans un contexte, préciser si les valeurs qui annulent l'expression sont incluses ou non.</div>
 
-## Série D — Type épreuve anticipée – QCM cumulatif
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Pour chaque question, choisir une seule réponse. Aucune justification n'est demandée.
+**Consigne.** Donner le résultat, sans justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\(2(x+5)\)</span> vaut :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(2x+5\)</span></li><li><span class="arithmatex">\(2x+10\)</span></li><li><span class="arithmatex">\(x+10\)</span></li><li><span class="arithmatex">\(7x\)</span></li></ol></li>
-<li value="2">Les solutions de <span class="arithmatex">\((x-1)(x+3)=0\)</span> sont :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(1\)</span> seulement</li><li><span class="arithmatex">\(-3\)</span> seulement</li><li><span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(-3\)</span></li><li><span class="arithmatex">\(3\)</span> et <span class="arithmatex">\(-1\)</span></li></ol></li>
-<li value="3">Le coefficient d'une baisse de <span class="arithmatex">\(8\,\%\)</span> est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(0{,}08\)</span></li><li><span class="arithmatex">\(0{,}92\)</span></li><li><span class="arithmatex">\(1{,}08\)</span></li><li><span class="arithmatex">\(1{,}8\)</span></li></ol></li>
-<li value="4">Deux hausses de <span class="arithmatex">\(10\,\%\)</span> donnent :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(20\,\%\)</span></li><li><span class="arithmatex">\(21\,\%\)</span></li><li><span class="arithmatex">\(10\,\%\)</span></li><li><span class="arithmatex">\(0\,\%\)</span></li></ol></li>
-<li value="5"><span class="arithmatex">\(18\)</span> représente de <span class="arithmatex">\(24\)</span> :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(60\,\%\)</span></li><li><span class="arithmatex">\(70\,\%\)</span></li><li><span class="arithmatex">\(75\,\%\)</span></li><li><span class="arithmatex">\(80\,\%\)</span></li></ol></li>
-<li value="6">L'intersection de <span class="arithmatex">\([0;4]\)</span> et <span class="arithmatex">\(]2;6]\)</span> est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\([0;6]\)</span></li><li><span class="arithmatex">\(]2;4]\)</span></li><li><span class="arithmatex">\([2;4]\)</span></li><li><span class="arithmatex">\(]0;6]\)</span></li></ol></li>
+<li value="1">Développer <span class="arithmatex">\(2(x+5)\)</span>.</li>
+<li value="2">Résoudre <span class="arithmatex">\((x-1)(x+3)=0\)</span>.</li>
+<li value="3">Donner le coefficient multiplicateur d'une baisse de <span class="arithmatex">\(8\,\%\)</span>.</li>
+<li value="4">Donner le taux global de deux hausses successives de <span class="arithmatex">\(10\,\%\)</span>.</li>
+<li value="5">Exprimer en pourcentage la proportion <span class="arithmatex">\(\dfrac{18}{24}\)</span>.</li>
+<li value="6">Donner l'intersection de <span class="arithmatex">\([0;4]\)</span> et <span class="arithmatex">\(]2;6]\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Reconnaître la structure avant de calculer.</li><li>Une seule réponse est correcte.</li><li>Contrôler les bornes des intervalles.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Un QCM peut mélanger calcul algébrique, pourcentages et logique.</p>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : distributivité.</li>
-    <li value="2"><strong class="auto-resultat">Réponse C</strong> : chaque facteur peut être nul.</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(1-0{,}08=0{,}92\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(1{,}1^2=1{,}21\)</span>.</li>
-    <li value="5"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(\frac{18}{24}=\frac34\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse B</strong> : valeurs strictement supérieures à <span class="arithmatex">\(2\)</span> et au plus égales à <span class="arithmatex">\(4\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{2x+10}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{\mathscr S=\{-3;1\}}\)</span></li>
+    <li value="3"><span class="arithmatex">\(\boxed{0{,}92}\)</span></li>
+    <li value="4"><span class="arithmatex">\(\boxed{+21\,\%}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{75\,\%}\)</span></li>
+    <li value="6"><span class="arithmatex">\(\boxed{]2;4]}\)</span></li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Chercher d'abord la propriété adaptée : distributivité, produit nul, coefficient multiplicateur ou intersection.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Une réponse plausible n'est pas nécessairement exacte : vérifier un calcul court suffit souvent.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

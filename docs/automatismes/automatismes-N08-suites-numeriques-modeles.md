@@ -118,40 +118,40 @@ description: "24 questions d'automatismes de Première STMG (suites numériques 
     <div class="auto-methode"><strong>Méthode.</strong> Une suite modélise une évolution rang par rang : jours, semaines, mois, années.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Ne pas relier automatiquement les points d'une suite.</div>
 
-## Série D — QCM - suites et modèles discrets
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir une seule réponse. Aucune justification demandée.
+**Consigne.** Donner le résultat, sans justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Si <span class="arithmatex">\(u(0)=7\)</span> et <span class="arithmatex">\(u(n+1)=u(n)+3\)</span>, alors <span class="arithmatex">\(u(2)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(10\)</span></li><li><span class="arithmatex">\(13\)</span></li><li><span class="arithmatex">\(14\)</span></li><li><span class="arithmatex">\(21\)</span></li></ol></li>
-<li value="2">Si <span class="arithmatex">\(v(n)=4n+1\)</span>, alors <span class="arithmatex">\(v(5)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(9\)</span></li><li><span class="arithmatex">\(20\)</span></li><li><span class="arithmatex">\(21\)</span></li><li><span class="arithmatex">\(45\)</span></li></ol></li>
-<li value="3">Le point <span class="arithmatex">\((3;80)\)</span> signifie :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(u(80)=3\)</span></li><li><span class="arithmatex">\(u(3)=80\)</span></li><li><span class="arithmatex">\(u(0)=83\)</span></li><li><span class="arithmatex">\(3u=80\)</span></li></ol></li>
-<li value="4">Une suite est adaptée pour modéliser :<ol class="auto-choix" type="A"><li>une hauteur à tout instant</li><li>un stock chaque fin de mois</li><li>une courbe continue</li><li>une équation</li></ol></li>
-<li value="5">Si les termes <span class="arithmatex">\(10;8;6;4\)</span> sont lus dans l'ordre, la suite est :<ol class="auto-choix" type="A"><li>croissante</li><li>décroissante</li><li>constante</li><li>positive donc croissante</li></ol></li>
-<li value="6">Avec <span class="arithmatex">\(u(0)=100\)</span> et <span class="arithmatex">\(u(n+1)=0{,}8u(n)\)</span>, <span class="arithmatex">\(u(1)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(20\)</span></li><li><span class="arithmatex">\(80\)</span></li><li><span class="arithmatex">\(100{,}8\)</span></li><li><span class="arithmatex">\(125\)</span></li></ol></li>
+<li value="1"><span class="arithmatex">\(u(0)=7\)</span>, <span class="arithmatex">\(u(n+1)=u(n)+3\)</span>. Calculer <span class="arithmatex">\(u(2)\)</span>.</li>
+<li value="2"><span class="arithmatex">\(v(n)=4n+1\)</span>. Calculer <span class="arithmatex">\(v(5)\)</span>.</li>
+<li value="3">Le point de coordonnées <span class="arithmatex">\((3;80)\)</span> représente un terme de <span class="arithmatex">\(u\)</span>. Écrire l'égalité correspondante.</li>
+<li value="4">Donner un exemple de quantité de gestion relevée à intervalles réguliers et modélisable par une suite.</li>
+<li value="5">Comparer les quatre termes successifs <span class="arithmatex">\(10;8;6;4\)</span> avec une chaîne d'inégalités.</li>
+<li value="6"><span class="arithmatex">\(u(0)=100\)</span>, <span class="arithmatex">\(u(n+1)=0{,}8u(n)\)</span>. Calculer <span class="arithmatex">\(u(1)\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Faire attention au rang de départ.</li><li>Pour une formule, remplacer <span class="arithmatex">\(n\)</span>.</li><li>Une seule réponse est correcte.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Positif ne signifie pas croissant.</p>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : Réponse : <span class="arithmatex">\(u(1)=10\)</span>, puis <span class="arithmatex">\(u(2)=13\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse C</strong> : Réponse : <span class="arithmatex">\(4\times5+1=21\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : Réponse : <span class="arithmatex">\(u(3)=80\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse B</strong> : Réponse : un stock relevé chaque fin de mois.</li>
-    <li value="5"><strong class="auto-resultat">Réponse B</strong> : Réponse : les valeurs diminuent.</li>
-    <li value="6"><strong class="auto-resultat">Réponse B</strong> : Réponse : <span class="arithmatex">\(100\times0{,}8=80\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{u(2)=13}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{v(5)=21}\)</span></li>
+    <li value="3"><span class="arithmatex">\(\boxed{u(3)=80}\)</span></li>
+    <li value="4">Par exemple, le stock à chaque fin de mois.</li>
+    <li value="5"><span class="arithmatex">\(\boxed{10&gt;8&gt;6&gt;4}\)</span></li>
+    <li value="6"><span class="arithmatex">\(\boxed{u(1)=80}\)</span></li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> En QCM, identifier d'abord si la suite est donnée par liste, récurrence ou formule explicite.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Vérifier le rang initial avant de cocher.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

@@ -118,40 +118,40 @@ description: "24 questions d'automatismes de Première STMG (taux de variation e
     <div class="auto-methode"><strong>Méthode.</strong> Dans le plan, le taux de variation se lit comme une pente de sécante.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Une pente positive ne signifie pas que les valeurs sont positives.</div>
 
-## Série D — QCM cumulatif - fonctions
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir une seule réponse. Aucune justification demandée.
+**Consigne.** Donner le résultat, sans justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\(\dfrac{f(5)-f(1)}{5-1}\)</span> est :<ol class="auto-choix" type="A"><li>une image</li><li>un taux de variation</li><li>une racine</li><li>un pourcentage</li></ol></li>
-<li value="2">Si <span class="arithmatex">\(f(2)=10\)</span> et <span class="arithmatex">\(f(6)=18\)</span>, le taux vaut :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(2\)</span></li><li><span class="arithmatex">\(4\)</span></li><li><span class="arithmatex">\(8\)</span></li><li><span class="arithmatex">\(28\)</span></li></ol></li>
-<li value="3">Si <span class="arithmatex">\(f\)</span> est décroissante et <span class="arithmatex">\(1&lt;4\)</span>, alors :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(f(1)&lt;f(4)\)</span></li><li><span class="arithmatex">\(f(1)&gt;f(4)\)</span></li><li><span class="arithmatex">\(f(1)=f(4)\)</span></li><li>impossible</li></ol></li>
-<li value="4">Pour <span class="arithmatex">\(f(x)=5x-1\)</span>, le coefficient directeur est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(-1\)</span></li><li><span class="arithmatex">\(1\)</span></li><li><span class="arithmatex">\(5\)</span></li><li><span class="arithmatex">\(x\)</span></li></ol></li>
-<li value="5">Un taux de variation nul signifie que, sur l'intervalle :<ol class="auto-choix" type="A"><li>ça augmente</li><li>ça diminue</li><li>les images extrêmes sont égales</li><li><span class="arithmatex">\(x=0\)</span></li></ol></li>
-<li value="6">Le taux de variation de <span class="arithmatex">\(x\mapsto x^2\)</span> entre <span class="arithmatex">\(0\)</span> et <span class="arithmatex">\(3\)</span> vaut :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(3\)</span></li><li><span class="arithmatex">\(6\)</span></li><li><span class="arithmatex">\(9\)</span></li><li><span class="arithmatex">\(0\)</span></li></ol></li>
+<li value="1">Nommer la grandeur <span class="arithmatex">\(\dfrac{f(5)-f(1)}{5-1}\)</span>.</li>
+<li value="2"><span class="arithmatex">\(f(2)=10\)</span>, <span class="arithmatex">\(f(6)=18\)</span>. Calculer le taux de variation entre <span class="arithmatex">\(2\)</span> et <span class="arithmatex">\(6\)</span>.</li>
+<li value="3"><span class="arithmatex">\(f\)</span> est décroissante sur <span class="arithmatex">\([1;4]\)</span>. Comparer <span class="arithmatex">\(f(1)\)</span> et <span class="arithmatex">\(f(4)\)</span>.</li>
+<li value="4">Donner le coefficient directeur de la droite <span class="arithmatex">\(y=5x-1\)</span>.</li>
+<li value="5">Le taux de variation de <span class="arithmatex">\(f\)</span> entre <span class="arithmatex">\(a\)</span> et <span class="arithmatex">\(b\)</span> est nul, avec <span class="arithmatex">\(a&lt;b\)</span>. Comparer <span class="arithmatex">\(f(a)\)</span> et <span class="arithmatex">\(f(b)\)</span>.</li>
+<li value="6">Calculer le taux de variation de <span class="arithmatex">\(x\mapsto x^2\)</span> entre <span class="arithmatex">\(0\)</span> et <span class="arithmatex">\(3\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Éliminer les réponses qui ne sont pas de même nature.</li><li>Dans un QCM, recalculer mentalement avant de cocher.</li><li>Une seule réponse est correcte.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Lire les inégalités dans l'ordre des abscisses.</p>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : C'est un taux de variation.</li>
-    <li value="2"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(\dfrac{18-10}{6-2}=\)</span><wbr><span class="arithmatex">\(\dfrac{8}{4}=\)</span><wbr><span class="arithmatex">\(2\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : Décroissante : <span class="arithmatex">\(f(1)\geqslant f(4)\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse C</strong> : Dans <span class="arithmatex">\(5x-1\)</span>, le coefficient directeur est <span class="arithmatex">\(\boxed{5}\)</span>.</li>
-    <li value="5"><strong class="auto-resultat">Réponse C</strong> : Les deux images extrêmes sont égales.</li>
-    <li value="6"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(\dfrac{9-0}{3-0}=3\)</span>.</li>
+    <li value="1">Le taux de variation de <span class="arithmatex">\(f\)</span> entre <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(5\)</span>.</li>
+    <li value="2"><span class="arithmatex">\(\boxed{2}\)</span></li>
+    <li value="3"><span class="arithmatex">\(\boxed{f(1)\geq f(4)}\)</span></li>
+    <li value="4"><span class="arithmatex">\(\boxed{5}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{f(a)=f(b)}\)</span></li>
+    <li value="6"><span class="arithmatex">\(\boxed{3}\)</span></li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> QCM : calculer la grandeur demandée, puis identifier la réponse de même nature.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Une notation comme <span class="arithmatex">\(f(5)-f(1)\)</span> concerne les images, pas les abscisses.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

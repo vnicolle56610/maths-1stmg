@@ -56,7 +56,7 @@ description: "24 questions d'automatismes de Première STMG (fonctions : registr
 **Consigne.** Lire graphiquement. Les réponses exactes sont visibles sur la courbe.
 </div>
 
-<div class="auto-figure"><img src="../figures/N04-fonctions-registres-lectures-fdef1e17e2.svg" alt="Figure de la série B" width="371"></div>
+<div class="auto-figure"><img src="../figures/N04-fonctions-registres-lectures-0488a68c32.svg" alt="Figure de la série B" width="371"></div>
 
 <ol class="auto-questions">
 <li value="1">Lire <span class="arithmatex">\(f(-4)\)</span>.</li>
@@ -74,7 +74,7 @@ description: "24 questions d'automatismes de Première STMG (fonctions : registr
 
 ??? success "Corrigé de la série B"
 
-    <div class="auto-figure"><img src="../figures/N04-fonctions-registres-lectures-fdef1e17e2.svg" alt="Figure de la série B" width="371"></div>
+    <div class="auto-figure"><img src="../figures/N04-fonctions-registres-lectures-0488a68c32.svg" alt="Figure de la série B" width="371"></div>
     <ol class="auto-corrige">
     <li value="1"><span class="arithmatex">\(f(-4)=\boxed{-2}\)</span>.</li>
     <li value="2"><span class="arithmatex">\(f(0)=\boxed{2}\)</span>.</li>
@@ -121,40 +121,40 @@ description: "24 questions d'automatismes de Première STMG (fonctions : registr
     <div class="auto-methode"><strong>Méthode.</strong> Un même objet fonction peut être décrit par une formule, un tableau, un graphique ou une phrase.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Dans un contexte, l'antécédent peut être soumis à une contrainte, par exemple <span class="arithmatex">\(x\geqslant0\)</span>.</div>
 
-## Série D — Type épreuve anticipée – QCM cumulatif
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Pour chaque question, choisir une seule réponse. Aucune justification n'est demandée.
+**Consigne.** Donner le résultat, sans justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Si <span class="arithmatex">\(f(3)=7\)</span>, alors :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(3\)</span> est l'image de <span class="arithmatex">\(7\)</span></li><li><span class="arithmatex">\(7\)</span> est l'image de <span class="arithmatex">\(3\)</span></li><li><span class="arithmatex">\(f(7)=3\)</span></li><li><span class="arithmatex">\(3=7\)</span></li></ol></li>
-<li value="2">Pour <span class="arithmatex">\(f(x)=x^2+1\)</span>, <span class="arithmatex">\(f(-2)\)</span> vaut :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(-3\)</span></li><li><span class="arithmatex">\(-5\)</span></li><li><span class="arithmatex">\(3\)</span></li><li><span class="arithmatex">\(5\)</span></li></ol></li>
-<li value="3">Les solutions de <span class="arithmatex">\((x-4)(x+1)=0\)</span> sont :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(4\)</span> et <span class="arithmatex">\(-1\)</span></li><li><span class="arithmatex">\(-4\)</span> et <span class="arithmatex">\(1\)</span></li><li><span class="arithmatex">\(4\)</span> seulement</li><li><span class="arithmatex">\(-1\)</span> seulement</li></ol></li>
-<li value="4">Le signe de <span class="arithmatex">\(2x-6\)</span> pour <span class="arithmatex">\(x=1\)</span> est :<ol class="auto-choix" type="A"><li>positif</li><li>nul</li><li>négatif</li><li>indéterminé</li></ol></li>
-<li value="5">Une hausse de <span class="arithmatex">\(5\,\%\)</span>, puis de <span class="arithmatex">\(10\,\%\)</span>, donne le coefficient :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(1{,}15\)</span></li><li><span class="arithmatex">\(1{,}155\)</span></li><li><span class="arithmatex">\(0{,}95\)</span></li><li><span class="arithmatex">\(1{,}50\)</span></li></ol></li>
-<li value="6"><span class="arithmatex">\(30\,\%\)</span> de <span class="arithmatex">\(90\)</span> vaut :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(18\)</span></li><li><span class="arithmatex">\(27\)</span></li><li><span class="arithmatex">\(30\)</span></li><li><span class="arithmatex">\(60\)</span></li></ol></li>
+<li value="1"><span class="arithmatex">\(f(3)=7\)</span>. Donner l'image de <span class="arithmatex">\(3\)</span>.</li>
+<li value="2"><span class="arithmatex">\(f(x)=x^2+1\)</span>. Calculer <span class="arithmatex">\(f(-2)\)</span>.</li>
+<li value="3">Résoudre <span class="arithmatex">\((x-4)(x+1)=0\)</span>.</li>
+<li value="4">Donner le signe de <span class="arithmatex">\(2x-6\)</span> lorsque <span class="arithmatex">\(x=1\)</span>.</li>
+<li value="5">Donner le coefficient multiplicateur d'une hausse de <span class="arithmatex">\(5\,\%\)</span> suivie d'une hausse de <span class="arithmatex">\(10\,\%\)</span>.</li>
+<li value="6">Calculer <span class="arithmatex">\(30\,\%\)</span> de <span class="arithmatex">\(90\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Identifier le registre : formule, équation ou pourcentage.</li><li>Une seule réponse est correcte.</li><li>Contrôler les signes.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Dans <span class="arithmatex">\(f(-2)\)</span>, les parenthèses autour de <span class="arithmatex">\(-2\)</span> sont indispensables.</p>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(7\)</span> est l'image de <span class="arithmatex">\(3\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse D</strong> : <span class="arithmatex">\((-2)^2+1=5\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse A</strong> : produit nul.</li>
-    <li value="4"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(2\times1-6=-4\)</span>.</li>
-    <li value="5"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(1{,}05\times1{,}10=\)</span><wbr><span class="arithmatex">\(1{,}155\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(0{,}30\times90=27\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{7}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{f(-2)=5}\)</span></li>
+    <li value="3"><span class="arithmatex">\(\boxed{\mathscr S=\{-1;4\}}\)</span></li>
+    <li value="4">Strictement négatif.</li>
+    <li value="5"><span class="arithmatex">\(\boxed{1{,}155}\)</span></li>
+    <li value="6"><span class="arithmatex">\(\boxed{27}\)</span></li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> La première étape consiste à reconnaître ce que la question demande : calcul d'image, équation, signe ou évolution.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Les automatismes cumulatifs entretiennent les acquis des notions précédentes.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

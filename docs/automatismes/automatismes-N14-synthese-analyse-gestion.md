@@ -118,38 +118,38 @@ description: "23 questions d'automatismes de Première STMG (synthèse d’analy
     <div class="auto-methode"><strong>Méthode.</strong> Le seuil de rentabilité est la valeur pour laquelle le bénéfice est nul.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Une conclusion doit préciser l'unité ou le sens économique.</div>
 
-## Série D — QCM cumulatif type épreuve
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir une seule réponse. Aucune justification demandée.
+**Consigne.** Donner le résultat, sans justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Si <span class="arithmatex">\(u(n)=150\times1{,}02^n\)</span>, alors <span class="arithmatex">\(u(1)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(152\)</span></li><li><span class="arithmatex">\(153\)</span></li><li><span class="arithmatex">\(150{,}02\)</span></li><li><span class="arithmatex">\(147\)</span></li></ol></li>
-<li value="2">La dérivée de <span class="arithmatex">\(3x^2-5x+1\)</span> est<ol class="auto-choix" type="A"><li><span class="arithmatex">\(6x-5\)</span></li><li><span class="arithmatex">\(3x-5\)</span></li><li><span class="arithmatex">\(6x+1\)</span></li><li><span class="arithmatex">\(x^3-5\)</span></li></ol></li>
-<li value="3">Si <span class="arithmatex">\(f'(x)&lt;0\)</span> sur un intervalle, alors <span class="arithmatex">\(f\)</span> est<ol class="auto-choix" type="A"><li>croissante</li><li>décroissante</li><li>positive</li><li>nulle</li></ol></li>
-<li value="4">Un bénéfice nul correspond à<ol class="auto-choix" type="A"><li>un maximum</li><li>une dérivée</li><li>un seuil de rentabilité</li><li>une moyenne</li></ol></li>
-<li value="5">Le modèle adapté à des mois <span class="arithmatex">\(n=0;1;2;\ldots\)</span> est plutôt<ol class="auto-choix" type="A"><li>une suite</li><li>un disque</li><li>une racine</li><li>une aire</li></ol></li>
+<li value="1"><span class="arithmatex">\(u(n)=150\times1{,}02^n\)</span>. Calculer <span class="arithmatex">\(u(1)\)</span>.</li>
+<li value="2"><span class="arithmatex">\(f(x)=3x^2-5x+1\)</span>. Donner <span class="arithmatex">\(f'(x)\)</span>.</li>
+<li value="3"><span class="arithmatex">\(f'(x)&lt;0\)</span> sur un intervalle <span class="arithmatex">\(I\)</span>. Donner le sens de variation de <span class="arithmatex">\(f\)</span> sur <span class="arithmatex">\(I\)</span>.</li>
+<li value="4">Comment nomme-t-on une quantité produite pour laquelle le bénéfice est nul ?</li>
+<li value="5">Une quantité est relevée chaque mois, <span class="arithmatex">\(n=0;1;2;\ldots\)</span>. Quel objet mathématique permet de la modéliser ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Éliminer les réponses incompatibles avec la nature de l'objet.</li><li>Repérer les mots clés : dérivée, bénéfice nul, rang.</li><li>Une seule réponse est correcte.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Une réponse rapide doit rester vérifiée mentalement.</p>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : Réponse : <span class="arithmatex">\(150\times1{,}02=\)</span><wbr><span class="arithmatex">\(\boxed{153}\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse A</strong> : Réponse : <span class="arithmatex">\(\boxed{6x-5}\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : Réponse : dérivée négative donc décroissante.</li>
-    <li value="4"><strong class="auto-resultat">Réponse C</strong> : Réponse : bénéfice nul = seuil de rentabilité.</li>
-    <li value="5"><strong class="auto-resultat">Réponse A</strong> : Réponse : un rang entier correspond à une suite.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{u(1)=153}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{f'(x)=6x-5}\)</span></li>
+    <li value="3">Strictement décroissante sur <span class="arithmatex">\(I\)</span>.</li>
+    <li value="4">Un seuil de rentabilité.</li>
+    <li value="5">Une suite numérique.</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> En QCM, calculer juste assez pour choisir, puis vérifier l'ordre de grandeur.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Pour la question 1, <span class="arithmatex">\(2\,\%\)</span> de <span class="arithmatex">\(150\)</span> vaut <span class="arithmatex">\(3\)</span>, donc <span class="arithmatex">\(153\)</span>.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

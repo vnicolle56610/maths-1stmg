@@ -44,10 +44,10 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   },
   {
    "lettre": "D",
-   "theme": "QCM : lecture rapide",
+   "theme": "Réponses courtes — type épreuve",
    "duree": "7 min",
-   "consigne": "Choisir la bonne réponse.",
-   "qcm": true,
+   "consigne": "Donner le résultat, sans justification.",
+   "qcm": false,
    "figure": ""
   }
  ],
@@ -271,104 +271,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N11-D1",
    "serie": "D",
-   "theme": "QCM : lecture rapide",
-   "type": "qcm",
-   "enonce": "La pente entre <span class=\"arithmatex\">\\((1;2)\\)<\/span> et <span class=\"arithmatex\">\\((4;11)\\)<\/span> vaut",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Calculer le coefficient directeur de la droite passant par <span class=\"arithmatex\">\\((1;2)\\)<\/span> et <span class=\"arithmatex\">\\((4;11)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(3\\)<\/span>",
-    "<span class=\"arithmatex\">\\(9\\)<\/span>",
-    "<span class=\"arithmatex\">\\(\\frac13\\)<\/span>",
-    "<span class=\"arithmatex\">\\(13\\)<\/span>"
-   ],
-   "bonne": 0,
-   "corrige": "<span class=\"arithmatex\">\\(\\frac{11-2}{4-1}=3\\)<\/span>.",
-   "methode": "Le vocabulaire graphique est essentiel : sécante, tangente, pente."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{3}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N11-D2",
    "serie": "D",
-   "theme": "QCM : lecture rapide",
-   "type": "qcm",
-   "enonce": "Si <span class=\"arithmatex\">\\(f'(5)=7\\)<\/span>, alors la tangente en <span class=\"arithmatex\">\\(x=5\\)<\/span> a pour pente",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(f'(5)=7\\)<\/span>. Donner la pente de la tangente en <span class=\"arithmatex\">\\(5\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(5\\)<\/span>",
-    "<span class=\"arithmatex\">\\(7\\)<\/span>",
-    "<span class=\"arithmatex\">\\(12\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(7\\)<\/span>",
-   "methode": "Le vocabulaire graphique est essentiel : sécante, tangente, pente."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{7}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N11-D3",
    "serie": "D",
-   "theme": "QCM : lecture rapide",
-   "type": "qcm",
-   "enonce": "Une tangente horizontale a pour coefficient directeur",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Donner le coefficient directeur d'une tangente horizontale.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(-1\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0\\)<\/span>",
-    "<span class=\"arithmatex\">\\(1\\)<\/span>",
-    "impossible"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(0\\)<\/span>",
-   "methode": "Le vocabulaire graphique est essentiel : sécante, tangente, pente."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{0}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N11-D4",
    "serie": "D",
-   "theme": "QCM : lecture rapide",
-   "type": "qcm",
-   "enonce": "Si <span class=\"arithmatex\">\\(f'(a)&lt;0\\)<\/span>, la courbe est localement",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(f'(a)&lt;0\\)<\/span>. Donner le signe du coefficient directeur de la tangente en <span class=\"arithmatex\">\\(a\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "montante",
-    "descendante",
-    "horizontale",
-    "constante partout"
-   ],
-   "bonne": 1,
-   "corrige": "descendante",
-   "methode": "Le vocabulaire graphique est essentiel : sécante, tangente, pente."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Strictement négatif.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N11-D5",
    "serie": "D",
-   "theme": "QCM : lecture rapide",
-   "type": "qcm",
-   "enonce": "Un coût marginal se lit comme",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Le coût marginal est donné par <span class=\"arithmatex\">\\(C'(q)\\)<\/span>. À quelle grandeur géométrique correspond-il sur la courbe du coût ?",
    "contexte": [],
-   "choix": [
-    "une pente locale",
-    "une ordonnée",
-    "un pourcentage",
-    "une aire"
-   ],
-   "bonne": 0,
-   "corrige": "une pente locale",
-   "methode": "Le vocabulaire graphique est essentiel : sécante, tangente, pente."
+   "choix": [],
+   "bonne": null,
+   "corrige": "La pente de la tangente au point d'abscisse <span class=\"arithmatex\">\\(q\\)<\/span>.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N11-D6",
    "serie": "D",
-   "theme": "QCM : lecture rapide",
-   "type": "qcm",
-   "enonce": "La pente entre deux points est associée à",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Comment nomme-t-on la droite passant par deux points distincts d'une courbe ?",
    "contexte": [],
-   "choix": [
-    "une tangente",
-    "une sécante",
-    "un sommet",
-    "une probabilité"
-   ],
-   "bonne": 1,
-   "corrige": "une sécante",
-   "methode": "Le vocabulaire graphique est essentiel : sécante, tangente, pente."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Une sécante.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]
 }

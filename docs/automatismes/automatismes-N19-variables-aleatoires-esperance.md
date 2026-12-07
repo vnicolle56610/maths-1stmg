@@ -118,40 +118,40 @@ description: "24 questions d'automatismes de Première STMG (variables aléatoir
     <div class="auto-methode"><strong>Méthode.</strong> La fréquence observée varie d'une simulation à l'autre. L'espérance décrit un comportement moyen.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Une simulation ne remplace pas le calcul de probabilité, elle l'illustre.</div>
 
-## Série D — N19 - Variables aléatoires, espérance et simulation
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** QCM type épreuve anticipée : une seule réponse correcte, aucune justification.
+**Consigne.** Donner le résultat, sans justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Une loi donne <span class="arithmatex">\(P(X=1)=0{,}25\)</span>, <span class="arithmatex">\(P(X=2)=0{,}45\)</span>. Alors <span class="arithmatex">\(P(X=3)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(0{,}20\)</span></li><li><span class="arithmatex">\(0{,}30\)</span></li><li><span class="arithmatex">\(0{,}70\)</span></li><li><span class="arithmatex">\(1\)</span></li></ol></li>
-<li value="2">Si <span class="arithmatex">\(X\)</span> suit une Bernoulli de paramètre <span class="arithmatex">\(0{,}4\)</span>, alors <span class="arithmatex">\(E(X)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(0{,}6\)</span></li><li><span class="arithmatex">\(0{,}4\)</span></li><li><span class="arithmatex">\(1\)</span></li><li><span class="arithmatex">\(4\)</span></li></ol></li>
-<li value="3">Pour <span class="arithmatex">\(X\)</span> : <span class="arithmatex">\(0;5;10\)</span> avec probabilités <span class="arithmatex">\(0{,}2;0{,}6;0{,}2\)</span>, <span class="arithmatex">\(E(X)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(4\)</span></li><li><span class="arithmatex">\(5\)</span></li><li><span class="arithmatex">\(6\)</span></li><li><span class="arithmatex">\(10\)</span></li></ol></li>
-<li value="4">Dans <span class="arithmatex">\(50\)</span> essais, <span class="arithmatex">\(31\)</span> succès donnent la fréquence<ol class="auto-choix" type="A"><li><span class="arithmatex">\(0{,}31\)</span></li><li><span class="arithmatex">\(0{,}50\)</span></li><li><span class="arithmatex">\(0{,}62\)</span></li><li><span class="arithmatex">\(31\)</span></li></ol></li>
-<li value="5">La loi de Bernoulli modélise une expérience à<ol class="auto-choix" type="A"><li><span class="arithmatex">\(1\)</span> issue</li><li><span class="arithmatex">\(2\)</span> issues</li><li><span class="arithmatex">\(3\)</span> issues</li><li><span class="arithmatex">\(n\)</span> issues</li></ol></li>
-<li value="6">Si un gain net moyen vaut <span class="arithmatex">\(-0{,}50\)</span> euro, le jeu est en moyenne<ol class="auto-choix" type="A"><li>favorable</li><li>neutre</li><li>défavorable</li><li>impossible</li></ol></li>
+<li value="1"><span class="arithmatex">\(X\)</span> ne prend que <span class="arithmatex">\(1,2,3\)</span>, avec <span class="arithmatex">\(P(X=1)=0{,}25\)</span> et <span class="arithmatex">\(P(X=2)=0{,}45\)</span>. Calculer <span class="arithmatex">\(P(X=3)\)</span>.</li>
+<li value="2"><span class="arithmatex">\(X\)</span> suit une loi de Bernoulli de paramètre <span class="arithmatex">\(0{,}4\)</span>. Calculer <span class="arithmatex">\(E(X)\)</span>.</li>
+<li value="3"><span class="arithmatex">\(X\)</span> vaut <span class="arithmatex">\(0;5;10\)</span> avec probabilités <span class="arithmatex">\(0{,}2;0{,}6;0{,}2\)</span>. Calculer <span class="arithmatex">\(E(X)\)</span>.</li>
+<li value="4">On observe <span class="arithmatex">\(31\)</span> succès en <span class="arithmatex">\(50\)</span> essais. Calculer la fréquence des succès.</li>
+<li value="5">Nommer les deux issues distinguées dans une épreuve de Bernoulli.</li>
+<li value="6">Le gain net moyen vaut <span class="arithmatex">\(-0{,}50\)</span> euro. Qualifier le jeu pour le joueur.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Repérer d'abord la nature de la question.</li><li>Pour une loi, la somme des probabilités vaut <span class="arithmatex">\(1\)</span>.</li><li>Pour une espérance, faire une moyenne pondérée.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Dans un QCM, éliminer les réponses incompatibles avec un ordre de grandeur.</p>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(1-0{,}25-0{,}45=0{,}30\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse B</strong> : pour une Bernoulli, <span class="arithmatex">\(E(X)=p\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(0\times0{,}2+5\times0{,}6+10\times0{,}2=\)</span><wbr><span class="arithmatex">\(5\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(\dfrac{31}{50}=0{,}62\)</span>.</li>
-    <li value="5"><strong class="auto-resultat">Réponse B</strong> : succès ou échec.</li>
-    <li value="6"><strong class="auto-resultat">Réponse C</strong> : une espérance négative est défavorable au joueur.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{0{,}30}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{E(X)=0{,}4}\)</span></li>
+    <li value="3"><span class="arithmatex">\(\boxed{E(X)=5}\)</span></li>
+    <li value="4"><span class="arithmatex">\(\boxed{0{,}62}\)</span></li>
+    <li value="5">Le succès et l'échec.</li>
+    <li value="6">Défavorable.</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> QCM : aucun point n'est gagné par une réponse non contrôlée. Les calculs sont courts et doivent rester mentaux.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Vérifier que la réponse choisie a la bonne nature : probabilité, valeur, fréquence ou phrase.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

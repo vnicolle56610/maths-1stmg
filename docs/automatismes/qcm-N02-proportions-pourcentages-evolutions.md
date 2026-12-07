@@ -44,10 +44,10 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   },
   {
    "lettre": "D",
-   "theme": "Type épreuve anticipée – QCM cumulatif",
+   "theme": "Réponses courtes — type épreuve",
    "duree": "7 min",
-   "consigne": "Pour chaque question, choisir une seule réponse. Aucune justification n'est demandée.",
-   "qcm": true,
+   "consigne": "Donner le résultat, sans justification.",
+   "qcm": false,
    "figure": ""
   }
  ],
@@ -271,104 +271,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N02-D1",
    "serie": "D",
-   "theme": "Type épreuve anticipée – QCM cumulatif",
-   "type": "qcm",
-   "enonce": "Une baisse de <span class=\"arithmatex\">\\(30\\,\\%\\)<\/span> correspond à :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Donner le coefficient multiplicateur d'une baisse de <span class=\"arithmatex\">\\(30\\,\\%\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(0{,}30\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0{,}70\\)<\/span>",
-    "<span class=\"arithmatex\">\\(1{,}30\\)<\/span>",
-    "<span class=\"arithmatex\">\\(1{,}70\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(1-0{,}30=0{,}70\\)<\/span>.",
-   "methode": "En QCM, une estimation rapide permet souvent de rejeter plusieurs propositions avant le calcul exact."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{0{,}70}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N02-D2",
    "serie": "D",
-   "theme": "Type épreuve anticipée – QCM cumulatif",
-   "type": "qcm",
-   "enonce": "Après une hausse de <span class=\"arithmatex\">\\(20\\,\\%\\)<\/span>, le taux réciproque est :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Après une hausse de <span class=\"arithmatex\">\\(20\\,\\%\\)<\/span>, donner le taux réciproque sous forme de fraction.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(-20\\,\\%\\)<\/span>",
-    "<span class=\"arithmatex\">\\(-16{,}7\\,\\%\\)<\/span>",
-    "<span class=\"arithmatex\">\\(+16{,}7\\,\\%\\)<\/span>",
-    "<span class=\"arithmatex\">\\(+25\\,\\%\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(\\frac1{1{,}20}\\approx0{,}833\\)<\/span>, soit <span class=\"arithmatex\">\\(-16{,}7\\,\\%\\)<\/span>.",
-   "methode": "En QCM, une estimation rapide permet souvent de rejeter plusieurs propositions avant le calcul exact."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-\\dfrac16}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N02-D3",
    "serie": "D",
-   "theme": "Type épreuve anticipée – QCM cumulatif",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(25\\,\\%\\)<\/span> de <span class=\"arithmatex\">\\(48\\)<\/span> vaut :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Calculer <span class=\"arithmatex\">\\(25\\,\\%\\)<\/span> de <span class=\"arithmatex\">\\(48\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(8\\)<\/span>",
-    "<span class=\"arithmatex\">\\(10\\)<\/span>",
-    "<span class=\"arithmatex\">\\(12\\)<\/span>",
-    "<span class=\"arithmatex\">\\(16\\)<\/span>"
-   ],
-   "bonne": 2,
-   "corrige": "un quart de <span class=\"arithmatex\">\\(48\\)<\/span> vaut <span class=\"arithmatex\">\\(12\\)<\/span>.",
-   "methode": "En QCM, une estimation rapide permet souvent de rejeter plusieurs propositions avant le calcul exact."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{12}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N02-D4",
    "serie": "D",
-   "theme": "Type épreuve anticipée – QCM cumulatif",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(7-2\\times3\\)<\/span> vaut :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Calculer <span class=\"arithmatex\">\\(7-2\\times3\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(1\\)<\/span>",
-    "<span class=\"arithmatex\">\\(15\\)<\/span>",
-    "<span class=\"arithmatex\">\\(9\\)<\/span>",
-    "<span class=\"arithmatex\">\\(3\\)<\/span>"
-   ],
-   "bonne": 0,
-   "corrige": "le produit est prioritaire.",
-   "methode": "En QCM, une estimation rapide permet souvent de rejeter plusieurs propositions avant le calcul exact."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{1}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N02-D5",
    "serie": "D",
-   "theme": "Type épreuve anticipée – QCM cumulatif",
-   "type": "qcm",
-   "enonce": "Le nombre <span class=\"arithmatex\">\\(2\\)<\/span> appartient à :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Compléter avec <span class=\"arithmatex\">\\(\\in\\)<\/span> ou <span class=\"arithmatex\">\\(\\notin\\)<\/span> : <span class=\"arithmatex\">\\(2\\ldots[-1;2]\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(]2;5]\\)<\/span>",
-    "<span class=\"arithmatex\">\\([-1;2[\\)<\/span>",
-    "<span class=\"arithmatex\">\\([-1;2]\\)<\/span>",
-    "<span class=\"arithmatex\">\\(]2;+\\infty[\\)<\/span>"
-   ],
-   "bonne": 2,
-   "corrige": "<span class=\"arithmatex\">\\(2\\)<\/span> est une borne incluse.",
-   "methode": "En QCM, une estimation rapide permet souvent de rejeter plusieurs propositions avant le calcul exact."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{2\\in[-1;2]}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N02-D6",
    "serie": "D",
-   "theme": "Type épreuve anticipée – QCM cumulatif",
-   "type": "qcm",
-   "enonce": "« <span class=\"arithmatex\">\\(x&gt;1\\)<\/span> et <span class=\"arithmatex\">\\(x\\leqslant4\\)<\/span> » s'écrit :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Écrire « <span class=\"arithmatex\">\\(x&gt;1\\)<\/span> et <span class=\"arithmatex\">\\(x\\leq4\\)<\/span> » sous forme d'appartenance à un intervalle.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(]1;4]\\)<\/span>",
-    "<span class=\"arithmatex\">\\([1;4]\\)<\/span>",
-    "<span class=\"arithmatex\">\\(]-\\infty;1]\\)<\/span>",
-    "<span class=\"arithmatex\">\\(]4;+\\infty[\\)<\/span>"
-   ],
-   "bonne": 0,
-   "corrige": "<span class=\"arithmatex\">\\(1\\)<\/span> exclu, <span class=\"arithmatex\">\\(4\\)<\/span> inclus.",
-   "methode": "En QCM, une estimation rapide permet souvent de rejeter plusieurs propositions avant le calcul exact."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x\\in]1;4]}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]
 }

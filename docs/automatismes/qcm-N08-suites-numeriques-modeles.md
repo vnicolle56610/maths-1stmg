@@ -44,10 +44,10 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   },
   {
    "lettre": "D",
-   "theme": "QCM - suites et modèles discrets",
+   "theme": "Réponses courtes — type épreuve",
    "duree": "7 min",
-   "consigne": "Choisir une seule réponse. Aucune justification demandée.",
-   "qcm": true,
+   "consigne": "Donner le résultat, sans justification.",
+   "qcm": false,
    "figure": ""
   }
  ],
@@ -279,104 +279,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N08-D1",
    "serie": "D",
-   "theme": "QCM - suites et modèles discrets",
-   "type": "qcm",
-   "enonce": "Si <span class=\"arithmatex\">\\(u(0)=7\\)<\/span> et <span class=\"arithmatex\">\\(u(n+1)=u(n)+3\\)<\/span>, alors <span class=\"arithmatex\">\\(u(2)=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(u(0)=7\\)<\/span>, <span class=\"arithmatex\">\\(u(n+1)=u(n)+3\\)<\/span>. Calculer <span class=\"arithmatex\">\\(u(2)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(10\\)<\/span>",
-    "<span class=\"arithmatex\">\\(13\\)<\/span>",
-    "<span class=\"arithmatex\">\\(14\\)<\/span>",
-    "<span class=\"arithmatex\">\\(21\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "Réponse : <span class=\"arithmatex\">\\(u(1)=10\\)<\/span>, puis <span class=\"arithmatex\">\\(u(2)=13\\)<\/span>.",
-   "methode": "En QCM, identifier d'abord si la suite est donnée par liste, récurrence ou formule explicite."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{u(2)=13}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N08-D2",
    "serie": "D",
-   "theme": "QCM - suites et modèles discrets",
-   "type": "qcm",
-   "enonce": "Si <span class=\"arithmatex\">\\(v(n)=4n+1\\)<\/span>, alors <span class=\"arithmatex\">\\(v(5)=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(v(n)=4n+1\\)<\/span>. Calculer <span class=\"arithmatex\">\\(v(5)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(9\\)<\/span>",
-    "<span class=\"arithmatex\">\\(20\\)<\/span>",
-    "<span class=\"arithmatex\">\\(21\\)<\/span>",
-    "<span class=\"arithmatex\">\\(45\\)<\/span>"
-   ],
-   "bonne": 2,
-   "corrige": "Réponse : <span class=\"arithmatex\">\\(4\\times5+1=21\\)<\/span>.",
-   "methode": "En QCM, identifier d'abord si la suite est donnée par liste, récurrence ou formule explicite."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{v(5)=21}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N08-D3",
    "serie": "D",
-   "theme": "QCM - suites et modèles discrets",
-   "type": "qcm",
-   "enonce": "Le point <span class=\"arithmatex\">\\((3;80)\\)<\/span> signifie :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Le point de coordonnées <span class=\"arithmatex\">\\((3;80)\\)<\/span> représente un terme de <span class=\"arithmatex\">\\(u\\)<\/span>. Écrire l'égalité correspondante.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(u(80)=3\\)<\/span>",
-    "<span class=\"arithmatex\">\\(u(3)=80\\)<\/span>",
-    "<span class=\"arithmatex\">\\(u(0)=83\\)<\/span>",
-    "<span class=\"arithmatex\">\\(3u=80\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "Réponse : <span class=\"arithmatex\">\\(u(3)=80\\)<\/span>.",
-   "methode": "En QCM, identifier d'abord si la suite est donnée par liste, récurrence ou formule explicite."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{u(3)=80}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N08-D4",
    "serie": "D",
-   "theme": "QCM - suites et modèles discrets",
-   "type": "qcm",
-   "enonce": "Une suite est adaptée pour modéliser :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Donner un exemple de quantité de gestion relevée à intervalles réguliers et modélisable par une suite.",
    "contexte": [],
-   "choix": [
-    "une hauteur à tout instant",
-    "un stock chaque fin de mois",
-    "une courbe continue",
-    "une équation"
-   ],
-   "bonne": 1,
-   "corrige": "Réponse : un stock relevé chaque fin de mois.",
-   "methode": "En QCM, identifier d'abord si la suite est donnée par liste, récurrence ou formule explicite."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Par exemple, le stock à chaque fin de mois.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N08-D5",
    "serie": "D",
-   "theme": "QCM - suites et modèles discrets",
-   "type": "qcm",
-   "enonce": "Si les termes <span class=\"arithmatex\">\\(10;8;6;4\\)<\/span> sont lus dans l'ordre, la suite est :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Comparer les quatre termes successifs <span class=\"arithmatex\">\\(10;8;6;4\\)<\/span> avec une chaîne d'inégalités.",
    "contexte": [],
-   "choix": [
-    "croissante",
-    "décroissante",
-    "constante",
-    "positive donc croissante"
-   ],
-   "bonne": 1,
-   "corrige": "Réponse : les valeurs diminuent.",
-   "methode": "En QCM, identifier d'abord si la suite est donnée par liste, récurrence ou formule explicite."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{10&gt;8&gt;6&gt;4}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N08-D6",
    "serie": "D",
-   "theme": "QCM - suites et modèles discrets",
-   "type": "qcm",
-   "enonce": "Avec <span class=\"arithmatex\">\\(u(0)=100\\)<\/span> et <span class=\"arithmatex\">\\(u(n+1)=0{,}8u(n)\\)<\/span>, <span class=\"arithmatex\">\\(u(1)=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(u(0)=100\\)<\/span>, <span class=\"arithmatex\">\\(u(n+1)=0{,}8u(n)\\)<\/span>. Calculer <span class=\"arithmatex\">\\(u(1)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(20\\)<\/span>",
-    "<span class=\"arithmatex\">\\(80\\)<\/span>",
-    "<span class=\"arithmatex\">\\(100{,}8\\)<\/span>",
-    "<span class=\"arithmatex\">\\(125\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "Réponse : <span class=\"arithmatex\">\\(100\\times0{,}8=80\\)<\/span>.",
-   "methode": "En QCM, identifier d'abord si la suite est donnée par liste, récurrence ou formule explicite."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{u(1)=80}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]
 }

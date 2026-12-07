@@ -118,38 +118,38 @@ description: "23 questions d'automatismes de Première STMG (épreuves indépend
     <div class="auto-methode"><strong>Méthode.</strong> Pour « au moins un », calculer souvent <span class="arithmatex">\(1-P(\text{aucun})\)</span>.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Le complémentaire de « au moins un succès » est « aucun succès ».</div>
 
-## Série D — QCM type épreuve
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir une seule réponse. Aucune justification demandée.
+**Consigne.** Donner le résultat, sans justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Une épreuve de Bernoulli a<ol class="auto-choix" type="A"><li>une seule issue</li><li>deux issues</li><li>trois issues</li><li>une infinité d'issues</li></ol></li>
-<li value="2">Si <span class="arithmatex">\(p=0{,}2\)</span>, la probabilité d'échec est<ol class="auto-choix" type="A"><li><span class="arithmatex">\(0{,}2\)</span></li><li><span class="arithmatex">\(0{,}8\)</span></li><li><span class="arithmatex">\(1{,}2\)</span></li><li><span class="arithmatex">\(0{,}02\)</span></li></ol></li>
-<li value="3">Pour deux succès indépendants de probabilité <span class="arithmatex">\(0{,}5\)</span>, la probabilité est<ol class="auto-choix" type="A"><li><span class="arithmatex">\(1\)</span></li><li><span class="arithmatex">\(0{,}25\)</span></li><li><span class="arithmatex">\(0{,}5\)</span></li><li><span class="arithmatex">\(2\)</span></li></ol></li>
-<li value="4">Le contraire de « au moins un succès » est<ol class="auto-choix" type="A"><li>exactement un succès</li><li>aucun succès</li><li>deux succès</li><li>succès certain</li></ol></li>
-<li value="5">Dans un arbre d'épreuves indépendantes, un chemin se calcule en<ol class="auto-choix" type="A"><li>additionnant</li><li>multipliant</li><li>dérivant</li><li>moyennant</li></ol></li>
+<li value="1">Combien d'issues distingue-t-on dans une épreuve de Bernoulli ?</li>
+<li value="2">La probabilité de succès vaut <span class="arithmatex">\(0{,}2\)</span>. Donner celle de l'échec.</li>
+<li value="3">Deux essais indépendants réussissent chacun avec probabilité <span class="arithmatex">\(0{,}5\)</span>. Calculer la probabilité de deux succès.</li>
+<li value="4">Donner l'événement contraire de « au moins un succès ».</li>
+<li value="5">Quelle opération utilise-t-on sur les branches d'un chemin d'arbre pour obtenir sa probabilité ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Associer <span class="arithmatex">\(p\)</span> au succès et <span class="arithmatex">\(1-p\)</span> à l'échec.</li><li>Le long d'un chemin : produit.</li><li>Lire chaque proposition jusqu'au bout.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Le complémentaire est souvent le chemin le plus court.</p>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : Réponse : deux issues.</li>
-    <li value="2"><strong class="auto-resultat">Réponse B</strong> : Réponse : <span class="arithmatex">\(1-0{,}2=0{,}8\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : Réponse : <span class="arithmatex">\(0{,}5\times0{,}5=0{,}25\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse B</strong> : Réponse : aucun succès.</li>
-    <li value="5"><strong class="auto-resultat">Réponse B</strong> : Réponse : en multipliant.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{2}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{0{,}8}\)</span></li>
+    <li value="3"><span class="arithmatex">\(\boxed{0{,}25}\)</span></li>
+    <li value="4">Aucun succès.</li>
+    <li value="5">La multiplication.</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Les automatismes de Bernoulli reposent sur trois mots : succès, échec, indépendance.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Avant de calculer, vérifier si les répétitions sont bien indépendantes et identiques.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

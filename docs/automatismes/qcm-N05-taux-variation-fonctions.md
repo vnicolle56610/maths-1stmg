@@ -44,10 +44,10 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   },
   {
    "lettre": "D",
-   "theme": "QCM cumulatif - fonctions",
+   "theme": "Réponses courtes — type épreuve",
    "duree": "7 min",
-   "consigne": "Choisir une seule réponse. Aucune justification demandée.",
-   "qcm": true,
+   "consigne": "Donner le résultat, sans justification.",
+   "qcm": false,
    "figure": ""
   }
  ],
@@ -271,104 +271,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N05-D1",
    "serie": "D",
-   "theme": "QCM cumulatif - fonctions",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(\\dfrac{f(5)-f(1)}{5-1}\\)<\/span> est :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Nommer la grandeur <span class=\"arithmatex\">\\(\\dfrac{f(5)-f(1)}{5-1}\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "une image",
-    "un taux de variation",
-    "une racine",
-    "un pourcentage"
-   ],
-   "bonne": 1,
-   "corrige": "C'est un taux de variation.",
-   "methode": "QCM : calculer la grandeur demandée, puis identifier la réponse de même nature."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Le taux de variation de <span class=\"arithmatex\">\\(f\\)<\/span> entre <span class=\"arithmatex\">\\(1\\)<\/span> et <span class=\"arithmatex\">\\(5\\)<\/span>.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N05-D2",
    "serie": "D",
-   "theme": "QCM cumulatif - fonctions",
-   "type": "qcm",
-   "enonce": "Si <span class=\"arithmatex\">\\(f(2)=10\\)<\/span> et <span class=\"arithmatex\">\\(f(6)=18\\)<\/span>, le taux vaut :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(f(2)=10\\)<\/span>, <span class=\"arithmatex\">\\(f(6)=18\\)<\/span>. Calculer le taux de variation entre <span class=\"arithmatex\">\\(2\\)<\/span> et <span class=\"arithmatex\">\\(6\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(2\\)<\/span>",
-    "<span class=\"arithmatex\">\\(4\\)<\/span>",
-    "<span class=\"arithmatex\">\\(8\\)<\/span>",
-    "<span class=\"arithmatex\">\\(28\\)<\/span>"
-   ],
-   "bonne": 0,
-   "corrige": "<span class=\"arithmatex\">\\(\\dfrac{18-10}{6-2}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\dfrac{8}{4}=\\)<\/span><wbr><span class=\"arithmatex\">\\(2\\)<\/span>.",
-   "methode": "QCM : calculer la grandeur demandée, puis identifier la réponse de même nature."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{2}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N05-D3",
    "serie": "D",
-   "theme": "QCM cumulatif - fonctions",
-   "type": "qcm",
-   "enonce": "Si <span class=\"arithmatex\">\\(f\\)<\/span> est décroissante et <span class=\"arithmatex\">\\(1&lt;4\\)<\/span>, alors :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(f\\)<\/span> est décroissante sur <span class=\"arithmatex\">\\([1;4]\\)<\/span>. Comparer <span class=\"arithmatex\">\\(f(1)\\)<\/span> et <span class=\"arithmatex\">\\(f(4)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(f(1)&lt;f(4)\\)<\/span>",
-    "<span class=\"arithmatex\">\\(f(1)&gt;f(4)\\)<\/span>",
-    "<span class=\"arithmatex\">\\(f(1)=f(4)\\)<\/span>",
-    "impossible"
-   ],
-   "bonne": 1,
-   "corrige": "Décroissante : <span class=\"arithmatex\">\\(f(1)\\geqslant f(4)\\)<\/span>.",
-   "methode": "QCM : calculer la grandeur demandée, puis identifier la réponse de même nature."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f(1)\\geq f(4)}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N05-D4",
    "serie": "D",
-   "theme": "QCM cumulatif - fonctions",
-   "type": "qcm",
-   "enonce": "Pour <span class=\"arithmatex\">\\(f(x)=5x-1\\)<\/span>, le coefficient directeur est :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Donner le coefficient directeur de la droite <span class=\"arithmatex\">\\(y=5x-1\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(-1\\)<\/span>",
-    "<span class=\"arithmatex\">\\(1\\)<\/span>",
-    "<span class=\"arithmatex\">\\(5\\)<\/span>",
-    "<span class=\"arithmatex\">\\(x\\)<\/span>"
-   ],
-   "bonne": 2,
-   "corrige": "Dans <span class=\"arithmatex\">\\(5x-1\\)<\/span>, le coefficient directeur est <span class=\"arithmatex\">\\(\\boxed{5}\\)<\/span>.",
-   "methode": "QCM : calculer la grandeur demandée, puis identifier la réponse de même nature."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{5}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N05-D5",
    "serie": "D",
-   "theme": "QCM cumulatif - fonctions",
-   "type": "qcm",
-   "enonce": "Un taux de variation nul signifie que, sur l'intervalle :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Le taux de variation de <span class=\"arithmatex\">\\(f\\)<\/span> entre <span class=\"arithmatex\">\\(a\\)<\/span> et <span class=\"arithmatex\">\\(b\\)<\/span> est nul, avec <span class=\"arithmatex\">\\(a&lt;b\\)<\/span>. Comparer <span class=\"arithmatex\">\\(f(a)\\)<\/span> et <span class=\"arithmatex\">\\(f(b)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "ça augmente",
-    "ça diminue",
-    "les images extrêmes sont égales",
-    "<span class=\"arithmatex\">\\(x=0\\)<\/span>"
-   ],
-   "bonne": 2,
-   "corrige": "Les deux images extrêmes sont égales.",
-   "methode": "QCM : calculer la grandeur demandée, puis identifier la réponse de même nature."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f(a)=f(b)}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N05-D6",
    "serie": "D",
-   "theme": "QCM cumulatif - fonctions",
-   "type": "qcm",
-   "enonce": "Le taux de variation de <span class=\"arithmatex\">\\(x\\mapsto x^2\\)<\/span> entre <span class=\"arithmatex\">\\(0\\)<\/span> et <span class=\"arithmatex\">\\(3\\)<\/span> vaut :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Calculer le taux de variation de <span class=\"arithmatex\">\\(x\\mapsto x^2\\)<\/span> entre <span class=\"arithmatex\">\\(0\\)<\/span> et <span class=\"arithmatex\">\\(3\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(3\\)<\/span>",
-    "<span class=\"arithmatex\">\\(6\\)<\/span>",
-    "<span class=\"arithmatex\">\\(9\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0\\)<\/span>"
-   ],
-   "bonne": 0,
-   "corrige": "<span class=\"arithmatex\">\\(\\dfrac{9-0}{3-0}=3\\)<\/span>.",
-   "methode": "QCM : calculer la grandeur demandée, puis identifier la réponse de même nature."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{3}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]
 }

@@ -118,38 +118,38 @@ description: "23 questions d'automatismes de Première STMG (statistiques à deu
     <div class="auto-methode"><strong>Méthode.</strong> Une série à deux variables se lit par couples <span class="arithmatex">\((x;y)\)</span>.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Les unités doivent être cohérentes avec le contexte.</div>
 
-## Série D — QCM type épreuve
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir une seule réponse. Aucune justification demandée.
+**Consigne.** Donner le résultat, sans justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Le point moyen de <span class="arithmatex">\((1;4)\)</span> et <span class="arithmatex">\((3;8)\)</span> est<ol class="auto-choix" type="A"><li><span class="arithmatex">\((2;6)\)</span></li><li><span class="arithmatex">\((4;12)\)</span></li><li><span class="arithmatex">\((1;8)\)</span></li><li><span class="arithmatex">\((3;4)\)</span></li></ol></li>
-<li value="2">Un nuage très aligné permet un ajustement affine<ol class="auto-choix" type="A"><li>pertinent</li><li>impossible</li><li>négatif forcément</li><li>sans variable</li></ol></li>
-<li value="3">Une tendance descendante signifie que <span class="arithmatex">\(y\)</span> a tendance à<ol class="auto-choix" type="A"><li>augmenter</li><li>diminuer</li><li>rester nul</li><li>doubler</li></ol></li>
-<li value="4">Le point moyen résume<ol class="auto-choix" type="A"><li>le centre du nuage</li><li>le maximum</li><li>une probabilité</li><li>une racine</li></ol></li>
-<li value="5">Un point atypique est<ol class="auto-choix" type="A"><li>toujours faux</li><li>éloigné du nuage</li><li>le point moyen</li><li>une droite</li></ol></li>
+<li value="1">Calculer le point moyen des deux points <span class="arithmatex">\((1;4)\)</span> et <span class="arithmatex">\((3;8)\)</span>.</li>
+<li value="2">Quel type d'ajustement peut-on envisager pour un nuage de points presque alignés sur une droite non verticale ?</li>
+<li value="3">Les valeurs de <span class="arithmatex">\(x\)</span> sont <span class="arithmatex">\(1;3;5;7\)</span>. Calculer <span class="arithmatex">\(\overline x\)</span>.</li>
+<li value="4">Les points <span class="arithmatex">\((0;5)\)</span>, <span class="arithmatex">\((2;9)\)</span> et <span class="arithmatex">\((4;13)\)</span> sont alignés. Donner l'équation réduite de la droite qui les porte.</li>
+<li value="5">Comment nomme-t-on un point très éloigné de la tendance générale du nuage ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Chercher les mots de statistique.</li><li>Calculer les moyennes coordonnée par coordonnée.</li><li>Une seule réponse est correcte.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Un point atypique peut être réel : il n'est pas automatiquement faux.</p>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse A</strong> : Réponse : <span class="arithmatex">\(G(2;6)\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse A</strong> : Réponse : alignement fort, ajustement pertinent.</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : Réponse : <span class="arithmatex">\(y\)</span> diminue quand <span class="arithmatex">\(x\)</span> augmente.</li>
-    <li value="4"><strong class="auto-resultat">Réponse A</strong> : Réponse : centre du nuage.</li>
-    <li value="5"><strong class="auto-resultat">Réponse B</strong> : Réponse : éloigné du nuage.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{G(2;6)}\)</span></li>
+    <li value="2">Un ajustement affine.</li>
+    <li value="3"><span class="arithmatex">\(\boxed{\overline x=4}\)</span></li>
+    <li value="4"><span class="arithmatex">\(\boxed{y=2x+5}\)</span></li>
+    <li value="5">Un point atypique.</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> En statistique, répondre d'abord à la question : que décrit-on ?</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Ne jamais confondre description d'une tendance et preuve d'une causalité.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

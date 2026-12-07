@@ -44,10 +44,10 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   },
   {
    "lettre": "D",
-   "theme": "QCM : dériver vite",
+   "theme": "Réponses courtes — type épreuve",
    "duree": "7 min",
-   "consigne": "Choisir la bonne réponse.",
-   "qcm": true,
+   "consigne": "Donner le résultat, sans justification.",
+   "qcm": false,
    "figure": ""
   }
  ],
@@ -271,106 +271,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N12-D1",
    "serie": "D",
-   "theme": "QCM : dériver vite",
-   "type": "qcm",
-   "enonce": "La dérivée de <span class=\"arithmatex\">\\(x^2+5\\)<\/span> est",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(f(x)=x^2+5\\)<\/span>. Donner <span class=\"arithmatex\">\\(f'(x)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(2x+5\\)<\/span>",
-    "<span class=\"arithmatex\">\\(2x\\)<\/span>",
-    "<span class=\"arithmatex\">\\(x\\)<\/span>",
-    "<span class=\"arithmatex\">\\(2\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(2x\\)<\/span>",
-   "methode": "Les dérivées de polynômes de degré au plus <span class=\"arithmatex\">\\(3\\)<\/span> doivent devenir automatiques."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f'(x)=2x}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N12-D2",
    "serie": "D",
-   "theme": "QCM : dériver vite",
-   "type": "qcm",
-   "enonce": "La dérivée de <span class=\"arithmatex\">\\(3x^3\\)<\/span> est",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(g(x)=3x^3\\)<\/span>. Donner <span class=\"arithmatex\">\\(g'(x)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(3x^2\\)<\/span>",
-    "<span class=\"arithmatex\">\\(9x^2\\)<\/span>",
-    "<span class=\"arithmatex\">\\(9x\\)<\/span>",
-    "<span class=\"arithmatex\">\\(x^2\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(9x^2\\)<\/span>",
-   "methode": "Les dérivées de polynômes de degré au plus <span class=\"arithmatex\">\\(3\\)<\/span> doivent devenir automatiques."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{g'(x)=9x^2}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N12-D3",
    "serie": "D",
-   "theme": "QCM : dériver vite",
-   "type": "qcm",
-   "enonce": "La dérivée de <span class=\"arithmatex\">\\(4x-7\\)<\/span> est",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(h(x)=4x-7\\)<\/span>. Donner <span class=\"arithmatex\">\\(h'(x)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(4x\\)<\/span>",
-    "<span class=\"arithmatex\">\\(4\\)<\/span>",
-    "<span class=\"arithmatex\">\\(-7\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(4\\)<\/span>",
-   "methode": "Les dérivées de polynômes de degré au plus <span class=\"arithmatex\">\\(3\\)<\/span> doivent devenir automatiques."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{h'(x)=4}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N12-D4",
    "serie": "D",
-   "theme": "QCM : dériver vite",
-   "type": "qcm",
-   "enonce": "Si <span class=\"arithmatex\">\\(f'(2)=0\\)<\/span>, la tangente en <span class=\"arithmatex\">\\(x=2\\)<\/span> est",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(f'(2)=0\\)<\/span>. Donner la direction de la tangente en <span class=\"arithmatex\">\\(2\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "verticale",
-    "horizontale",
-    "croissante",
-    "absente"
-   ],
-   "bonne": 1,
-   "corrige": "horizontale",
-   "methode": "Les dérivées de polynômes de degré au plus <span class=\"arithmatex\">\\(3\\)<\/span> doivent devenir automatiques."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Horizontale.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N12-D5",
    "serie": "D",
-   "theme": "QCM : dériver vite",
-   "type": "qcm",
-   "enonce": "Pour <span class=\"arithmatex\">\\(f(x)=x^2+1\\)<\/span>, <span class=\"arithmatex\">\\(f'(2)=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(f(x)=x^2+1\\)<\/span>. Calculer <span class=\"arithmatex\">\\(f'(2)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(2\\)<\/span>",
-    "<span class=\"arithmatex\">\\(4\\)<\/span>",
-    "<span class=\"arithmatex\">\\(5\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(f'(x)=2x\\)<\/span>.",
-   "methode": "Les dérivées de polynômes de degré au plus <span class=\"arithmatex\">\\(3\\)<\/span> doivent devenir automatiques."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f'(2)=4}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N12-D6",
    "serie": "D",
-   "theme": "QCM : dériver vite",
-   "type": "qcm",
-   "enonce": "Dans <span class=\"arithmatex\">\\(y=f'(a)(x-a)+f(a)\\)<\/span>, <span class=\"arithmatex\">\\(f'(a)\\)<\/span> est",
-   "contexte": [
-    "<strong>Q5.<\/strong> Pour <span class=\"arithmatex\">\\(f(x)=x^2+1\\)<\/span>, <span class=\"arithmatex\">\\(f'(2)=\\)<\/span>"
-   ],
-   "choix": [
-    "une ordonnée",
-    "une pente",
-    "une abscisse",
-    "un intervalle"
-   ],
-   "bonne": 1,
-   "corrige": "une pente",
-   "methode": "Les dérivées de polynômes de degré au plus <span class=\"arithmatex\">\\(3\\)<\/span> doivent devenir automatiques."
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Dans <span class=\"arithmatex\">\\(y=f'(a)(x-a)+f(a)\\)<\/span>, que représente <span class=\"arithmatex\">\\(f'(a)\\)<\/span> pour la tangente ?",
+   "contexte": [],
+   "choix": [],
+   "bonne": null,
+   "corrige": "Son coefficient directeur.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]
 }

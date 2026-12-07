@@ -44,10 +44,10 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   },
   {
    "lettre": "D",
-   "theme": "QCM : avant DS",
+   "theme": "Réponses courtes — type épreuve",
    "duree": "7 min",
-   "consigne": "Choisir la bonne réponse.",
-   "qcm": true,
+   "consigne": "Donner le résultat, sans justification.",
+   "qcm": false,
    "figure": ""
   }
  ],
@@ -273,106 +273,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N13-D1",
    "serie": "D",
-   "theme": "QCM : avant DS",
-   "type": "qcm",
-   "enonce": "Si <span class=\"arithmatex\">\\(f'(x)&gt;0\\)<\/span> sur <span class=\"arithmatex\">\\([1;6]\\)<\/span>, alors <span class=\"arithmatex\">\\(f\\)<\/span> est",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(f'(x)&gt;0\\)<\/span> sur <span class=\"arithmatex\">\\([1;6]\\)<\/span>. Donner le sens de variation de <span class=\"arithmatex\">\\(f\\)<\/span> sur cet intervalle.",
    "contexte": [],
-   "choix": [
-    "décroissante",
-    "croissante",
-    "négative",
-    "nulle"
-   ],
-   "bonne": 1,
-   "corrige": "croissante",
-   "methode": "Le schéma fiable : dérivée <span class=\"arithmatex\">\\(\\rightarrow\\)<\/span> signe <span class=\"arithmatex\">\\(\\rightarrow\\)<\/span> variations <span class=\"arithmatex\">\\(\\rightarrow\\)<\/span> extremum <span class=\"arithmatex\">\\(\\rightarrow\\)<\/span> contexte."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Strictement croissante sur <span class=\"arithmatex\">\\([1;6]\\)<\/span>.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N13-D2",
    "serie": "D",
-   "theme": "QCM : avant DS",
-   "type": "qcm",
-   "enonce": "Si <span class=\"arithmatex\">\\(f'\\)<\/span> passe de <span class=\"arithmatex\">\\(+\\)<\/span> à <span class=\"arithmatex\">\\(-\\)<\/span>, <span class=\"arithmatex\">\\(f\\)<\/span> admet",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(f'\\)<\/span> passe de <span class=\"arithmatex\">\\(+\\)<\/span> à <span class=\"arithmatex\">\\(-\\)<\/span> en <span class=\"arithmatex\">\\(a\\)<\/span>. Quel extremum <span class=\"arithmatex\">\\(f\\)<\/span> admet-elle en <span class=\"arithmatex\">\\(a\\)<\/span> ?",
    "contexte": [],
-   "choix": [
-    "un minimum",
-    "un maximum",
-    "aucune variation",
-    "une racine"
-   ],
-   "bonne": 1,
-   "corrige": "un maximum",
-   "methode": "Le schéma fiable : dérivée <span class=\"arithmatex\">\\(\\rightarrow\\)<\/span> signe <span class=\"arithmatex\">\\(\\rightarrow\\)<\/span> variations <span class=\"arithmatex\">\\(\\rightarrow\\)<\/span> extremum <span class=\"arithmatex\">\\(\\rightarrow\\)<\/span> contexte."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Un maximum local.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N13-D3",
    "serie": "D",
-   "theme": "QCM : avant DS",
-   "type": "qcm",
-   "enonce": "La valeur maximale de <span class=\"arithmatex\">\\(f\\)<\/span> est",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Le maximum de <span class=\"arithmatex\">\\(f\\)<\/span> est atteint en <span class=\"arithmatex\">\\(a\\)<\/span>. Exprimer cette valeur maximale à l'aide de <span class=\"arithmatex\">\\(f\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "une abscisse",
-    "une image",
-    "une pente",
-    "un coefficient"
-   ],
-   "bonne": 1,
-   "corrige": "une image",
-   "methode": "Le schéma fiable : dérivée <span class=\"arithmatex\">\\(\\rightarrow\\)<\/span> signe <span class=\"arithmatex\">\\(\\rightarrow\\)<\/span> variations <span class=\"arithmatex\">\\(\\rightarrow\\)<\/span> extremum <span class=\"arithmatex\">\\(\\rightarrow\\)<\/span> contexte."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f(a)}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N13-D4",
    "serie": "D",
-   "theme": "QCM : avant DS",
-   "type": "qcm",
-   "enonce": "Pour <span class=\"arithmatex\">\\(f(x)=x^2-4x+7\\)<\/span>, <span class=\"arithmatex\">\\(f'(x)=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(f(x)=x^2-4x+7\\)<\/span>. Donner <span class=\"arithmatex\">\\(f'(x)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(x-4\\)<\/span>",
-    "<span class=\"arithmatex\">\\(2x-4\\)<\/span>",
-    "<span class=\"arithmatex\">\\(2x+7\\)<\/span>",
-    "<span class=\"arithmatex\">\\(x^2-4\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(2x-4\\)<\/span>",
-   "methode": "Le schéma fiable : dérivée <span class=\"arithmatex\">\\(\\rightarrow\\)<\/span> signe <span class=\"arithmatex\">\\(\\rightarrow\\)<\/span> variations <span class=\"arithmatex\">\\(\\rightarrow\\)<\/span> extremum <span class=\"arithmatex\">\\(\\rightarrow\\)<\/span> contexte."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f'(x)=2x-4}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N13-D5",
    "serie": "D",
-   "theme": "QCM : avant DS",
-   "type": "qcm",
-   "enonce": "Si <span class=\"arithmatex\">\\(f'(x)=2x-4\\)<\/span>, le changement de signe se fait en",
-   "contexte": [
-    "<strong>Q4.<\/strong> Pour <span class=\"arithmatex\">\\(f(x)=x^2-4x+7\\)<\/span>, <span class=\"arithmatex\">\\(f'(x)=\\)<\/span>"
-   ],
-   "choix": [
-    "<span class=\"arithmatex\">\\(x=0\\)<\/span>",
-    "<span class=\"arithmatex\">\\(x=2\\)<\/span>",
-    "<span class=\"arithmatex\">\\(x=4\\)<\/span>",
-    "<span class=\"arithmatex\">\\(x=-2\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(2x-4=0\\)<\/span>.",
-   "methode": "Le schéma fiable : dérivée <span class=\"arithmatex\">\\(\\rightarrow\\)<\/span> signe <span class=\"arithmatex\">\\(\\rightarrow\\)<\/span> variations <span class=\"arithmatex\">\\(\\rightarrow\\)<\/span> extremum <span class=\"arithmatex\">\\(\\rightarrow\\)<\/span> contexte."
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(f'(x)=2x-4\\)<\/span>. Pour quelle valeur de <span class=\"arithmatex\">\\(x\\)<\/span> le signe de <span class=\"arithmatex\">\\(f'(x)\\)<\/span> change-t-il ?",
+   "contexte": [],
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x=2}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N13-D6",
    "serie": "D",
-   "theme": "QCM : avant DS",
-   "type": "qcm",
-   "enonce": "Un coût minimal correspond à",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Que désigne le coût minimal : une quantité produite ou une valeur du coût ?",
    "contexte": [],
-   "choix": [
-    "la plus petite valeur du coût",
-    "la plus grande quantité",
-    "une pente positive",
-    "un taux d'évolution"
-   ],
-   "bonne": 0,
-   "corrige": "la plus petite valeur du coût",
-   "methode": "Le schéma fiable : dérivée <span class=\"arithmatex\">\\(\\rightarrow\\)<\/span> signe <span class=\"arithmatex\">\\(\\rightarrow\\)<\/span> variations <span class=\"arithmatex\">\\(\\rightarrow\\)<\/span> extremum <span class=\"arithmatex\">\\(\\rightarrow\\)<\/span> contexte."
+   "choix": [],
+   "bonne": null,
+   "corrige": "La plus petite valeur du coût.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]
 }

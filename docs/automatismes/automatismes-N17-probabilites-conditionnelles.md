@@ -118,38 +118,38 @@ description: "23 questions d'automatismes de Première STMG (probabilités condi
     <div class="auto-methode"><strong>Méthode.</strong> Dans un tableau, la condition fixe le total de référence.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Dire « parmi les <span class="arithmatex">\(A\)</span> » aide à choisir le bon dénominateur.</div>
 
-## Série D — QCM type épreuve
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir une seule réponse. Aucune justification demandée.
+**Consigne.** Donner le résultat, sans justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Si <span class="arithmatex">\(P(A)=0{,}4\)</span>, alors <span class="arithmatex">\(P(\overline A)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(0{,}4\)</span></li><li><span class="arithmatex">\(0{,}6\)</span></li><li><span class="arithmatex">\(1{,}4\)</span></li><li><span class="arithmatex">\(0{,}04\)</span></li></ol></li>
-<li value="2">Si <span class="arithmatex">\(P(A)=0{,}5\)</span> et <span class="arithmatex">\(P_A(B)=0{,}2\)</span>, alors <span class="arithmatex">\(P(A\cap B)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(0{,}7\)</span></li><li><span class="arithmatex">\(0{,}3\)</span></li><li><span class="arithmatex">\(0{,}1\)</span></li><li><span class="arithmatex">\(2{,}5\)</span></li></ol></li>
-<li value="3"><span class="arithmatex">\(P_A(B)\)</span> signifie<ol class="auto-choix" type="A"><li><span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span></li><li><span class="arithmatex">\(B\)</span> sachant <span class="arithmatex">\(A\)</span></li><li><span class="arithmatex">\(A\)</span> sachant <span class="arithmatex">\(B\)</span></li><li>ni <span class="arithmatex">\(A\)</span> ni <span class="arithmatex">\(B\)</span></li></ol></li>
-<li value="4">Sur un chemin d'arbre, on<ol class="auto-choix" type="A"><li>additionne</li><li>multiplie</li><li>dérive</li><li>moyenne</li></ol></li>
-<li value="5">Si <span class="arithmatex">\(P(A\cap B)=P(A)P(B)\)</span>, alors <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> sont<ol class="auto-choix" type="A"><li>incompatibles</li><li>indépendants</li><li>contraires</li><li>égaux</li></ol></li>
+<li value="1"><span class="arithmatex">\(P(A)=0{,}4\)</span>. Calculer <span class="arithmatex">\(P(\overline A)\)</span>.</li>
+<li value="2"><span class="arithmatex">\(P(A)=0{,}5\)</span>, <span class="arithmatex">\(P_A(B)=0{,}2\)</span>. Calculer <span class="arithmatex">\(P(A\cap B)\)</span>.</li>
+<li value="3">Lire <span class="arithmatex">\(P_A(B)\)</span> en une courte expression.</li>
+<li value="4">Quelle opération donne la probabilité d'un chemin dans un arbre pondéré ?</li>
+<li value="5"><span class="arithmatex">\(P(A\cap B)=P(A)P(B)\)</span>. Quelle relation lie <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Complément : soustraire à <span class="arithmatex">\(1\)</span>.</li><li>Conditionnel vers intersection : multiplier.</li><li>Une seule réponse est correcte.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Indépendants ne veut pas dire incompatibles.</p>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : Réponse : <span class="arithmatex">\(1-0{,}4=0{,}6\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse C</strong> : Réponse : <span class="arithmatex">\(0{,}5\times0{,}2=0{,}1\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : Réponse : <span class="arithmatex">\(B\)</span> sachant <span class="arithmatex">\(A\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse B</strong> : Réponse : on multiplie.</li>
-    <li value="5"><strong class="auto-resultat">Réponse B</strong> : Réponse : indépendants.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{0{,}6}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{0{,}1}\)</span></li>
+    <li value="3">La probabilité de <span class="arithmatex">\(B\)</span> sachant <span class="arithmatex">\(A\)</span>.</li>
+    <li value="4">Le produit des probabilités des branches.</li>
+    <li value="5">Ils sont indépendants.</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> En probabilités, commencer par traduire la notation en mots.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Une erreur de notation change souvent complètement le calcul.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

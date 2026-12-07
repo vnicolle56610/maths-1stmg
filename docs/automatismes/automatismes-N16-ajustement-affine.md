@@ -118,38 +118,38 @@ description: "23 questions d'automatismes de Première STMG (ajustement affine, 
     <div class="auto-methode"><strong>Méthode.</strong> Une droite d'ajustement <span class="arithmatex">\(y=ax+b\)</span> se lit comme un modèle de tendance.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> L'ajustement au juge est visuel ; il doit rester cohérent avec le nuage.</div>
 
-## Série D — QCM type épreuve
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir une seule réponse. Aucune justification demandée.
+**Consigne.** Donner le résultat, sans justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Dans <span class="arithmatex">\(y=3x-4\)</span>, le coefficient directeur est<ol class="auto-choix" type="A"><li><span class="arithmatex">\(3\)</span></li><li><span class="arithmatex">\(-4\)</span></li><li><span class="arithmatex">\(x\)</span></li><li><span class="arithmatex">\(y\)</span></li></ol></li>
-<li value="2">Avec <span class="arithmatex">\(y=3x-4\)</span>, pour <span class="arithmatex">\(x=5\)</span>, <span class="arithmatex">\(y=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(11\)</span></li><li><span class="arithmatex">\(15\)</span></li><li><span class="arithmatex">\(19\)</span></li><li><span class="arithmatex">\(-1\)</span></li></ol></li>
-<li value="3">Prévoir hors de la plage observée s'appelle<ol class="auto-choix" type="A"><li>interpolation</li><li>extrapolation</li><li>dérivation</li><li>factorisation</li></ol></li>
-<li value="4">Un ajustement affine est représenté par<ol class="auto-choix" type="A"><li>une droite</li><li>un cercle</li><li>un arbre</li><li>un tableau de signes</li></ol></li>
-<li value="5">Une extrapolation très lointaine est<ol class="auto-choix" type="A"><li>toujours exacte</li><li>à interpréter avec prudence</li><li>impossible à écrire</li><li>une probabilité</li></ol></li>
+<li value="1">Donner le coefficient directeur de la droite <span class="arithmatex">\(y=3x-4\)</span>.</li>
+<li value="2">Pour <span class="arithmatex">\(y=3x-4\)</span> et <span class="arithmatex">\(x=5\)</span>, calculer <span class="arithmatex">\(y\)</span>.</li>
+<li value="3">Comment nomme-t-on une prévision hors de la plage de données observée ?</li>
+<li value="4">La droite <span class="arithmatex">\(y=2x+3\)</span> passe par le point moyen <span class="arithmatex">\(G(4;\overline y)\)</span>. Calculer <span class="arithmatex">\(\overline y\)</span>.</li>
+<li value="5"><span class="arithmatex">\(y=0{,}5x+20\)</span>, où <span class="arithmatex">\(x\)</span> est le nombre d'années depuis 2020. Estimer <span class="arithmatex">\(y\)</span> en 2030.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Repérer la forme <span class="arithmatex">\(y=ax+b\)</span>.</li><li>Calcul mental puis choix.</li><li>Identifier le vocabulaire.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Le modèle ne garantit pas la réalité future.</p>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse A</strong> : Réponse : coefficient directeur <span class="arithmatex">\(3\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse A</strong> : Réponse : <span class="arithmatex">\(3\times5-4=11\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : Réponse : extrapolation.</li>
-    <li value="4"><strong class="auto-resultat">Réponse A</strong> : Réponse : une droite.</li>
-    <li value="5"><strong class="auto-resultat">Réponse B</strong> : Réponse : prudence.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{3}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{y=11}\)</span></li>
+    <li value="3">Une extrapolation.</li>
+    <li value="4"><span class="arithmatex">\(\boxed{\overline y=11}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{y=25}\)</span></li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> En QCM, associer rapidement chaque mot à son registre : droite, prévision, modèle.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Un bon ajustement se juge aussi graphiquement et dans le contexte.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

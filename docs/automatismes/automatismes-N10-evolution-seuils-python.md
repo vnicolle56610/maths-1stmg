@@ -118,40 +118,40 @@ description: "24 questions d'automatismes de Première STMG (modèles d’évolu
     <div class="auto-methode"><strong>Méthode.</strong> La boucle « tant que » continue tant que la condition est vraie.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> On sort de la boucle dès que la condition devient fausse.</div>
 
-## Série D — QCM : évolutions et seuils
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir la bonne réponse sans calculatrice.
+**Consigne.** Donner le résultat, sans justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Un capital de <span class="arithmatex">\(1000\)</span> augmente de <span class="arithmatex">\(3\%\)</span>.<ol class="auto-choix" type="A"><li><span class="arithmatex">\(1030\)</span></li><li><span class="arithmatex">\(1003\)</span></li><li><span class="arithmatex">\(970\)</span></li><li><span class="arithmatex">\(3000\)</span></li></ol></li>
-<li value="2">Modèle <span class="arithmatex">\(u(n)=250-20n\)</span>. Le seuil <span class="arithmatex">\(u(n)\leqslant150\)</span> est atteint au rang<ol class="auto-choix" type="A"><li><span class="arithmatex">\(4\)</span></li><li><span class="arithmatex">\(5\)</span></li><li><span class="arithmatex">\(6\)</span></li><li><span class="arithmatex">\(100\)</span></li></ol></li>
-<li value="3">Une formule <code>=B2*1,07</code> correspond à<ol class="auto-choix" type="A"><li><span class="arithmatex">\(+7\)</span></li><li><span class="arithmatex">\(+7\%\)</span></li><li><span class="arithmatex">\(-7\%\)</span></li><li><span class="arithmatex">\(\times7\)</span></li></ol></li>
-<li value="4">La somme <span class="arithmatex">\(10+15+20+25\)</span> vaut<ol class="auto-choix" type="A"><li><span class="arithmatex">\(60\)</span></li><li><span class="arithmatex">\(70\)</span></li><li><span class="arithmatex">\(75\)</span></li><li><span class="arithmatex">\(80\)</span></li></ol></li>
-<li value="5">Dans une boucle de seuil, la variable <span class="arithmatex">\(n\)</span> sert à<ol class="auto-choix" type="A"><li>compter les rangs</li><li>stocker le seuil</li><li>calculer un pourcentage</li><li>écrire le titre</li></ol></li>
-<li value="6">Si <span class="arithmatex">\(u(0)=500\)</span> et <span class="arithmatex">\(u(n+1)=0{,}8u(n)\)</span>, le stock<ol class="auto-choix" type="A"><li>augmente</li><li>diminue</li><li>reste constant</li><li>double</li></ol></li>
+<li value="1">Un capital de <span class="arithmatex">\(1\,000\)</span> euros augmente de <span class="arithmatex">\(3\,\%\)</span>. Donner sa nouvelle valeur.</li>
+<li value="2"><span class="arithmatex">\(u(n)=250-20n\)</span>, <span class="arithmatex">\(n\in\mathbb N\)</span>. Donner le premier rang tel que <span class="arithmatex">\(u(n)\leq150\)</span>.</li>
+<li value="3">À quelle évolution en pourcentage correspond la formule <code>=B2*1,07</code> ?</li>
+<li value="4">Calculer <span class="arithmatex">\(10+15+20+25\)</span>.</li>
+<li value="5">Dans une boucle de seuil, quel rôle joue le compteur <span class="arithmatex">\(n\)</span> ?</li>
+<li value="6"><span class="arithmatex">\(u(0)=500\)</span>, <span class="arithmatex">\(u(n+1)=0{,}8u(n)\)</span>. Donner le sens de variation de ce stock.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Identifier le modèle : ajout, multiplication, somme ou seuil.</li><li>Tester les réponses proches.</li><li>Ne pas utiliser la calculatrice : calculs choisis pour être mentaux.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Le seuil demandé est un rang, pas seulement une valeur.</p>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(1000\times1{,}03=1030\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(250-20\times5=150\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : coefficient <span class="arithmatex">\(1{,}07\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(10+15+20+25=70\)</span>.</li>
-    <li value="5"><strong class="auto-resultat">Réponse A</strong> : compter les rangs</li>
-    <li value="6"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(0&lt;0{,}8&lt;1\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{1\,030\text{ euros}}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{n=5}\)</span></li>
+    <li value="3">Une hausse de <span class="arithmatex">\(7\,\%\)</span>.</li>
+    <li value="4"><span class="arithmatex">\(\boxed{70}\)</span></li>
+    <li value="5">Il compte les étapes et donne le rang.</li>
+    <li value="6">Strictement décroissant.</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Les automatismes de seuil combinent calcul, comparaison et interprétation.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Un coefficient multiplicateur inférieur à <span class="arithmatex">\(1\)</span> traduit une baisse.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 
