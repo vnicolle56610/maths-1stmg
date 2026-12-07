@@ -13,40 +13,37 @@ description: "24 questions d'automatismes de Première STMG (suites numériques 
 [📖 Revoir la notion](../notions/N08-suites-numeriques-modeles.md){ .md-button }
 </div>
 
-## Série A — Suites : listes de termes
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Lire et prolonger une suite donnée par ses premiers termes.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite. Tableau 3pt
 </div>
 
+<div class="auto-figure"><table class="auto-tableau"><tr><th></th><th>Satisfait</th><th>Insatisfait</th></tr><tr><th>Abonné</th><td><span class="arithmatex">\(30\)</span></td><td><span class="arithmatex">\(10\)</span></td></tr><tr><th>Non abonné</th><td><span class="arithmatex">\(20\)</span></td><td><span class="arithmatex">\(40\)</span></td></tr><tr><th></th></tr></table></div>
+
 <ol class="auto-questions">
-<li value="1">On a <span class="arithmatex">\(u(0)=120\)</span>, puis on ajoute <span class="arithmatex">\(15\)</span>. Calculer <span class="arithmatex">\(u(1)\)</span>.</li>
-<li value="2">Avec la même suite, calculer <span class="arithmatex">\(u(2)\)</span> et <span class="arithmatex">\(u(3)\)</span>.</li>
-<li value="3">La suite <span class="arithmatex">\(120;135;150;165\)</span> est-elle croissante ou décroissante ?</li>
-<li value="4">Dans cette liste, quel est l'écart entre deux termes consécutifs ?</li>
-<li value="5">Une suite commence par <span class="arithmatex">\(200;180;162\)</span> et on multiplie par <span class="arithmatex">\(0{,}9\)</span>. Donner le terme suivant.</li>
-<li value="6">La suite <span class="arithmatex">\(200;180;162;\ldots\)</span> semble-t-elle croissante ou décroissante ?</li>
+<li value="1">Soit <span class="arithmatex">\(f(x)=5-2x\)</span>. Calculer <span class="arithmatex">\(f(-3)\)</span>.</li>
+<li value="2"><span class="arithmatex">\(200\)</span> diminue de <span class="arithmatex">\(10\,\%\)</span>. Donner la nouvelle valeur.</li>
+<li value="3"><span class="arithmatex">\(f(2)=7\)</span> et <span class="arithmatex">\(f(6)=19\)</span>. Taux de variation entre <span class="arithmatex">\(2\)</span> et <span class="arithmatex">\(6\)</span> ?</li>
+<li value="4">Soit <span class="arithmatex">\(f(x)=2x^2-5\)</span>. Calculer <span class="arithmatex">\(f(-3)\)</span>.</li>
+<li value="5">Tableau : un client abonné est choisi. Probabilité qu'il soit satisfait ?</li>
+<li value="6">Après une hausse de <span class="arithmatex">\(25\,\%\)</span>, quel taux ramène à la valeur initiale ?</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Le rang <span class="arithmatex">\(0\)</span> est souvent le départ.</li><li>Une suite se lit terme après terme.</li><li>Noter <span class="arithmatex">\(u(0)\)</span>, <span class="arithmatex">\(u(1)\)</span>, <span class="arithmatex">\(u(2)\)</span>.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Ne pas confondre <span class="arithmatex">\(u(2)\)</span> et le deuxième terme si la suite commence au rang 0.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(u(1)=120+15=\boxed{135}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(u(2)=150\)</span> et <span class="arithmatex">\(u(3)=\boxed{165}\)</span>.</li>
-    <li value="3">Elle est <span class="arithmatex">\(\boxed{\text{croissante}}\)</span>.</li>
-    <li value="4">L'écart vaut <span class="arithmatex">\(\boxed{15}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(162\times0{,}9=\)</span><wbr><span class="arithmatex">\(\boxed{145{,}8}\)</span>.</li>
-    <li value="6">Elle est <span class="arithmatex">\(\boxed{\text{décroissante}}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{f(-3)=11}\)</span> (N04 : image)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{180}\)</span> (N02 : coefficient multiplicateur)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{3}\)</span> (N05 : taux de variation)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{f(-3)=13}\)</span> (N06 : image par <span class="arithmatex">\(ax^2+c\)</span>)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{\tfrac34}\)</span> (probabilités conditionnelles)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{-20\,\%}\)</span> (taux réciproque)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Une suite est une liste ordonnée de nombres indexés par un rang.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Si le rang initial est 0, le terme <span class="arithmatex">\(u(2)\)</span> est le troisième terme écrit.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(5-2\times(-3)=5+6\)</span>. Q4 : <span class="arithmatex">\((-3)^2=9\)</span>, puis <span class="arithmatex">\(2\times9-5\)</span>. Q5 : on se restreint à la ligne « Abonné » (<span class="arithmatex">\(40\)</span> clients). Q6 : <span class="arithmatex">\(\dfrac1{1{,}25}=0{,}8\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q4 : le carré s'applique à <span class="arithmatex">\(-3\)</span>, donc <span class="arithmatex">\((-3)^2=+9\)</span>.</div>
 
 ## Série B — Modes de génération
 
@@ -131,8 +128,8 @@ description: "24 questions d'automatismes de Première STMG (suites numériques 
 <li value="2"><span class="arithmatex">\(v(n)=4n+1\)</span>. Calculer <span class="arithmatex">\(v(5)\)</span>.</li>
 <li value="3">Le point de coordonnées <span class="arithmatex">\((3;80)\)</span> représente un terme de <span class="arithmatex">\(u\)</span>. Écrire l'égalité correspondante.</li>
 <li value="4">Donner un exemple de quantité de gestion relevée à intervalles réguliers et modélisable par une suite.</li>
-<li value="5">Comparer les quatre termes successifs <span class="arithmatex">\(10;8;6;4\)</span> avec une chaîne d'inégalités.</li>
-<li value="6"><span class="arithmatex">\(u(0)=100\)</span>, <span class="arithmatex">\(u(n+1)=0{,}8u(n)\)</span>. Calculer <span class="arithmatex">\(u(1)\)</span>.</li>
+<li value="5">Pour quelles valeurs de <span class="arithmatex">\(x\)</span> a-t-on <span class="arithmatex">\(3x-12&lt;0\)</span> ?</li>
+<li value="6">Une courbe passe par <span class="arithmatex">\((0;2)\)</span>, <span class="arithmatex">\((2;5)\)</span> et <span class="arithmatex">\((4;1)\)</span>. Donner l'image de <span class="arithmatex">\(2\)</span> et un antécédent de <span class="arithmatex">\(1\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -147,8 +144,8 @@ description: "24 questions d'automatismes de Première STMG (suites numériques 
     <li value="2"><span class="arithmatex">\(\boxed{v(5)=21}\)</span></li>
     <li value="3"><span class="arithmatex">\(\boxed{u(3)=80}\)</span></li>
     <li value="4">Par exemple, le stock à chaque fin de mois.</li>
-    <li value="5"><span class="arithmatex">\(\boxed{10&gt;8&gt;6&gt;4}\)</span></li>
-    <li value="6"><span class="arithmatex">\(\boxed{u(1)=80}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{x&lt;4}\)</span> (retour N03 : signe de <span class="arithmatex">\(ax+b\)</span>)</li>
+    <li value="6">image de <span class="arithmatex">\(2\)</span> : <span class="arithmatex">\(\boxed{5}\)</span> ; antécédent de <span class="arithmatex">\(1\)</span> : <span class="arithmatex">\(\boxed{4}\)</span> (retour N04)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

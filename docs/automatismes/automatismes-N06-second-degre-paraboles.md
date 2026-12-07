@@ -13,40 +13,37 @@ description: "24 questions d'automatismes de Première STMG (fonctions du second
 [📖 Revoir la notion](../notions/N06-second-degre-paraboles.md){ .md-button }
 </div>
 
-## Série A — Réactivation : fonctions et calcul
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Réactiver les calculs utiles avant le second degré.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
+<div class="auto-figure"><img src="../figures/N06-second-degre-paraboles-ab18ca80a2.svg" alt="Figure de la série A" width="373"></div>
+
 <ol class="auto-questions">
-<li value="1">Soit <span class="arithmatex">\(f(x)=2x+3\)</span>. Calculer <span class="arithmatex">\(f(5)\)</span>.</li>
-<li value="2">Si <span class="arithmatex">\(f(0)=3\)</span> et <span class="arithmatex">\(f(4)=11\)</span>, calculer le taux de variation entre <span class="arithmatex">\(0\)</span> et <span class="arithmatex">\(4\)</span>.</li>
-<li value="3">Augmenter de <span class="arithmatex">\(20\,\%\)</span>, c'est multiplier par quel coefficient ?</li>
-<li value="4">Résoudre mentalement <span class="arithmatex">\(2x-6=0\)</span>.</li>
-<li value="5">Quel est le signe de <span class="arithmatex">\(x-4\)</span> pour <span class="arithmatex">\(x=6\)</span> ?</li>
-<li value="6">Soit <span class="arithmatex">\(h(x)=x^2\)</span>. Calculer <span class="arithmatex">\(h(-4)\)</span>.</li>
+<li value="1">Figure 1 : courbe de <span class="arithmatex">\(f\)</span>. Lire l'image de <span class="arithmatex">\(1\)</span> par <span class="arithmatex">\(f\)</span>.</li>
+<li value="2">Résoudre <span class="arithmatex">\((x-3)(x+2)=0\)</span>.</li>
+<li value="3">Un prix de <span class="arithmatex">\(80\)</span> € est multiplié par <span class="arithmatex">\(0{,}95\)</span>. Donner le taux d'évolution.</li>
+<li value="4">Traduire par un intervalle : <span class="arithmatex">\(-2\leq x&lt;5\)</span>.</li>
+<li value="5">Une hausse de <span class="arithmatex">\(20\,\%\)</span> est suivie d'une hausse de <span class="arithmatex">\(10\,\%\)</span>. Donner le taux global.</li>
+<li value="6">Développer et réduire <span class="arithmatex">\((x+2)(x-5)\)</span>.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Commencer par remplacer <span class="arithmatex">\(x\)</span>.</li><li>Pour un carré, le résultat est positif.</li><li>Réactiver coefficients et signes.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Ne pas écrire <span class="arithmatex">\((-4)^2=-16\)</span>.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(f(5)=\)</span><wbr><span class="arithmatex">\(2\times5+3=\)</span><wbr><span class="arithmatex">\(\boxed{13}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(\dfrac{11-3}{4-0}=\)</span><wbr><span class="arithmatex">\(\dfrac{8}{4}=\)</span><wbr><span class="arithmatex">\(\boxed{2}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(\boxed{1{,}20}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(2x=6\)</span>, donc <span class="arithmatex">\(x=\boxed{3}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(6-4=2\)</span>, signe <span class="arithmatex">\(\boxed{\text{positif}}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\((-4)^2=\boxed{16}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{f(1)=4}\)</span> (N04 : image lue)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{3}\)</span> et <span class="arithmatex">\(\boxed{-2}\)</span> (N03 : produit nul)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{-5\,\%}\)</span> (N02 : coefficient multiplicateur)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{[-2;5[}\)</span> (N01 : intervalles)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{+32\,\%}\)</span> (N02 : évolutions successives)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{x^2-3x-10}\)</span> (développer)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Remplacer, simplifier, conclure : une étape propre évite les erreurs de signe.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Le carré d'un nombre négatif est positif.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q3 : <span class="arithmatex">\(0{,}95=1-0{,}05\)</span>. Q5 : <span class="arithmatex">\(1{,}2\times1{,}1=1{,}32\)</span>. Q6 : <span class="arithmatex">\(x^2-5x+2x-10\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : un coefficient inférieur à <span class="arithmatex">\(1\)</span> traduit une baisse. Q5 : les taux ne s'additionnent pas.</div>
 
 ## Série B — Paraboles : allure et sommet
 
@@ -131,8 +128,8 @@ description: "24 questions d'automatismes de Première STMG (fonctions du second
 <li value="2">Donner le sommet de la parabole <span class="arithmatex">\(y=x^2-6\)</span>.</li>
 <li value="3">Donner les racines de <span class="arithmatex">\((x-3)(x+1)\)</span>.</li>
 <li value="4"><span class="arithmatex">\(f(x)=x^2+2\)</span>. Calculer <span class="arithmatex">\(f(-1)\)</span>.</li>
-<li value="5">Donner l'axe de symétrie de la parabole <span class="arithmatex">\(y=-3x^2+7\)</span>.</li>
-<li value="6">Quelle forme d'un polynôme du second degré donne directement ses racines ?</li>
+<li value="5"><span class="arithmatex">\(f(x)=5-2x\)</span>. Calculer <span class="arithmatex">\(f(4)\)</span>.</li>
+<li value="6">Pour quelles valeurs de <span class="arithmatex">\(x\)</span> a-t-on <span class="arithmatex">\(-2x+8&gt;0\)</span> ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -147,8 +144,8 @@ description: "24 questions d'automatismes de Première STMG (fonctions du second
     <li value="2"><span class="arithmatex">\(\boxed{S(0;-6)}\)</span></li>
     <li value="3"><span class="arithmatex">\(\boxed{3\text{ et }-1}\)</span></li>
     <li value="4"><span class="arithmatex">\(\boxed{f(-1)=3}\)</span></li>
-    <li value="5"><span class="arithmatex">\(\boxed{x=0}\)</span></li>
-    <li value="6">La forme factorisée.</li>
+    <li value="5"><span class="arithmatex">\(\boxed{f(4)=-3}\)</span> (retour N04)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{x&lt;4}\)</span> (retour N03 : signe de <span class="arithmatex">\(ax+b\)</span>)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

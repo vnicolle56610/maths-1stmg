@@ -20,11 +20,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Racines et produit nul",
+   "theme": "Réactivation — notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Résoudre mentalement des équations produit nul.",
+   "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.",
    "qcm": false,
-   "figure": ""
+   "figure": "<div class=\"auto-figure\"><img src=\"../figures/N07-second-degre-factorise-4d374512f7.svg\" alt=\"Figure de la série A\" width=\"353\"><\/div><div class=\"auto-figure\"><img src=\"../figures/N07-second-degre-factorise-f6b780be83.svg\" alt=\"Figure de la série A\" width=\"373\"><\/div>"
   },
   {
    "lettre": "B",
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N07-A1",
    "serie": "A",
-   "theme": "Racines et produit nul",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Résoudre <span class=\"arithmatex\">\\((x-2)(x+5)=0\\)<\/span>.",
+   "enonce": "Résoudre <span class=\"arithmatex\">\\((2x-6)(x+5)=0\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\mathscr S=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{\\{-5\\,;\\,2\\}}\\)<\/span>.",
-   "methode": "Pour une forme factorisée, les racines et le signe se lisent par facteurs."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{3}\\)<\/span> et <span class=\"arithmatex\">\\(\\boxed{-5}\\)<\/span> (N03 : produit nul)",
+   "methode": "Q1 : chaque facteur peut être nul. Q5 : la courbe est au-dessus de l'axe des <span class=\"arithmatex\">\\(x\\)<\/span> entre <span class=\"arithmatex\">\\(1\\)<\/span> et <span class=\"arithmatex\">\\(3\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(Q_3-Q_1=9-4\\)<\/span>."
   },
   {
    "id": "N07-A2",
    "serie": "A",
-   "theme": "Racines et produit nul",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Donner les racines de <span class=\"arithmatex\">\\(3(x-1)(x-4)\\)<\/span>.",
+   "enonce": "Quel est le sommet de la parabole <span class=\"arithmatex\">\\(y=x^2-3\\)<\/span> ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Les racines sont <span class=\"arithmatex\">\\(\\boxed{1}\\)<\/span> et <span class=\"arithmatex\">\\(\\boxed{4}\\)<\/span>.",
-   "methode": "Pour une forme factorisée, les racines et le signe se lisent par facteurs."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{S(0;-3)}\\)<\/span> (N06 : parabole)",
+   "methode": "Q1 : chaque facteur peut être nul. Q5 : la courbe est au-dessus de l'axe des <span class=\"arithmatex\">\\(x\\)<\/span> entre <span class=\"arithmatex\">\\(1\\)<\/span> et <span class=\"arithmatex\">\\(3\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(Q_3-Q_1=9-4\\)<\/span>."
   },
   {
    "id": "N07-A3",
    "serie": "A",
-   "theme": "Racines et produit nul",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Quel est le signe de <span class=\"arithmatex\">\\(x-3\\)<\/span> pour <span class=\"arithmatex\">\\(x=5\\)<\/span> ?",
+   "enonce": "Traduire par une inégalité : <span class=\"arithmatex\">\\(x\\in\\,]-\\infty;4]\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(5-3=2\\)<\/span>, signe <span class=\"arithmatex\">\\(\\boxed{\\text{positif}}\\)<\/span>.",
-   "methode": "Pour une forme factorisée, les racines et le signe se lisent par facteurs."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x\\leq4}\\)<\/span> (N01 : intervalles)",
+   "methode": "Q1 : chaque facteur peut être nul. Q5 : la courbe est au-dessus de l'axe des <span class=\"arithmatex\">\\(x\\)<\/span> entre <span class=\"arithmatex\">\\(1\\)<\/span> et <span class=\"arithmatex\">\\(3\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(Q_3-Q_1=9-4\\)<\/span>."
   },
   {
    "id": "N07-A4",
    "serie": "A",
-   "theme": "Racines et produit nul",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Quel est le signe de <span class=\"arithmatex\">\\((x-1)(x-4)\\)<\/span> pour <span class=\"arithmatex\">\\(x=0\\)<\/span> ?",
+   "enonce": "Résoudre <span class=\"arithmatex\">\\(3x-12=0\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\((-1)(-4)=4\\)<\/span>, signe <span class=\"arithmatex\">\\(\\boxed{\\text{positif}}\\)<\/span>.",
-   "methode": "Pour une forme factorisée, les racines et le signe se lisent par facteurs."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x=4}\\)<\/span> (N03 : équation du 1er degré)",
+   "methode": "Q1 : chaque facteur peut être nul. Q5 : la courbe est au-dessus de l'axe des <span class=\"arithmatex\">\\(x\\)<\/span> entre <span class=\"arithmatex\">\\(1\\)<\/span> et <span class=\"arithmatex\">\\(3\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(Q_3-Q_1=9-4\\)<\/span>."
   },
   {
    "id": "N07-A5",
    "serie": "A",
-   "theme": "Racines et produit nul",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Quel est le signe de <span class=\"arithmatex\">\\((x-1)(x-4)\\)<\/span> pour <span class=\"arithmatex\">\\(x=2\\)<\/span> ?",
+   "enonce": "Figure 1 : courbe de <span class=\"arithmatex\">\\(f\\)<\/span>. Résoudre graphiquement <span class=\"arithmatex\">\\(f(x)&gt;0\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\((1)(-2)=-2\\)<\/span>, signe <span class=\"arithmatex\">\\(\\boxed{\\text{négatif}}\\)<\/span>.",
-   "methode": "Pour une forme factorisée, les racines et le signe se lisent par facteurs."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{]1;3[}\\)<\/span> (signe lu sur la courbe)",
+   "methode": "Q1 : chaque facteur peut être nul. Q5 : la courbe est au-dessus de l'axe des <span class=\"arithmatex\">\\(x\\)<\/span> entre <span class=\"arithmatex\">\\(1\\)<\/span> et <span class=\"arithmatex\">\\(3\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(Q_3-Q_1=9-4\\)<\/span>."
   },
   {
    "id": "N07-A6",
    "serie": "A",
-   "theme": "Racines et produit nul",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Quel est le signe de <span class=\"arithmatex\">\\((x-1)(x-4)\\)<\/span> pour <span class=\"arithmatex\">\\(x=5\\)<\/span> ?",
+   "enonce": "Figure 2 : diagramme en boîte. Donner la médiane et l'écart interquartile.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\((4)(1)=4\\)<\/span>, signe <span class=\"arithmatex\">\\(\\boxed{\\text{positif}}\\)<\/span>.",
-   "methode": "Pour une forme factorisée, les racines et le signe se lisent par facteurs."
+   "corrige": "médiane <span class=\"arithmatex\">\\(\\boxed{7}\\)<\/span> ; écart interquartile <span class=\"arithmatex\">\\(\\boxed{5}\\)<\/span> (statistiques)",
+   "methode": "Q1 : chaque facteur peut être nul. Q5 : la courbe est au-dessus de l'axe des <span class=\"arithmatex\">\\(x\\)<\/span> entre <span class=\"arithmatex\">\\(1\\)<\/span> et <span class=\"arithmatex\">\\(3\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(Q_3-Q_1=9-4\\)<\/span>."
   },
   {
    "id": "N07-B1",
@@ -325,11 +325,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "Donner les racines de <span class=\"arithmatex\">\\(-3(x-1)(x+6)\\)<\/span>.",
+   "enonce": "Une courbe passe par <span class=\"arithmatex\">\\((0;2)\\)<\/span>, <span class=\"arithmatex\">\\((2;5)\\)<\/span> et <span class=\"arithmatex\">\\((4;1)\\)<\/span>. Donner l'image de <span class=\"arithmatex\">\\(4\\)<\/span> et un antécédent de <span class=\"arithmatex\">\\(5\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{1\\text{ et }-6}\\)<\/span>",
+   "corrige": "image de <span class=\"arithmatex\">\\(4\\)<\/span> : <span class=\"arithmatex\">\\(\\boxed{1}\\)<\/span> ; antécédent de <span class=\"arithmatex\">\\(5\\)<\/span> : <span class=\"arithmatex\">\\(\\boxed{2}\\)<\/span> (retour N04)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
@@ -337,11 +337,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "Quels nombres faut-il repérer pour placer les zéros dans un tableau de signes d'un polynôme factorisé ?",
+   "enonce": "Donner le coefficient directeur de la droite passant par <span class=\"arithmatex\">\\(A(1;3)\\)<\/span> et <span class=\"arithmatex\">\\(B(5;11)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Les racines du polynôme.",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\dfrac{11-3}{5-1}=2}\\)<\/span> (retour N05)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]

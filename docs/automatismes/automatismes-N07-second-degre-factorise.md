@@ -13,40 +13,39 @@ description: "24 questions d'automatismes de Première STMG (second degré facto
 [📖 Revoir la notion](../notions/N07-second-degre-factorise.md){ .md-button }
 </div>
 
-## Série A — Racines et produit nul
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Résoudre mentalement des équations produit nul.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
+<div class="auto-figure"><img src="../figures/N07-second-degre-factorise-4d374512f7.svg" alt="Figure de la série A" width="353"></div>
+
+<div class="auto-figure"><img src="../figures/N07-second-degre-factorise-f6b780be83.svg" alt="Figure de la série A" width="373"></div>
+
 <ol class="auto-questions">
-<li value="1">Résoudre <span class="arithmatex">\((x-2)(x+5)=0\)</span>.</li>
-<li value="2">Donner les racines de <span class="arithmatex">\(3(x-1)(x-4)\)</span>.</li>
-<li value="3">Quel est le signe de <span class="arithmatex">\(x-3\)</span> pour <span class="arithmatex">\(x=5\)</span> ?</li>
-<li value="4">Quel est le signe de <span class="arithmatex">\((x-1)(x-4)\)</span> pour <span class="arithmatex">\(x=0\)</span> ?</li>
-<li value="5">Quel est le signe de <span class="arithmatex">\((x-1)(x-4)\)</span> pour <span class="arithmatex">\(x=2\)</span> ?</li>
-<li value="6">Quel est le signe de <span class="arithmatex">\((x-1)(x-4)\)</span> pour <span class="arithmatex">\(x=5\)</span> ?</li>
+<li value="1">Résoudre <span class="arithmatex">\((2x-6)(x+5)=0\)</span>.</li>
+<li value="2">Quel est le sommet de la parabole <span class="arithmatex">\(y=x^2-3\)</span> ?</li>
+<li value="3">Traduire par une inégalité : <span class="arithmatex">\(x\in\,]-\infty;4]\)</span>.</li>
+<li value="4">Résoudre <span class="arithmatex">\(3x-12=0\)</span>.</li>
+<li value="5">Figure 1 : courbe de <span class="arithmatex">\(f\)</span>. Résoudre graphiquement <span class="arithmatex">\(f(x)&gt;0\)</span>.</li>
+<li value="6">Figure 2 : diagramme en boîte. Donner la médiane et l'écart interquartile.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Produit nul : un facteur nul suffit.</li><li>Pour un signe, tester une valeur simple.</li><li>Attention aux facteurs <span class="arithmatex">\(x+a\)</span>.</li></ul>
-    <p><strong>Vigilance</strong></p><p>Ne pas inverser la racine de <span class="arithmatex">\(x+5\)</span> : elle vaut <span class="arithmatex">\(-5\)</span>.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(\mathscr S=\)</span><wbr><span class="arithmatex">\(\boxed{\{-5\,;\,2\}}\)</span>.</li>
-    <li value="2">Les racines sont <span class="arithmatex">\(\boxed{1}\)</span> et <span class="arithmatex">\(\boxed{4}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(5-3=2\)</span>, signe <span class="arithmatex">\(\boxed{\text{positif}}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\((-1)(-4)=4\)</span>, signe <span class="arithmatex">\(\boxed{\text{positif}}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\((1)(-2)=-2\)</span>, signe <span class="arithmatex">\(\boxed{\text{négatif}}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\((4)(1)=4\)</span>, signe <span class="arithmatex">\(\boxed{\text{positif}}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{3}\)</span> et <span class="arithmatex">\(\boxed{-5}\)</span> (N03 : produit nul)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{S(0;-3)}\)</span> (N06 : parabole)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{x\leq4}\)</span> (N01 : intervalles)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{x=4}\)</span> (N03 : équation du 1er degré)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{]1;3[}\)</span> (signe lu sur la courbe)</li>
+    <li value="6">médiane <span class="arithmatex">\(\boxed{7}\)</span> ; écart interquartile <span class="arithmatex">\(\boxed{5}\)</span> (statistiques)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Pour une forme factorisée, les racines et le signe se lisent par facteurs.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Tester une valeur ne remplace pas une étude complète, mais aide à construire le signe.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : chaque facteur peut être nul. Q5 : la courbe est au-dessus de l'axe des <span class="arithmatex">\(x\)</span> entre <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(3\)</span>. Q6 : <span class="arithmatex">\(Q_3-Q_1=9-4\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q1 : <span class="arithmatex">\(2x-6=0\)</span> donne <span class="arithmatex">\(x=3\)</span>, pas <span class="arithmatex">\(x=6\)</span>. Q5 : les bornes <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(3\)</span> sont exclues.</div>
 
 ## Série B — Signe d'une forme factorisée
 
@@ -131,8 +130,8 @@ description: "24 questions d'automatismes de Première STMG (second degré facto
 <li value="2"><span class="arithmatex">\(P(x)=(x-3)(x-7)\)</span>. Donner le signe de <span class="arithmatex">\(P(5)\)</span>.</li>
 <li value="3">Résoudre <span class="arithmatex">\((x+4)(x-2)=0\)</span>.</li>
 <li value="4"><span class="arithmatex">\(B(q)=-2(q-3)(q-9)\)</span>. Calculer <span class="arithmatex">\(B(6)\)</span>.</li>
-<li value="5">Donner les racines de <span class="arithmatex">\(-3(x-1)(x+6)\)</span>.</li>
-<li value="6">Quels nombres faut-il repérer pour placer les zéros dans un tableau de signes d'un polynôme factorisé ?</li>
+<li value="5">Une courbe passe par <span class="arithmatex">\((0;2)\)</span>, <span class="arithmatex">\((2;5)\)</span> et <span class="arithmatex">\((4;1)\)</span>. Donner l'image de <span class="arithmatex">\(4\)</span> et un antécédent de <span class="arithmatex">\(5\)</span>.</li>
+<li value="6">Donner le coefficient directeur de la droite passant par <span class="arithmatex">\(A(1;3)\)</span> et <span class="arithmatex">\(B(5;11)\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -147,8 +146,8 @@ description: "24 questions d'automatismes de Première STMG (second degré facto
     <li value="2">Strictement négatif.</li>
     <li value="3"><span class="arithmatex">\(\boxed{\mathscr S=\{-4;2\}}\)</span></li>
     <li value="4"><span class="arithmatex">\(\boxed{B(6)=18}\)</span></li>
-    <li value="5"><span class="arithmatex">\(\boxed{1\text{ et }-6}\)</span></li>
-    <li value="6">Les racines du polynôme.</li>
+    <li value="5">image de <span class="arithmatex">\(4\)</span> : <span class="arithmatex">\(\boxed{1}\)</span> ; antécédent de <span class="arithmatex">\(5\)</span> : <span class="arithmatex">\(\boxed{2}\)</span> (retour N04)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{\dfrac{11-3}{5-1}=2}\)</span> (retour N05)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
