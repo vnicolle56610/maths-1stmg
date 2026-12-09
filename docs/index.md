@@ -10,21 +10,61 @@ hide:
   <div>
     <p class="maths-eyebrow">Mathématiques</p>
     <h1>Première STMG</h1>
-    <p>Un espace de travail pour lire des données, modéliser des situations de gestion et préparer progressivement l'épreuve anticipée de mathématiques.</p>
+    <p>Comprendre, s’entraîner et préparer l’épreuve anticipée.</p>
   </div>
 </section>
+
+<!-- AUTO-NOW:START -->
+<section class="maths-now" id="en-ce-moment" aria-labelledby="travail-du-moment">
+  <h2 id="travail-du-moment">En ce moment</h2>
+  <div class="maths-now-grid">
+    <div class="maths-now-evaluation">
+      <p class="maths-now-label">Prochaine évaluation</p>
+      <h3>Mini-test 3</h3>
+      <p class="maths-now-date">jeudi 17 décembre</p>
+      <p class="maths-now-meta">30 min · Calculatrice interdite</p>
+      <div class="maths-now-actions">
+        <a class="maths-button" href="preparer-evaluation/2026-2027/DEVOIR_BLANC_MT3_P14_N04_N05.pdf">Ouvrir le devoir blanc</a>
+        <a class="maths-now-link" href="preparer-evaluation/#mt3-2026-2027">Savoir quoi réviser →</a>
+      </div>
+      <p class="maths-now-note">Corrigé prévu le lundi 14 décembre.</p>
+    </div>
+    <div class="maths-now-revisions">
+      <p class="maths-now-label">Notions à réviser</p>
+      <ul class="maths-now-topics">
+        <li>
+          <a class="maths-now-topic" href="notions/N04-fonctions-registres-lectures/">Fonctions : registres et lectures graphiques</a>
+          <div class="maths-now-resources">
+            <a href="notions/N04-fonctions-registres-lectures/#documents" aria-label="Cours et TD : Fonctions : registres et lectures graphiques">Cours et TD</a>
+            <a href="automatismes/qcm-N04-fonctions-registres-lectures/" aria-label="Entraînement court : Fonctions : registres et lectures graphiques">Entraînement court</a>
+            <a href="notions/N04-fonctions-registres-lectures/#parcours-guide" aria-label="Parcours guidé : Fonctions : registres et lectures graphiques">Parcours guidé</a>
+          </div>
+        </li>
+        <li>
+          <a class="maths-now-topic" href="notions/N05-taux-variation-fonctions/">Taux de variation et fonctions monotones</a>
+          <div class="maths-now-resources">
+            <a href="notions/N05-taux-variation-fonctions/#documents" aria-label="Cours et TD : Taux de variation et fonctions monotones">Cours et TD</a>
+            <a href="automatismes/qcm-N05-taux-variation-fonctions/" aria-label="Entraînement court : Taux de variation et fonctions monotones">Entraînement court</a>
+            <a href="notions/N05-taux-variation-fonctions/#parcours-guide" aria-label="Parcours guidé : Taux de variation et fonctions monotones">Parcours guidé</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+<!-- AUTO-NOW:END -->
 
 <section class="maths-hero">
   <div>
     <h2>Comprendre, s'entraîner, progresser.</h2>
     <p>Bienvenue sur le site de mathématiques du lycée Franklin. Vous y retrouverez les cours, les TD, les automatismes, les corrigés publiés et les ressources utiles pour travailler avec régularité.</p>
     <div class="maths-actions">
-      <a class="maths-button" href="#acces-rapide">🚀 Commencer à travailler</a>
+      <a class="maths-button" href="#en-ce-moment">Choisir mon travail</a>
       <a class="maths-link-button" href="progression/">Voir la progression →</a>
     </div>
   </div>
   <div class="maths-illustration">
-    <img src="assets/images/hero_bureau_maths.png" alt="Cahier de mathématiques ouvert avec formules et instruments de géométrie">
+    <img src="assets/images/hero_bureau_maths-960.webp" srcset="assets/images/hero_bureau_maths-480.webp 480w, assets/images/hero_bureau_maths-960.webp 960w" sizes="(max-width: 640px) 112px, (max-width: 1000px) 42vw, 520px" width="1536" height="1024" loading="lazy" decoding="async" alt="Cahier de mathématiques ouvert avec formules et instruments de géométrie">
   </div>
 </section>
 
