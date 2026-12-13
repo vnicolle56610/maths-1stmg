@@ -15,7 +15,7 @@ La carte ci-dessous montre les notions de Première STMG mathématiques, regroup
 <button type="button" class="carte-fermer" aria-label="Fermer la carte agrandie">✕ Fermer</button>
 <div class="carte-progression" markdown="1" style="--ratio:1.7768">
 
-![Progression spiralée en Première STMG mathématiques](assets/images/Progression_1STMG_site.png)
+![Progression en Première STMG mathématiques](assets/images/Progression_1STMG_site.png)
 
 [N01 – Rentrée, données, logique et automatismes](notions/N01-rentree-donnees-logique.md){.bulle-progression style="left:2.87%;top:5.10%;width:11.24%;height:9.88%" title="N01 – Rentrée, données, logique et automatismes"}
 [N02 – Proportions, pourcentages et évolutions](notions/N02-proportions-pourcentages-evolutions.md){.bulle-progression style="left:2.69%;top:29.44%;width:11.06%;height:9.25%" title="N02 – Proportions, pourcentages et évolutions"}
