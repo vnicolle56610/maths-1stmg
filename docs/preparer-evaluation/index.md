@@ -15,6 +15,8 @@ Avant chaque mini-test et chaque devoir surveillé, un **devoir blanc** est mis 
 4. Apporter une question précise au cours suivant.
 
 <!-- AUTO-EVAL:START -->
+<div id="calendrier-evaluations" markdown="1">
+
 ## À venir
 
 ### Mini-test 3 — jeudi 17 décembre {#mt3-2026-2027}
@@ -66,4 +68,5 @@ Notions : [N03 — Calcul algébrique, équations et signes](../notions/N03-calc
 - ✅ [Corrigé et grille d'auto-évaluation](2026-2027/CORRIGE_DEVOIR_BLANC_MT2_P14_N03.pdf)
 
 </details>
+</div>
 <!-- AUTO-EVAL:END -->
