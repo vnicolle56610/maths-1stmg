@@ -76,12 +76,12 @@ Des fiches pour reprendre la notion en autonomie : à la maison, après une abse
 
 **Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
 
-- 📝 [Fiche 1 — Comprendre une fonction](../parcours-guide/PARCOURS_GUIDE_N04_FICHE_1.pdf) : Identifier les variables, calculer une image, lire un tableau et passer entre formule et tableau.
-- 📝 [Fiche 2 — Lire sur une courbe](../parcours-guide/PARCOURS_GUIDE_N04_FICHE_2.pdf) : Placer des points, lire images et antécédents, résoudre graphiquement une équation.
-- 📝 [Fiche 3 — Exploiter un graphique](../parcours-guide/PARCOURS_GUIDE_N04_FICHE_3.pdf) : Résoudre une inéquation graphique, lire le signe, les variations et interpréter les résultats.
-- 📝 [Fiche passerelle — Construire et justifier](../parcours-guide/PARCOURS_GUIDE_N04_FICHE_4.pdf) : Construire une courbe possible, analyser les informations disponibles et réfuter une conclusion injustifiée.
+- 📝 [Fiche 1 — Comprendre une fonction](../parcours-guide/PARCOURS_GUIDE_N04_FICHE_1.pdf) · ✔️ [corrigé](../parcours-guide/PARCOURS_GUIDE_N04_FICHE_1_CORRIGE.pdf) : Identifier les variables, calculer une image, lire un tableau et passer entre formule et tableau.
+- 📝 [Fiche 2 — Lire sur une courbe](../parcours-guide/PARCOURS_GUIDE_N04_FICHE_2.pdf) · ✔️ [corrigé](../parcours-guide/PARCOURS_GUIDE_N04_FICHE_2_CORRIGE.pdf) : Placer des points, lire images et antécédents, résoudre graphiquement une équation.
+- 📝 [Fiche 3 — Exploiter un graphique](../parcours-guide/PARCOURS_GUIDE_N04_FICHE_3.pdf) · ✔️ [corrigé](../parcours-guide/PARCOURS_GUIDE_N04_FICHE_3_CORRIGE.pdf) : Résoudre une inéquation graphique, lire le signe, les variations et interpréter les résultats.
+- 📝 [Fiche passerelle — Construire et justifier](../parcours-guide/PARCOURS_GUIDE_N04_FICHE_4.pdf) · ✔️ [corrigé](../parcours-guide/PARCOURS_GUIDE_N04_FICHE_4_CORRIGE.pdf) : Construire une courbe possible, analyser les informations disponibles et réfuter une conclusion injustifiée.
 
-À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier. Ne lire le corrigé qu'après avoir cherché.
 <!-- PARCOURS-GUIDE:END -->
 
 ## Notions essentielles
