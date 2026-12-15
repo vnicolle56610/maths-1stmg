@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "source": "PRONOTE",
+  "annee": "2026-2027",
+  "groupes": [
+    {
+      "id": "P14",
+      "libelle": "Première STMG — P14"
+    }
+  ],
+  "lectures": {
+    "P14": {
+      "date": "2026-12-14",
+      "titre": "N05 Taux de variation : Fonction affine ; comparer des rythmes",
+      "releve_le": "2026-12-15T01:33:52+01:00",
+      "ressources": [
+        {
+          "libelle": "Cours et TD",
+          "lien": "notions/N05-taux-variation-fonctions/#documents"
+        },
+        {
+          "libelle": "Entraînement court",
+          "lien": "automatismes/qcm-N05-taux-variation-fonctions/"
+        },
+        {
+          "libelle": "Parcours guidé",
+          "lien": "notions/N05-taux-variation-fonctions/#parcours-guide"
+        }
+      ],
+      "devoirs": [
+        {
+          "date": "2026-12-15",
+          "texte": "Pour le mar. 15/12 : finir le devoir blanc du mini-test 3 et le corriger avec le corrigé du site ; remplir la grille d'auto-évaluation. Savoir : fonction affine mx + p : taux constant égal à m."
+        }
+      ],
+      "fiche_seance": {
+        "lien": "seances/2026-2027/P14/2026-12-14.pdf?v=52cdd04afef2",
+        "date": "2026-12-14",
+        "titre": "Fonction affine ; comparer des rythmes"
+      }
+    }
+  }
+}
