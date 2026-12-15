@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "annee": "2026-2027",
+  "classes": [
+    {
+      "id": "P14",
+      "libelle": "Première STMG — P14",
+      "date_pronote": null,
+      "fiches": [
+        {
+          "date": "2026-12-07",
+          "notion": "N05",
+          "numero": 1,
+          "titre": "Mesurer une variation moyenne",
+          "lien": "seances/2026-2027/P14/2026-12-07.pdf?v=466141efeaf7",
+          "empreinte_document": "9b26d2081d66ae20a932dafeb155bdb761b3335ac2bbe6ec21e86b5cb7f2331a",
+          "page_document": 1
+        },
+        {
+          "date": "2026-12-08",
+          "notion": "N05",
+          "numero": 2,
+          "titre": "Pente d’une sécante, signe du taux",
+          "lien": "seances/2026-2027/P14/2026-12-08.pdf?v=5b2f53050904",
+          "empreinte_document": "9b26d2081d66ae20a932dafeb155bdb761b3335ac2bbe6ec21e86b5cb7f2331a",
+          "page_document": 2
+        },
+        {
+          "date": "2026-12-10",
+          "notion": "N05",
+          "numero": 3,
+          "titre": "Fonctions croissantes, décroissantes",
+          "lien": "seances/2026-2027/P14/2026-12-10.pdf?v=bc1c9eb7466f",
+          "empreinte_document": "9b26d2081d66ae20a932dafeb155bdb761b3335ac2bbe6ec21e86b5cb7f2331a",
+          "page_document": 3
+        },
+        {
+          "date": "2026-12-14",
+          "notion": "N05",
+          "numero": 4,
+          "titre": "Fonction affine ; comparer des rythmes",
+          "lien": "seances/2026-2027/P14/2026-12-14.pdf?v=2f5417905268",
+          "empreinte_document": "9b26d2081d66ae20a932dafeb155bdb761b3335ac2bbe6ec21e86b5cb7f2331a",
+          "page_document": 4
+        },
+        {
+          "date": "2026-12-15",
+          "notion": "N05",
+          "numero": 5,
+          "titre": "Je prépare le mini-test 3",
+          "lien": "seances/2026-2027/P14/2026-12-15.pdf?v=b8bab3caf9c6",
+          "empreinte_document": "9b26d2081d66ae20a932dafeb155bdb761b3335ac2bbe6ec21e86b5cb7f2331a",
+          "page_document": 5
+        },
+        {
+          "date": "2026-12-17",
+          "notion": "N06",
+          "numero": 1,
+          "titre": "Découvrir la parabole",
+          "lien": "seances/2026-2027/P14/2026-12-17.pdf?v=03c0a7302dbb",
+          "empreinte_document": "4a7128970bf800be0bba2f3467f61f2edec9f7f76cffb8662429ed4d4db51b80",
+          "page_document": 1
+        },
+        {
+          "date": "2027-01-04",
+          "notion": "N06",
+          "numero": 2,
+          "titre": "2",
+          "lien": "seances/2026-2027/P14/2027-01-04.pdf?v=4e6c281f475d",
+          "empreinte_document": "4a7128970bf800be0bba2f3467f61f2edec9f7f76cffb8662429ed4d4db51b80",
+          "page_document": 2
+        },
+        {
+          "date": "2027-01-05",
+          "notion": "N06",
+          "numero": 3,
+          "titre": "2",
+          "lien": "seances/2026-2027/P14/2027-01-05.pdf?v=a76e50d92ce2",
+          "empreinte_document": "4a7128970bf800be0bba2f3467f61f2edec9f7f76cffb8662429ed4d4db51b80",
+          "page_document": 3
+        },
+        {
+          "date": "2027-01-07",
+          "notion": "N06",
+          "numero": 4,
+          "titre": "2",
+          "lien": "seances/2026-2027/P14/2027-01-07.pdf?v=3ab759032d77",
+          "empreinte_document": "4a7128970bf800be0bba2f3467f61f2edec9f7f76cffb8662429ed4d4db51b80",
+          "page_document": 4
+        },
+        {
+          "date": "2027-01-11",
+          "notion": "N06",
+          "numero": 5,
+          "titre": "Variations et symétrie",
+          "lien": "seances/2026-2027/P14/2027-01-11.pdf?v=c11e6afe96d8",
+          "empreinte_document": "4a7128970bf800be0bba2f3467f61f2edec9f7f76cffb8662429ed4d4db51b80",
+          "page_document": 5
+        },
+        {
+          "date": "2027-01-12",
+          "notion": "N06",
+          "numero": 6,
+          "titre": "Forme factorisée simple",
+          "lien": "seances/2026-2027/P14/2027-01-12.pdf?v=c7610b945bbe",
+          "empreinte_document": "4a7128970bf800be0bba2f3467f61f2edec9f7f76cffb8662429ed4d4db51b80",
+          "page_document": 6
+        },
+        {
+          "date": "2027-01-14",
+          "notion": "N06",
+          "numero": 7,
+          "titre": "Expression développée",
+          "lien": "seances/2026-2027/P14/2027-01-14.pdf?v=c73795e9e91c",
+          "empreinte_document": "4a7128970bf800be0bba2f3467f61f2edec9f7f76cffb8662429ed4d4db51b80",
+          "page_document": 7
+        },
+        {
+          "date": "2027-01-18",
+          "notion": "N06",
+          "numero": 8,
+          "titre": "Interpréter un extremum",
+          "lien": "seances/2026-2027/P14/2027-01-18.pdf?v=8803ac3aff25",
+          "empreinte_document": "4a7128970bf800be0bba2f3467f61f2edec9f7f76cffb8662429ed4d4db51b80",
+          "page_document": 8
+        },
+        {
+          "date": "2027-01-19",
+          "notion": "N06",
+          "numero": 9,
+          "titre": "Je prépare le mini-test 4",
+          "lien": "seances/2026-2027/P14/2027-01-19.pdf?v=b90ce6c653de",
+          "empreinte_document": "4a7128970bf800be0bba2f3467f61f2edec9f7f76cffb8662429ed4d4db51b80",
+          "page_document": 9
+        }
+      ]
+    }
+  ]
+}

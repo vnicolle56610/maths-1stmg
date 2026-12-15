@@ -1,0 +1,9 @@
+# Fiches élèves publiées, par classe ; horizon explicite de publication.
+annee: 2026-2027
+jusqu_au: '2027-07-31'
+classes:
+- id: P14
+  libelle: Première STMG — P14
+  documents:
+  - N05_TAUX_VARIATION_FONCTIONS/FICHES_SEANCE/FICHES_SEANCE_N05_P14.pdf
+  - N06_SECOND_DEGRE_PARABOLES/FICHES_SEANCE/FICHES_SEANCE_N06_P14.pdf
