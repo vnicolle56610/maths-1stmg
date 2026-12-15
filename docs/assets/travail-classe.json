@@ -12,7 +12,7 @@
     "P14": {
       "date": "2026-12-14",
       "titre": "N05 Taux de variation : Fonction affine ; comparer des rythmes",
-      "releve_le": "2026-12-15T01:33:52+01:00",
+      "releve_le": "2026-12-15T22:17:03+01:00",
       "ressources": [
         {
           "libelle": "Cours et TD",
@@ -34,7 +34,7 @@
         }
       ],
       "fiche_seance": {
-        "lien": "seances/2026-2027/P14/2026-12-14.pdf?v=52cdd04afef2",
+        "lien": "seances/2026-2027/P14/2026-12-14.pdf?v=70f974889574",
         "date": "2026-12-14",
         "titre": "Fonction affine ; comparer des rythmes"
       }
