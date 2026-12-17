@@ -12,7 +12,7 @@
     "P14": {
       "date": "2026-12-17",
       "titre": "N05- MT3",
-      "releve_le": "2026-12-17T00:52:03+01:00",
+      "releve_le": "2026-12-17T09:10:42+01:00",
       "ressources": [
         {
           "libelle": "Cours et TD",
@@ -29,7 +29,7 @@
       ],
       "devoirs": [],
       "fiche_seance": {
-        "lien": "seances/2026-2027/P14/2026-12-17.pdf?v=a88d68e6b22d",
+        "lien": "seances/2026-2027/P14/2026-12-17.pdf?v=9ca8ddc3b7d1",
         "date": "2026-12-17",
         "titre": "Mini-test 3"
       }
