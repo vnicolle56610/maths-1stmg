@@ -10,9 +10,9 @@
   ],
   "lectures": {
     "P14": {
-      "date": "2026-12-14",
-      "titre": "N05 Taux de variation : Fonction affine ; comparer des rythmes",
-      "releve_le": "2026-12-15T23:01:18+01:00",
+      "date": "2026-12-17",
+      "titre": "N05- MT3",
+      "releve_le": "2026-12-17T00:52:03+01:00",
       "ressources": [
         {
           "libelle": "Cours et TD",
@@ -27,16 +27,11 @@
           "lien": "notions/N05-taux-variation-fonctions/#parcours-guide"
         }
       ],
-      "devoirs": [
-        {
-          "date": "2026-12-15",
-          "texte": "Pour le mar. 15/12 : finir le devoir blanc du mini-test 3 et le corriger avec le corrigé du site ; remplir la grille d'auto-évaluation. Savoir : fonction affine mx + p : taux constant égal à m."
-        }
-      ],
+      "devoirs": [],
       "fiche_seance": {
-        "lien": "seances/2026-2027/P14/2026-12-14.pdf?v=70f974889574",
-        "date": "2026-12-14",
-        "titre": "Fonction affine ; comparer des rythmes"
+        "lien": "seances/2026-2027/P14/2026-12-17.pdf?v=a88d68e6b22d",
+        "date": "2026-12-17",
+        "titre": "Mini-test 3"
       }
     }
   }
