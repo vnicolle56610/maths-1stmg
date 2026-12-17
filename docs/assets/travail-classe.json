@@ -11,8 +11,8 @@
   "lectures": {
     "P14": {
       "date": "2026-12-17",
-      "titre": "N05- MT3",
-      "releve_le": "2026-12-17T09:10:42+01:00",
+      "titre": "N05- MT3 ; N06",
+      "releve_le": "2026-12-17T09:25:53+01:00",
       "ressources": [
         {
           "libelle": "Cours et TD",
@@ -27,9 +27,14 @@
           "lien": "notions/N05-taux-variation-fonctions/#parcours-guide"
         }
       ],
-      "devoirs": [],
+      "devoirs": [
+        {
+          "date": "2027-01-04",
+          "texte": "Leçon du jour\nRefaire les exercices 1à 3"
+        }
+      ],
       "fiche_seance": {
-        "lien": "seances/2026-2027/P14/2026-12-17.pdf?v=9ca8ddc3b7d1",
+        "lien": "seances/2026-2027/P14/2026-12-17.pdf?v=6e12ffc44035",
         "date": "2026-12-17",
         "titre": "Mini-test 3"
       }
