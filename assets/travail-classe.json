@@ -16,15 +16,11 @@
       "ressources": [
         {
           "libelle": "Cours et TD",
-          "lien": "notions/N05-taux-variation-fonctions/#documents"
+          "lien": "notions/N06-second-degre-paraboles/#documents"
         },
         {
           "libelle": "Entraînement court",
-          "lien": "automatismes/qcm-N05-taux-variation-fonctions/"
-        },
-        {
-          "libelle": "Parcours guidé",
-          "lien": "notions/N05-taux-variation-fonctions/#parcours-guide"
+          "lien": "automatismes/qcm-N06-second-degre-paraboles/"
         }
       ],
       "devoirs": [
@@ -34,9 +30,9 @@
         }
       ],
       "fiche_seance": {
-        "lien": "seances/2026-2027/P14/2026-12-17.pdf?v=6e12ffc44035",
+        "lien": "seances/2026-2027/P14/2026-12-17.pdf?v=27b70c0f6c7c",
         "date": "2026-12-17",
-        "titre": "Mini-test 3"
+        "titre": "Découvrir la parabole"
       }
     }
   }
