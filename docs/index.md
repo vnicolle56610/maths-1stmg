@@ -17,39 +17,10 @@ hide:
 <!-- AUTO-NOW:START -->
 <section class="maths-now" id="en-ce-moment" aria-labelledby="travail-du-moment">
   <h2 id="travail-du-moment">En ce moment</h2>
-  <div class="maths-now-grid">
-    <div class="maths-now-evaluation">
-      <p class="maths-now-label">Prochaine évaluation</p>
-      <h3>Mini-test 3</h3>
-      <p class="maths-now-date">jeudi 17 décembre</p>
-      <p class="maths-now-meta">30 min · Calculatrice interdite</p>
-      <div class="maths-now-actions">
-        <a class="maths-button" href="preparer-evaluation/2026-2027/DEVOIR_BLANC_MT3_P14_N04_N05.pdf">Ouvrir le devoir blanc</a>
-        <a class="maths-now-link" href="preparer-evaluation/#mt3-2026-2027">Savoir quoi réviser →</a>
-      </div>
-      <p class="maths-now-note"><a href="preparer-evaluation/2026-2027/CORRIGE_DEVOIR_BLANC_MT3_P14_N04_N05.pdf">Corrigé et auto-évaluation</a> — après avoir cherché.</p>
-    </div>
-    <div class="maths-now-revisions">
-      <p class="maths-now-label">Notions à réviser</p>
-      <ul class="maths-now-topics">
-        <li>
-          <a class="maths-now-topic" href="notions/N04-fonctions-registres-lectures/">Fonctions : registres et lectures graphiques</a>
-          <div class="maths-now-resources">
-            <a href="notions/N04-fonctions-registres-lectures/#documents" aria-label="Cours et TD : Fonctions : registres et lectures graphiques">Cours et TD</a>
-            <a href="automatismes/qcm-N04-fonctions-registres-lectures/" aria-label="Entraînement court : Fonctions : registres et lectures graphiques">Entraînement court</a>
-            <a href="notions/N04-fonctions-registres-lectures/#parcours-guide" aria-label="Parcours guidé : Fonctions : registres et lectures graphiques">Parcours guidé</a>
-          </div>
-        </li>
-        <li>
-          <a class="maths-now-topic" href="notions/N05-taux-variation-fonctions/">Taux de variation et fonctions monotones</a>
-          <div class="maths-now-resources">
-            <a href="notions/N05-taux-variation-fonctions/#documents" aria-label="Cours et TD : Taux de variation et fonctions monotones">Cours et TD</a>
-            <a href="automatismes/qcm-N05-taux-variation-fonctions/" aria-label="Entraînement court : Taux de variation et fonctions monotones">Entraînement court</a>
-            <a href="notions/N05-taux-variation-fonctions/#parcours-guide" aria-label="Parcours guidé : Taux de variation et fonctions monotones">Parcours guidé</a>
-          </div>
-        </li>
-      </ul>
-    </div>
+  <p>Choisissez une notion à reprendre ou un entraînement court.</p>
+  <div class="maths-actions">
+    <a class="maths-button" href="#acces-rapide">Retrouver les cours et TD</a>
+    <a class="maths-now-link" href="automatismes/">Faire des automatismes</a>
   </div>
 </section>
 <!-- AUTO-NOW:END -->
@@ -125,7 +96,7 @@ hide:
     </div>
     <p>Devoirs blancs et corrigés pour s'entraîner avant chaque mini-test et chaque DS.</p>
 <!-- AUTO-EVAL:START -->
-    <p class="maths-card-next">Prochaine évaluation : <strong>Mini-test 3</strong>, jeudi 17 décembre — devoir blanc et corrigé en ligne.</p>
+    <p class="maths-card-next">Le prochain devoir blanc sera publié environ une semaine avant l'évaluation.</p>
 <!-- AUTO-EVAL:END -->
     <span class="maths-card-arrow">→</span>
   </a>

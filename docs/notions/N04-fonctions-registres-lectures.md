@@ -62,7 +62,7 @@ Une fonction décrit la dépendance entre deux grandeurs. Les ressources font pa
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTO-EVAL:START -->
-- 🎯 Évaluée au mini-test 3 du jeudi 17 décembre : [voir le devoir blanc](../preparer-evaluation/index.md#mt3-2026-2027)
+- 🎯 Pour réviser : [devoir blanc du mini-test 3 du jeudi 17 décembre 2026](../preparer-evaluation/index.md#mt3-2026-2027)
 <!-- AUTO-EVAL:END -->
 
 <!-- AUTOMATISMES-WEB:START -->

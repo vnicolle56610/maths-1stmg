@@ -1,11 +1,11 @@
 ---
 title: "Automatismes Première STMG – Second degré factorisé : racines, signe et problèmes : exercices corrigés et entraînement interactif"
-description: "24 questions d'automatismes de Première STMG (second degré factorisé : racines, signe et problèmes), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
+description: "48 questions d'automatismes de Première STMG (second degré factorisé : racines, signe et problèmes), sans calculatrice, en 8 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N07 — Second degré factorisé : racines, signe et problèmes
 
-24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
+48 questions **sans calculatrice**, réparties en 8 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
 [⚡ Faire l'entraînement interactif](qcm-N07-second-degre-factorise.md){ .md-button .md-button--primary }
@@ -21,9 +21,9 @@ description: "24 questions d'automatismes de Première STMG (second degré facto
 **Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
-<div class="auto-figure"><img src="../figures/N07-second-degre-factorise-4d374512f7.svg" alt="Figure de la série A" width="353"></div>
+<div class="auto-figure"><img src="../figures/N07-second-degre-factorise-cb0c689fbc.svg" alt="Figure de la série A" width="353"></div>
 
-<div class="auto-figure"><img src="../figures/N07-second-degre-factorise-f6b780be83.svg" alt="Figure de la série A" width="373"></div>
+<div class="auto-figure"><img src="../figures/N07-second-degre-factorise-09d2f2e951.svg" alt="Figure de la série A" width="373"></div>
 
 <ol class="auto-questions">
 <li value="1">Résoudre <span class="arithmatex">\((2x-6)(x+5)=0\)</span>.</li>
@@ -151,6 +151,146 @@ description: "24 questions d'automatismes de Première STMG (second degré facto
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
+
+## Série R1 — Reprise : paraboles
+
+<p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
+
+<div class="auto-consigne" markdown>
+**Consigne.** Notions des chapitres précédents : écrire seulement le résultat.
+</div>
+
+<ol class="auto-questions">
+<li value="1">Calculer <span class="arithmatex">\(2\times(-1)^2-3\times(-1)+1\)</span>.</li>
+<li value="2">Donner le sommet de la parabole d'équation <span class="arithmatex">\(y=(x+1)^2-4\)</span>.</li>
+<li value="3">Soit <span class="arithmatex">\(f(x)=-3x^2+2\)</span>. Donner l'ouverture de la parabole et l'extremum de <span class="arithmatex">\(f\)</span>.</li>
+<li value="4">Soit <span class="arithmatex">\(g(x)=(x-2)^2+1\)</span>. Calculer <span class="arithmatex">\(g(5)\)</span>.</li>
+<li value="5">Donner l'axe de symétrie de la parabole d'équation <span class="arithmatex">\(y=-2(x-4)^2+3\)</span>.</li>
+<li value="6">Donner le sommet de la parabole d'équation <span class="arithmatex">\(y=(x-1)(x-7)\)</span>.</li>
+</ol>
+
+??? tip "Coup de pouce"
+
+    <p><strong>Conseils</strong></p><ul><li><span class="arithmatex">\(a(x-h)^2+k\)</span> : sommet <span class="arithmatex">\((h\,;\,k)\)</span>.</li><li>Le signe de <span class="arithmatex">\(a\)</span> donne l'ouverture.</li><li>Q6 : le sommet est sur l'axe, à mi-chemin des racines.</li></ul>
+    <p><strong>Vigilance</strong></p><ul><li>Q2 : <span class="arithmatex">\((x+1)^2=(x-(-1))^2\)</span>.</li><li>Q1 : <span class="arithmatex">\((-1)^2=1\)</span>.</li></ul>
+
+??? success "Corrigé de la série R1"
+
+    <ol class="auto-corrige">
+    <li value="1"><span class="arithmatex">\(2+3+1=\boxed{6}\)</span> (calcul numérique)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{(-1\,;\,-4)}\)</span> (N06)</li>
+    <li value="3"><strong class="auto-resultat">vers le bas</strong> ; maximum <span class="arithmatex">\(\boxed{2}\)</span> (N06)</li>
+    <li value="4"><span class="arithmatex">\(3^2+1=\boxed{10}\)</span> (N06)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{x=4}\)</span> (N06)</li>
+    <li value="6">Axe <span class="arithmatex">\(x=4\)</span> ; <span class="arithmatex">\((4-1)(4-7)=-9\)</span> : <span class="arithmatex">\(\boxed{(4\,;\,-9)}\)</span> (N06)</li>
+    </ol>
+    <div class="auto-methode"><strong>Méthode.</strong> Q6 : on trouve l'abscisse du sommet avec les racines, puis son ordonnée en calculant l'image.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : <span class="arithmatex">\(a=-3&lt;0\)</span> : un maximum, pas un minimum.</div>
+
+## Série R2 — Reprise : calcul littéral et évolutions
+
+<p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
+
+<div class="auto-consigne" markdown>
+**Consigne.** Notions des chapitres précédents : écrire seulement le résultat.
+</div>
+
+<ol class="auto-questions">
+<li value="1">Donner le coefficient multiplicateur global de deux hausses successives de <span class="arithmatex">\(10\,\%\)</span>.</li>
+<li value="2">Développer et réduire <span class="arithmatex">\((x-3)(x+5)\)</span>.</li>
+<li value="3">Développer et réduire <span class="arithmatex">\(2(x-1)(x-4)\)</span>.</li>
+<li value="4">Calculer <span class="arithmatex">\(x^2-7x+10\)</span> pour <span class="arithmatex">\(x=2\)</span>.</li>
+<li value="5">Résoudre <span class="arithmatex">\(4x+6=0\)</span>.</li>
+<li value="6">Factoriser <span class="arithmatex">\(3x^2-12x\)</span>.</li>
+</ol>
+
+??? tip "Coup de pouce"
+
+    <p><strong>Conseils</strong></p><ul><li>Développer : chaque terme par chaque terme.</li><li>Q3 : développer le produit, puis multiplier par <span class="arithmatex">\(2\)</span>.</li><li>Q6 : facteur commun <span class="arithmatex">\(3x\)</span>.</li></ul>
+    <p><strong>Vigilance</strong></p><ul><li>Q1 : pas <span class="arithmatex">\(+20\,\%\)</span>.</li><li>Q4 : <span class="arithmatex">\(-7\times2=-14\)</span>.</li></ul>
+
+??? success "Corrigé de la série R2"
+
+    <ol class="auto-corrige">
+    <li value="1"><span class="arithmatex">\(1{,}1\times1{,}1=\)</span><wbr><span class="arithmatex">\(\boxed{1{,}21}\)</span>, soit <span class="arithmatex">\(+21\,\%\)</span> (N02)</li>
+    <li value="2"><span class="arithmatex">\(x^2+5x-3x-15=\)</span><wbr><span class="arithmatex">\(\boxed{x^2+2x-15}\)</span> (N03)</li>
+    <li value="3"><span class="arithmatex">\(2(x^2-5x+4)=\)</span><wbr><span class="arithmatex">\(\boxed{2x^2-10x+8}\)</span> (N03)</li>
+    <li value="4"><span class="arithmatex">\(4-14+10=\boxed{0}\)</span> (N03)</li>
+    <li value="5"><span class="arithmatex">\(4x=-6\)</span>, donc <span class="arithmatex">\(\boxed{x=-1{,}5}\)</span> (N03)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{3x(x-4)}\)</span> (N03)</li>
+    </ol>
+    <div class="auto-methode"><strong>Méthode.</strong> Q4 : la valeur <span class="arithmatex">\(0\)</span> signifie que <span class="arithmatex">\(2\)</span> est une racine de <span class="arithmatex">\(x^2-7x+10\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q6 : <span class="arithmatex">\(3x(x-4)\)</span> et non <span class="arithmatex">\(3(x^2-4x)\)</span>, qui n'est pas complètement factorisée.</div>
+
+## Série R3 — Reprise : fonctions et taux de variation
+
+<p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
+
+<div class="auto-consigne" markdown>
+**Consigne.** Notions des chapitres précédents : écrire seulement le résultat.
+</div>
+
+<ol class="auto-questions">
+<li value="1">Un article coûte <span class="arithmatex">\(45\)</span> € hors taxes. Donner son prix avec une TVA de <span class="arithmatex">\(20\,\%\)</span>.</li>
+<li value="2">Soit <span class="arithmatex">\(f(x)=0{,}5x+12\)</span>. Calculer <span class="arithmatex">\(f(10)\)</span>.</li>
+<li value="3">Déterminer l'antécédent de <span class="arithmatex">\(20\)</span> par cette fonction <span class="arithmatex">\(f\)</span>.</li>
+<li value="4">Calculer le taux de variation de <span class="arithmatex">\(g(x)=3x-4\)</span> entre <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(5\)</span>.</li>
+<li value="5">Calculer le taux de variation de <span class="arithmatex">\(C(q)=q^2+2\)</span> entre <span class="arithmatex">\(2\)</span> et <span class="arithmatex">\(4\)</span>.</li>
+<li value="6">Une recette passe de <span class="arithmatex">\(2\,000\)</span> € à <span class="arithmatex">\(2\,300\)</span> € en <span class="arithmatex">\(3\)</span> mois. Donner le taux de variation moyen par mois.</li>
+</ol>
+
+??? tip "Coup de pouce"
+
+    <p><strong>Conseils</strong></p><ul><li>Taux de variation : <span class="arithmatex">\(\dfrac{f(b)-f(a)}{b-a}\)</span>.</li><li>Antécédent : résoudre <span class="arithmatex">\(f(x)=k\)</span>.</li><li>Q6 : l'unité est « € par mois ».</li></ul>
+    <p><strong>Vigilance</strong></p><ul><li>Q4 : <span class="arithmatex">\(g(1)=-1\)</span>.</li><li>Q5 : pour <span class="arithmatex">\(q^2+2\)</span>, le taux dépend de l'intervalle.</li></ul>
+
+??? success "Corrigé de la série R3"
+
+    <ol class="auto-corrige">
+    <li value="1"><span class="arithmatex">\(45\times1{,}2=\boxed{54}\)</span> € (N02)</li>
+    <li value="2"><span class="arithmatex">\(5+12=\boxed{17}\)</span> (N04)</li>
+    <li value="3"><span class="arithmatex">\(0{,}5x+12=20\iff\)</span><wbr><span class="arithmatex">\(0{,}5x=8\iff\)</span><wbr><span class="arithmatex">\(\boxed{x=16}\)</span> (N04)</li>
+    <li value="4"><span class="arithmatex">\(\dfrac{11-(-1)}{5-1}=\)</span><wbr><span class="arithmatex">\(\boxed{3}\)</span> (N05)</li>
+    <li value="5"><span class="arithmatex">\(\dfrac{18-6}{4-2}=\)</span><wbr><span class="arithmatex">\(\boxed{6}\)</span> (N05)</li>
+    <li value="6"><span class="arithmatex">\(\dfrac{300}{3}=\)</span><wbr><span class="arithmatex">\(\boxed{100}\)</span> € par mois (N05)</li>
+    </ol>
+    <div class="auto-methode"><strong>Méthode.</strong> Q4 : pour une fonction affine, le taux de variation est toujours le coefficient de <span class="arithmatex">\(x\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q6 : on divise l'augmentation (<span class="arithmatex">\(300\)</span> €) par la durée (<span class="arithmatex">\(3\)</span> mois).</div>
+
+## Série R4 — Révision du DS2 (N04 à N07)
+
+<p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
+
+<div class="auto-consigne" markdown>
+**Consigne.** Notions des chapitres précédents : écrire seulement le résultat.
+</div>
+
+<ol class="auto-questions">
+<li value="1">Soit <span class="arithmatex">\(f(x)=x^2-2x\)</span>. Calculer <span class="arithmatex">\(f(-3)\)</span>.</li>
+<li value="2">Calculer le taux de variation de cette fonction <span class="arithmatex">\(f\)</span> entre <span class="arithmatex">\(0\)</span> et <span class="arithmatex">\(4\)</span>.</li>
+<li value="3">Donner le sommet de la parabole d'équation <span class="arithmatex">\(y=-(x-2)^2+9\)</span>.</li>
+<li value="4">Donner les racines de <span class="arithmatex">\(P(x)=3(x+1)(x-5)\)</span>.</li>
+<li value="5">Donner le signe de <span class="arithmatex">\(P(x)\)</span> pour <span class="arithmatex">\(x\)</span> compris entre <span class="arithmatex">\(-1\)</span> et <span class="arithmatex">\(5\)</span>.</li>
+<li value="6">Vérifier que <span class="arithmatex">\(3\)</span> est une racine de <span class="arithmatex">\(x^2-x-6\)</span>, puis factoriser <span class="arithmatex">\(x^2-x-6\)</span>.</li>
+</ol>
+
+??? tip "Coup de pouce"
+
+    <p><strong>Conseils</strong></p><ul><li>Racines de <span class="arithmatex">\(a(x-r_1)(x-r_2)\)</span> : <span class="arithmatex">\(r_1\)</span> et <span class="arithmatex">\(r_2\)</span>.</li><li>Entre les racines : signe contraire de <span class="arithmatex">\(a\)</span>.</li><li>Q6 : chercher <span class="arithmatex">\(b\)</span> avec <span class="arithmatex">\((x-3)(x+b)\)</span>.</li></ul>
+    <p><strong>Vigilance</strong></p><ul><li>Q1 : <span class="arithmatex">\(-2\times(-3)=+6\)</span>.</li><li>Q4 : le facteur <span class="arithmatex">\(3\)</span> ne donne pas de racine.</li></ul>
+
+??? success "Corrigé de la série R4"
+
+    <ol class="auto-corrige">
+    <li value="1"><span class="arithmatex">\(9+6=\boxed{15}\)</span> (N04)</li>
+    <li value="2"><span class="arithmatex">\(f(0)=0\)</span>, <span class="arithmatex">\(f(4)=8\)</span> : <span class="arithmatex">\(\dfrac{8-0}{4}=\boxed{2}\)</span> (N05)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{(2\,;\,9)}\)</span> (N06)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{-1}\)</span> et <span class="arithmatex">\(\boxed{5}\)</span> (N07)</li>
+    <li value="5"><strong class="auto-resultat">négatif</strong> (coefficient <span class="arithmatex">\(3&gt;0\)</span>, signe contraire entre les racines) (N07)</li>
+    <li value="6"><span class="arithmatex">\(9-3-6=0\)</span> ; <span class="arithmatex">\(\boxed{(x-3)(x+2)}\)</span> (N07)</li>
+    </ol>
+    <div class="auto-methode"><strong>Méthode.</strong> Série de révision avant le DS2 : une question par notion, de N04 à N07.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q6 : développer <span class="arithmatex">\((x-3)(x+2)\)</span> pour contrôler : <span class="arithmatex">\(x^2-x-6\)</span>.</div>
 
 ---
 

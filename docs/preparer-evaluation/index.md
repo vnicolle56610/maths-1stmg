@@ -19,7 +19,18 @@ Avant chaque mini-test et chaque devoir surveillé, un **devoir blanc** est mis 
 
 ## À venir
 
-### Mini-test 3 — jeudi 17 décembre {#mt3-2026-2027}
+Aucune évaluation annoncée pour le moment : le prochain devoir blanc sera publié environ une semaine avant l'évaluation.
+
+## Pour réviser — évaluations passées
+
+Les devoirs blancs des évaluations passées restent en ligne pour les révisions.
+
+<details class="evaluation-archive" id="mt3-2026-2027" markdown="1">
+<summary>
+<span class="evaluation-archive-title">Mini-test 3 — jeudi 17 décembre 2026</span>
+<span class="evaluation-archive-notions">N04 — Fonctions : registres et lectures graphiques · N05 — Taux de variation et fonctions monotones</span>
+<span class="evaluation-archive-hint">Documents, corrigés et conseils</span>
+</summary>
 
 **Mini-test · 30 min · calculatrice interdite**  
 Notions : [N04 — Fonctions : registres et lectures graphiques](../notions/N04-fonctions-registres-lectures.md) · [N05 — Taux de variation et fonctions monotones](../notions/N05-taux-variation-fonctions.md)
@@ -27,9 +38,7 @@ Notions : [N04 — Fonctions : registres et lectures graphiques](../notions/N04-
 - 📄 [Devoir blanc : fiche « Ce que je dois savoir faire » et sujet](2026-2027/DEVOIR_BLANC_MT3_P14_N04_N05.pdf)
 - ✅ [Corrigé et grille d'auto-évaluation](2026-2027/CORRIGE_DEVOIR_BLANC_MT3_P14_N04_N05.pdf)
 
-## Pour réviser — évaluations passées
-
-Les devoirs blancs des évaluations passées restent en ligne pour les révisions.
+</details>
 
 <details class="evaluation-archive" id="ds1-2026-2027" markdown="1">
 <summary>
