@@ -11,8 +11,8 @@
   "lectures": {
     "P14": {
       "date": "2026-12-17",
-      "titre": "N05- MT3 ; N06",
-      "releve_le": "2026-12-17T09:25:53+01:00",
+      "titre": "MT3 ; N06",
+      "releve_le": "2026-12-18T08:01:11+01:00",
       "ressources": [
         {
           "libelle": "Cours et TD",
@@ -30,7 +30,7 @@
         }
       ],
       "fiche_seance": {
-        "lien": "seances/2026-2027/P14/2026-12-17.pdf?v=27b70c0f6c7c",
+        "lien": "seances/2026-2027/P14/2026-12-17.pdf?v=109c9f7f474a",
         "date": "2026-12-17",
         "titre": "Découvrir la parabole"
       }
