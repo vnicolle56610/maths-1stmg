@@ -11,26 +11,26 @@ nav:
   - "🎒 Mes classes": mes-classes.md
   - "📈 Progression": progression.md
   - "📖 Notions":
-      - "N01 — Rentrée, données, logique": notions/N01-rentree-donnees-logique.md
-      - "N02 — Proportions, pourcentages, évolutions": notions/N02-proportions-pourcentages-evolutions.md
-      - "N03 — Calcul algébrique, équations": notions/N03-calcul-algebrique-equations.md
-      - "N04 — Fonctions, registres, lectures": notions/N04-fonctions-registres-lectures.md
-      - "N05 — Taux de variation, fonctions monotones": notions/N05-taux-variation-fonctions.md
-      - "N06 — Second degré, paraboles": notions/N06-second-degre-paraboles.md
-      - "N07 — Second degré factorisé": notions/N07-second-degre-factorise.md
-      - "N08 — Suites numériques, modèles discrets": notions/N08-suites-numeriques-modeles.md
+      - "N01 — Rentrée, données, logique et automatismes": notions/N01-rentree-donnees-logique.md
+      - "N02 — Proportions, pourcentages et taux d’évolution": notions/N02-proportions-pourcentages-evolutions.md
+      - "N03 — Calcul algébrique, équations et signes": notions/N03-calcul-algebrique-equations.md
+      - "N04 — Fonctions : registres et lectures graphiques": notions/N04-fonctions-registres-lectures.md
+      - "N05 — Taux de variation et fonctions monotones": notions/N05-taux-variation-fonctions.md
+      - "N06 — Fonctions du second degré : paraboles et formes simples": notions/N06-second-degre-paraboles.md
+      - "N07 — Second degré factorisé : racines, signe et problèmes": notions/N07-second-degre-factorise.md
+      - "N08 — Suites numériques : modèles discrets": notions/N08-suites-numeriques-modeles.md
       - "N09 — Suites arithmétiques et géométriques": notions/N09-suites-arithmetiques-geometriques.md
-      - "N10 — Évolution, seuils, Python": notions/N10-evolution-seuils-python.md
-      - "N11 — Nombre dérivé, tangentes": notions/N11-nombre-derive-tangentes.md
-      - "N12 — Fonction dérivée, polynômes": notions/N12-fonction-derivee-polynomes.md
-      - "N13 — Variations, extremums": notions/N13-variations-extremums.md
-      - "N14 — Synthèse d'analyse, gestion": notions/N14-synthese-analyse-gestion.md
-      - "N15 — Statistiques à deux variables": notions/N15-statistiques-deux-variables.md
-      - "N16 — Ajustement affine": notions/N16-ajustement-affine.md
-      - "N17 — Probabilités conditionnelles": notions/N17-probabilites-conditionnelles.md
-      - "N18 — Bernoulli, arbres": notions/N18-bernoulli-arbres.md
-      - "N19 — Variables aléatoires, espérance": notions/N19-variables-aleatoires-esperance.md
-      - "N20 — Synthèse annuelle, épreuve anticipée": notions/N20-synthese-annuelle-epreuve.md
+      - "N10 — Modèles d’évolution, seuils, tableur et Python": notions/N10-evolution-seuils-python.md
+      - "N11 — Nombre dérivé : sécantes, tangentes, interprétation": notions/N11-nombre-derive-tangentes.md
+      - "N12 — Fonction dérivée et polynômes de degré au plus 3": notions/N12-fonction-derivee-polynomes.md
+      - "N13 — Variations et extremums par dérivation": notions/N13-variations-extremums.md
+      - "N14 — Synthèse d’analyse et problèmes de gestion": notions/N14-synthese-analyse-gestion.md
+      - "N15 — Statistiques à deux variables : nuages et point moyen": notions/N15-statistiques-deux-variables.md
+      - "N16 — Ajustement affine, interpolation et extrapolation": notions/N16-ajustement-affine.md
+      - "N17 — Probabilités conditionnelles et indépendance": notions/N17-probabilites-conditionnelles.md
+      - "N18 — Épreuves indépendantes de Bernoulli et arbres": notions/N18-bernoulli-arbres.md
+      - "N19 — Variables aléatoires, espérance et simulation": notions/N19-variables-aleatoires-esperance.md
+      - "N20 — Synthèse annuelle et préparation à l’épreuve anticipée": notions/N20-synthese-annuelle-epreuve.md
   - "⚡ Automatismes":
       - automatismes/index.md
       - "N01 — Rentrée, données, logique et automatismes (en ligne)": automatismes/automatismes-N01-rentree-donnees-logique.md
@@ -86,7 +86,7 @@ extra_css:
   - stylesheets/fiches-seance.css?v=2026-12-15
   - stylesheets/travail-classe.css?v=2026-12-15-toutes
   - stylesheets/level-navigation.css?v=2026-12-06
-  - stylesheets/extra.css?v=2026-12-31
+  - stylesheets/extra.css?v=2026-12-31b
   - stylesheets/automatismes.css?v=2026-11-11d
 extra_javascript:
   - javascripts/fiches-seance.js?v=2026-12-31

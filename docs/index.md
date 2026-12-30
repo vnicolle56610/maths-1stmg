@@ -34,6 +34,29 @@ hide:
   <span aria-hidden="true">→</span>
 </a>
 
+<section class="maths-ways" aria-labelledby="comment-travailler">
+  <h2 id="comment-travailler">Comment travailler avec ce site ?</h2>
+  <div class="maths-ways-grid">
+    <div class="maths-way">
+      <h3>Je découvre ou je revois une notion</h3>
+      <p>Lire le cours, puis faire les premiers exercices du TD. Les corrigés publiés servent à se vérifier, après avoir cherché.</p>
+      <a href="#acces-rapide">Choisir une notion →</a>
+    </div>
+    <div class="maths-way maths-way--parcours">
+      <h3>Je bloque, ou je veux reprendre pas à pas : le parcours guidé</h3>
+      <p>Des fiches à faire seul : un exemple résolu, des questions de difficulté progressive et les réponses pour se vérifier.</p>
+      <p>Dernière question d'un bloc réussie sans aide ? Passer au bloc suivant. Sinon, lire l'exemple et faire tout le bloc.</p>
+      <a href="notions/N06-second-degre-paraboles/#parcours-guide">Voir un exemple : le second degré →</a>
+    </div>
+    <div class="maths-way">
+      <h3>Je m'entretiens ou je prépare une évaluation</h3>
+      <p>Quelques minutes d'automatismes en ligne, régulièrement. Avant un contrôle, un devoir blanc en temps limité, puis son corrigé.</p>
+      <a href="automatismes/">Automatismes →</a>
+      <a href="preparer-evaluation/">Devoirs blancs →</a>
+    </div>
+  </div>
+</section>
+
 <section class="maths-cards">
   <a class="maths-card maths-card--blue maths-card--double" href="#acces-rapide">
     <div class="maths-card-head">
@@ -71,7 +94,7 @@ hide:
 
 <!-- AUTO-NEWS:START -->
 <!-- Zone régénérée par scripts/generer_nouveautes.py : ne pas modifier à la main. -->
-<section class="maths-news">
+<section class="maths-news maths-news--single">
   <div class="maths-news-box">
     <h3>🆕 Nouveautés</h3>
     <ul class="maths-news-list">
@@ -80,16 +103,6 @@ hide:
       <li><span class="maths-news-date">15/12</span><span><strong>Corrigé du devoir blanc MT3</strong> — <a href="preparer-evaluation/">Préparer une évaluation</a></span></li>
       <li><span class="maths-news-date">15/12</span><span><strong>Corrigés des parcours guidés</strong> : <a href="notions/N04-fonctions-registres-lectures/#parcours-guide">N04</a> · <a href="notions/N05-taux-variation-fonctions/#parcours-guide">N05</a></span></li>
     </ul>
-  </div>
-  <div class="maths-news-box maths-news-box--revise">
-    <h3>🔁 Réviser avec un parcours guidé</h3>
-    <ol class="maths-steps">
-      <li>Sur la page de la notion, ouvrir le <strong>parcours guidé</strong>.</li>
-      <li>Pour chaque bloc, <strong>tenter la dernière question sans aide</strong>. Réussie : bloc suivant. Sinon : lire l'exemple résolu, puis faire tout le bloc.</li>
-      <li>Se corriger avec <strong>« Je vérifie »</strong> (réponses à l'envers) ; si besoin, relire <strong>« Dans mon cours »</strong>.</li>
-      <li>Terminer par les <strong>exercices du TD</strong> indiqués à côté de chaque question.</li>
-    </ol>
-    <p class="maths-news-foot">Avant un mini-test ou un DS : commencer par les notions qui résistent.</p>
   </div>
 </section>
 <!-- AUTO-NEWS:END -->
@@ -123,23 +136,23 @@ Ne pas supprimer le titre "## Accès rapide" : il sert de point d'ancrage aux sc
 -->
 
 - [Progression visuelle](progression.md)
-- [N01 — Rentrée, données, logique](notions/N01-rentree-donnees-logique.md)
-- [N02 — Proportions, pourcentages, évolutions](notions/N02-proportions-pourcentages-evolutions.md)
-- [N03 — Calcul algébrique, équations](notions/N03-calcul-algebrique-equations.md)
-- [N04 — Fonctions, registres, lectures](notions/N04-fonctions-registres-lectures.md)
-- [N05 — Taux de variation, fonctions monotones](notions/N05-taux-variation-fonctions.md)
-- [N06 — Second degré, paraboles](notions/N06-second-degre-paraboles.md)
-- [N07 — Second degré factorisé](notions/N07-second-degre-factorise.md)
-- [N08 — Suites numériques, modèles discrets](notions/N08-suites-numeriques-modeles.md)
-- [N09 — Suites arithmétiques et géométriques](notions/N09-suites-arithmetiques-geometriques.md)
-- [N10 — Évolution, seuils, Python](notions/N10-evolution-seuils-python.md)
-- [N11 — Nombre dérivé, tangentes](notions/N11-nombre-derive-tangentes.md)
-- [N12 — Fonction dérivée, polynômes](notions/N12-fonction-derivee-polynomes.md)
-- [N13 — Variations, extremums](notions/N13-variations-extremums.md)
-- [N14 — Synthèse d'analyse, gestion](notions/N14-synthese-analyse-gestion.md)
-- [N15 — Statistiques à deux variables](notions/N15-statistiques-deux-variables.md)
-- [N16 — Ajustement affine](notions/N16-ajustement-affine.md)
-- [N17 — Probabilités conditionnelles](notions/N17-probabilites-conditionnelles.md)
-- [N18 — Bernoulli, arbres](notions/N18-bernoulli-arbres.md)
-- [N19 — Variables aléatoires, espérance](notions/N19-variables-aleatoires-esperance.md)
-- [N20 — Synthèse annuelle, épreuve anticipée](notions/N20-synthese-annuelle-epreuve.md)
+- [N01 — Rentrée, données, logique et automatismes](notions/N01-rentree-donnees-logique.md) [parcours guidé](notions/N01-rentree-donnees-logique.md#parcours-guide){: .maths-parcours-tag }
+- [N02 — Proportions, pourcentages et taux d’évolution](notions/N02-proportions-pourcentages-evolutions.md) [parcours guidé](notions/N02-proportions-pourcentages-evolutions.md#parcours-guide){: .maths-parcours-tag }
+- [N03 — Calcul algébrique, équations et signes](notions/N03-calcul-algebrique-equations.md) [parcours guidé](notions/N03-calcul-algebrique-equations.md#parcours-guide){: .maths-parcours-tag }
+- [N04 — Fonctions : registres et lectures graphiques](notions/N04-fonctions-registres-lectures.md) [parcours guidé](notions/N04-fonctions-registres-lectures.md#parcours-guide){: .maths-parcours-tag }
+- [N05 — Taux de variation et fonctions monotones](notions/N05-taux-variation-fonctions.md) [parcours guidé](notions/N05-taux-variation-fonctions.md#parcours-guide){: .maths-parcours-tag }
+- [N06 — Fonctions du second degré : paraboles et formes simples](notions/N06-second-degre-paraboles.md) [parcours guidé](notions/N06-second-degre-paraboles.md#parcours-guide){: .maths-parcours-tag }
+- [N07 — Second degré factorisé : racines, signe et problèmes](notions/N07-second-degre-factorise.md) [parcours guidé](notions/N07-second-degre-factorise.md#parcours-guide){: .maths-parcours-tag }
+- [N08 — Suites numériques : modèles discrets](notions/N08-suites-numeriques-modeles.md) [parcours guidé](notions/N08-suites-numeriques-modeles.md#parcours-guide){: .maths-parcours-tag }
+- [N09 — Suites arithmétiques et géométriques](notions/N09-suites-arithmetiques-geometriques.md) [parcours guidé](notions/N09-suites-arithmetiques-geometriques.md#parcours-guide){: .maths-parcours-tag }
+- [N10 — Modèles d’évolution, seuils, tableur et Python](notions/N10-evolution-seuils-python.md)
+- [N11 — Nombre dérivé : sécantes, tangentes, interprétation](notions/N11-nombre-derive-tangentes.md) [parcours guidé](notions/N11-nombre-derive-tangentes.md#parcours-guide){: .maths-parcours-tag }
+- [N12 — Fonction dérivée et polynômes de degré au plus 3](notions/N12-fonction-derivee-polynomes.md)
+- [N13 — Variations et extremums par dérivation](notions/N13-variations-extremums.md)
+- [N14 — Synthèse d’analyse et problèmes de gestion](notions/N14-synthese-analyse-gestion.md)
+- [N15 — Statistiques à deux variables : nuages et point moyen](notions/N15-statistiques-deux-variables.md) [parcours guidé](notions/N15-statistiques-deux-variables.md#parcours-guide){: .maths-parcours-tag }
+- [N16 — Ajustement affine, interpolation et extrapolation](notions/N16-ajustement-affine.md) [parcours guidé](notions/N16-ajustement-affine.md#parcours-guide){: .maths-parcours-tag }
+- [N17 — Probabilités conditionnelles et indépendance](notions/N17-probabilites-conditionnelles.md) [parcours guidé](notions/N17-probabilites-conditionnelles.md#parcours-guide){: .maths-parcours-tag }
+- [N18 — Épreuves indépendantes de Bernoulli et arbres](notions/N18-bernoulli-arbres.md)
+- [N19 — Variables aléatoires, espérance et simulation](notions/N19-variables-aleatoires-esperance.md)
+- [N20 — Synthèse annuelle et préparation à l’épreuve anticipée](notions/N20-synthese-annuelle-epreuve.md)
