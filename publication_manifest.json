@@ -222,6 +222,12 @@
       ],
       "automatismes": [
         "AUTOMATISMES_N11_NOMBRE_DERIVE_SECANTES_TANGENTES_INTERPRETATION.pdf"
+      ],
+      "parcours": [
+        "PARCOURS_GUIDE_N11_FICHE_1.pdf",
+        "PARCOURS_GUIDE_N11_FICHE_2.pdf",
+        "PARCOURS_GUIDE_N11_FICHE_3.pdf",
+        "PARCOURS_GUIDE_N11_FICHE_4.pdf"
       ]
     },
     "N12": {
@@ -283,6 +289,12 @@
       ],
       "automatismes": [
         "AUTOMATISMES_N16_AJUSTEMENT_AFFINE_INTERPOLATION_EXTRAPOLATION.pdf"
+      ],
+      "parcours": [
+        "PARCOURS_GUIDE_N16_FICHE_1.pdf",
+        "PARCOURS_GUIDE_N16_FICHE_2.pdf",
+        "PARCOURS_GUIDE_N16_FICHE_3.pdf",
+        "PARCOURS_GUIDE_N16_FICHE_4.pdf"
       ]
     },
     "N17": {
