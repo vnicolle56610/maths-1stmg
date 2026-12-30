@@ -28,6 +28,11 @@ Une série statistique à deux variables met en relation deux grandeurs observé
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="#parcours-guide">
+      <strong>Je reprends les bases</strong>
+      <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
+      <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 </nav>
 <!-- CHOIX-RESSOURCES:END -->
@@ -54,6 +59,21 @@ Une série statistique à deux variables met en relation deux grandeurs observé
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N15 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N15-statistiques-deux-variables.md)
 <!-- AUTOMATISMES-WEB:END -->
+
+<!-- PARCOURS-GUIDE:START -->
+### Parcours guidé
+
+Des fiches pour reprendre la notion en autonomie : à la maison, après une absence ou avant une évaluation. Chaque bloc commence par un **exemple résolu**. Les réponses sont imprimées **à l'envers** dans les cadres « Je vérifie » : répondre d'abord, retourner la feuille ensuite.
+
+**Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
+
+- 📝 [Fiche 1 — Lire et construire un nuage](../parcours-guide/PARCOURS_GUIDE_N15_FICHE_1.pdf)
+- 📝 [Fiche 2 — Décrire un nuage](../parcours-guide/PARCOURS_GUIDE_N15_FICHE_2.pdf)
+- 📝 [Fiche 3 — Calculer et utiliser le point moyen](../parcours-guide/PARCOURS_GUIDE_N15_FICHE_3.pdf)
+- 📝 [Fiche passerelle — Étudier une série](../parcours-guide/PARCOURS_GUIDE_N15_FICHE_4.pdf)
+
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+<!-- PARCOURS-GUIDE:END -->
 
 ## Notions essentielles
 
