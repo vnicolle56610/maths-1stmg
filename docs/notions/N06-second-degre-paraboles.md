@@ -28,6 +28,11 @@ Une fonction du second degré se reconnaît souvent à sa parabole. Les ressourc
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="#parcours-guide">
+      <strong>Je reprends les bases</strong>
+      <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
+      <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 </nav>
 <!-- CHOIX-RESSOURCES:END -->
@@ -54,6 +59,21 @@ Une fonction du second degré se reconnaît souvent à sa parabole. Les ressourc
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N06 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N06-second-degre-paraboles.md)
 <!-- AUTOMATISMES-WEB:END -->
+
+<!-- PARCOURS-GUIDE:START -->
+### Parcours guidé
+
+Des fiches pour reprendre la notion en autonomie : à la maison, après une absence ou avant une évaluation. Chaque bloc commence par un **exemple résolu**. Les réponses sont imprimées **à l'envers** dans les cadres « Je vérifie » : répondre d'abord, retourner la feuille ensuite.
+
+**Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
+
+- 📝 [Fiche 1 — Reconnaître une parabole](../parcours-guide/PARCOURS_GUIDE_N06_FICHE_1.pdf) : Calculer des carrés et des images ; reconnaître une fonction du second degré, l'orientation de sa parabole, son axe, son sommet et son extremum.
+- 📝 [Fiche 2 — Sommet et symétrie](../parcours-guide/PARCOURS_GUIDE_N06_FICHE_2.pdf) : Lire le sommet dans a(x-h)²+k, construire un tableau de variations, utiliser la symétrie et tracer une parabole.
+- 📝 [Fiche 3 — Axe et bénéfice](../parcours-guide/PARCOURS_GUIDE_N06_FICHE_3.pdf) : Trouver l'axe et le sommet d'une forme factorisée donnée, associer une expression à une courbe et interpréter un extremum.
+- 📝 [Fiche passerelle — Choisir une méthode](../parcours-guide/PARCOURS_GUIDE_N06_FICHE_4.pdf) : Choisir l'écriture utile, réfuter une erreur sur le sommet et décider seul d'une méthode pour retrouver le travail commun.
+
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+<!-- PARCOURS-GUIDE:END -->
 
 ## Notions essentielles
 
