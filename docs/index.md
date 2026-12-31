@@ -4,121 +4,140 @@ hide:
   - toc
 ---
 
-<div class="maths-home">
+<!--
+Zones AUTO-… : régénérées à chaque publication (scripts/generer_nouveautes.py et
+scripts/accueil_notions.py), ne pas les modifier à la main. L'ancre
+« acces-rapide » est utilisée par d'autres pages : ne pas la renommer.
+-->
 
-<section class="maths-brand">
+<div class="ma">
+<section class="ma-hero">
   <div>
-    <p class="maths-eyebrow">Mathématiques</p>
-    <h1>Première STMG</h1>
-    <p>Comprendre, s’entraîner et préparer l’épreuve anticipée.</p>
-  </div>
-</section>
-
-<section class="maths-hero">
-  <div>
-    <h2>Comprendre, s'entraîner, progresser.</h2>
-    <p>Toutes les ressources de Première STMG, en accès libre : cours, TD, automatismes en ligne, parcours guidés, devoirs blancs et corrigés. Choisissez une notion et avancez à votre rythme.</p>
+    <p class="maths-eyebrow">Mathématiques · Première STMG</p>
+    <h1>Bienvenue&nbsp;! On fait des maths&nbsp;?</h1>
+    <p>Je suis Vincent Nicolle, professeur au lycée Benjamin Franklin. Je partage ici mes cours, mes exercices et leurs corrigés, en accès libre. Prenez ce qui vous est utile, à votre rythme.</p>
     <div class="maths-actions">
       <a class="maths-button" href="#acces-rapide">Choisir une notion</a>
       <a class="maths-link-button" href="automatismes/">S'entraîner en ligne →</a>
     </div>
   </div>
-  <div class="maths-illustration">
-    <img src="assets/images/hero_bureau_maths-960.webp" srcset="assets/images/hero_bureau_maths-480.webp 480w, assets/images/hero_bureau_maths-960.webp 960w" sizes="(max-width: 640px) 112px, (max-width: 1000px) 42vw, 520px" width="1536" height="1024" loading="lazy" decoding="async" alt="Cahier de mathématiques ouvert avec formules et instruments de géométrie">
-  </div>
+  <figure class="ma-figure">
+    <svg id="ma-graphe" data-figure="evolution" viewBox="0 0 420 270" aria-label="Évolution d'un capital de 100 euros pendant dix ans">
+      <g id="ma-grille"></g><path id="ma-courbe"/><path id="ma-tangente"/>
+      <circle id="ma-halo" r="17"/><circle id="ma-point" r="8" tabindex="0" role="slider" aria-label="Capital au bout de dix ans"/>
+    </svg>
+    <figcaption><span>Déplacez le point&nbsp;!</span><output id="ma-lecture"></output></figcaption>
+  </figure>
 </section>
 
 <a class="maths-classes-link" href="mes-classes/">
   <span aria-hidden="true">🎒</span>
-  <span><strong>Élève de M. Nicolle au lycée Franklin ?</strong> Travail en cours, fiches de séance et prochaine évaluation : ouvrir <u>Mes classes</u>.</span>
+  <span><strong>Élève de M. Nicolle au lycée Franklin ?</strong> Votre travail en cours est dans <u>Mes classes</u>.</span>
   <span aria-hidden="true">→</span>
 </a>
 
-<section class="maths-ways" aria-labelledby="comment-travailler">
-  <h2 id="comment-travailler">Comment travailler avec ce site ?</h2>
-  <div class="maths-ways-grid">
-    <div class="maths-way">
-      <h3>Je découvre ou je revois une notion</h3>
-      <p>Lire le cours, puis faire les premiers exercices du TD. Les corrigés publiés servent à se vérifier, après avoir cherché.</p>
-      <a href="#acces-rapide">Choisir une notion →</a>
-      <a href="progression/">Voir la progression de l'année →</a>
-    </div>
-    <div class="maths-way maths-way--parcours">
-      <h3>Je bloque, ou je veux reprendre pas à pas : le parcours guidé</h3>
-      <p>Des fiches à faire seul : un exemple résolu, des questions de difficulté progressive et les réponses pour se vérifier.</p>
-      <p>Dernière question d'un bloc réussie sans aide ? Passer au bloc suivant. Sinon, lire l'exemple et faire tout le bloc.</p>
-      <a href="notions/N06-second-degre-paraboles/#parcours-guide">Voir un exemple : le second degré →</a>
-    </div>
-    <div class="maths-way">
-      <h3>Je m'entretiens ou je prépare une évaluation</h3>
-      <p>Quelques minutes d'automatismes en ligne, régulièrement. Avant un contrôle, un devoir blanc en temps limité, puis son corrigé.</p>
-      <a href="automatismes/">Automatismes →</a>
-      <a href="preparer-evaluation/">Devoirs blancs →</a>
-    </div>
+<section class="ma-jour">
+  <div class="ma-jour-titre"><h2>La question du jour</h2><p id="ma-date"></p><button type="button" id="ma-autre">Une autre question</button></div>
+  <div>
+<!-- AUTO-QUESTIONS:START -->
+<div class="ma-q"><p class="ma-enonce">Un prix baisse de <span class="ma-colle"><span class="arithmatex">\(20\,\%\)</span>,</span> puis augmente de <span class="ma-colle"><span class="arithmatex">\(25\,\%\)</span>.</span> Quel est le taux d'évolution global ?</p><details><summary>Voir la réponse</summary><p><span class="ma-colle"><span class="arithmatex">\(0\,\%\)</span>,</span> car <span class="ma-colle"><span class="arithmatex">\(0{,}8\times1{,}25=1\)</span> :</span> le prix est revenu à sa valeur de départ.</p><a href="notions/N02-proportions-pourcentages-evolutions/">Revoir : Proportions, pourcentages et taux d’évolution →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Une suite vérifie <span class="arithmatex">\(u(0)=50\)</span> et <span class="ma-colle"><span class="arithmatex">\(u(n+1)=u(n)+8\)</span>.</span> Calculer <span class="ma-colle"><span class="arithmatex">\(u(2)\)</span>.</span></p><details><summary>Voir la réponse</summary><p><span class="ma-colle"><span class="arithmatex">\(u(1)=58\)</span>,</span> puis <span class="ma-colle"><span class="arithmatex">\(u(2)=66\)</span>.</span></p><a href="notions/N08-suites-numeriques-modeles/">Revoir : Suites numériques : modèles discrets →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Donner les coordonnées du sommet de la parabole d'équation <span class="ma-colle"><span class="arithmatex">\(y=x^2+5\)</span>.</span></p><details><summary>Voir la réponse</summary><p><span class="ma-colle"><span class="arithmatex">\((0\,;5)\)</span>.</span></p><a href="notions/N06-second-degre-paraboles/">Revoir : Fonctions du second degré : paraboles et formes simples →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">On donne <span class="arithmatex">\(P(A)=0{,}7\)</span> et <span class="ma-colle"><span class="arithmatex">\(P_A(B)=0{,}2\)</span>.</span> Calculer <span class="ma-colle"><span class="arithmatex">\(P(A\cap B)\)</span>.</span></p><details><summary>Voir la réponse</summary><p><span class="ma-colle"><span class="arithmatex">\(P(A\cap B)=0{,}7\times0{,}2=0{,}14\)</span>.</span></p><a href="notions/N17-probabilites-conditionnelles/">Revoir : Probabilités conditionnelles et indépendance →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Une clientèle compte <span class="arithmatex">\(300\)</span> personnes et augmente de <span class="arithmatex">\(50\)</span> personnes par mois. Au bout de combien de mois dépasse-t-elle <span class="arithmatex">\(500\)</span> personnes ?</p><details><summary>Voir la réponse</summary><p>Au bout de <span class="arithmatex">\(5\)</span> mois : <span class="arithmatex">\(300+50\times4=500\)</span> et <span class="ma-colle"><span class="arithmatex">\(300+50\times5=550\)</span>.</span></p><a href="notions/N10-evolution-seuils-python/">Revoir : Modèles d’évolution, seuils, tableur et Python →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Donner les racines de la fonction <span class="arithmatex">\(P\)</span> définie par <span class="ma-colle"><span class="arithmatex">\(P(x)=-2(x+3)(x-1)\)</span>.</span></p><details><summary>Voir la réponse</summary><p><span class="arithmatex">\(-3\)</span> et <span class="ma-colle"><span class="arithmatex">\(1\)</span>.</span></p><a href="notions/N07-second-degre-factorise/">Revoir : Second degré factorisé : racines, signe et problèmes →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">La fonction <span class="arithmatex">\(p\)</span> est définie sur <span class="arithmatex">\(\mathbb R\)</span> par <span class="ma-colle"><span class="arithmatex">\(p(x)=4x^3-2x^2+7\)</span>.</span> Calculer <span class="ma-colle"><span class="arithmatex">\(p'(x)\)</span>.</span></p><details><summary>Voir la réponse</summary><p><span class="ma-colle"><span class="arithmatex">\(p'(x)=12x^2-4x\)</span>.</span></p><a href="notions/N12-fonction-derivee-polynomes/">Revoir : Fonction dérivée et polynômes de degré au plus 3 →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Des données vont de 2019 à 2024. Prévoir la valeur de 2027, est-ce une interpolation ou une extrapolation ?</p><details><summary>Voir la réponse</summary><p>Une extrapolation : 2027 est en dehors de la période observée.</p><a href="notions/N16-ajustement-affine/">Revoir : Ajustement affine, interpolation et extrapolation →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Pour quelles valeurs de <span class="arithmatex">\(x\)</span> a-t-on <span class="ma-colle"><span class="arithmatex">\(3x-6&gt;0\)</span> ?</span></p><details><summary>Voir la réponse</summary><p>Pour <span class="ma-colle"><span class="arithmatex">\(x&gt;2\)</span>,</span> c'est-à-dire <span class="ma-colle"><span class="arithmatex">\(x\in\,]2\,;+\infty[\)</span>.</span></p><a href="notions/N03-calcul-algebrique-equations/">Revoir : Calcul algébrique, équations et signes →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">On répète trois fois, de façon indépendante, une épreuve de probabilité de succès <span class="ma-colle"><span class="arithmatex">\(0{,}3\)</span>.</span> Quelle est la probabilité d'obtenir trois succès ?</p><details><summary>Voir la réponse</summary><p><span class="ma-colle"><span class="arithmatex">\(0{,}3^3=0{,}027\)</span>.</span></p><a href="notions/N18-bernoulli-arbres/">Revoir : Épreuves indépendantes de Bernoulli et arbres →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Un prix augmente de <span class="ma-colle"><span class="arithmatex">\(5\,\%\)</span>,</span> puis baisse de <span class="ma-colle"><span class="arithmatex">\(5\,\%\)</span>.</span> Retrouve-t-on le prix de départ ?</p><details><summary>Voir la réponse</summary><p>Non : <span class="ma-colle"><span class="arithmatex">\(1{,}05\times0{,}95=0{,}9975\)</span>.</span> Le prix a baissé de <span class="ma-colle"><span class="arithmatex">\(0{,}25\,\%\)</span>.</span></p><a href="notions/N02-proportions-pourcentages-evolutions/">Revoir : Proportions, pourcentages et taux d’évolution →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Une suite arithmétique vérifie <span class="arithmatex">\(u(0)=12\)</span> et a pour raison <span class="ma-colle"><span class="arithmatex">\(5\)</span>.</span> Calculer <span class="ma-colle"><span class="arithmatex">\(u(4)\)</span>.</span></p><details><summary>Voir la réponse</summary><p><span class="ma-colle"><span class="arithmatex">\(u(4)=12+4\times5=32\)</span>.</span></p><a href="notions/N09-suites-arithmetiques-geometriques/">Revoir : Suites arithmétiques et géométriques →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">La tangente à la courbe de <span class="arithmatex">\(f\)</span> au point d'abscisse <span class="arithmatex">\(0\)</span> est horizontale. Donner <span class="ma-colle"><span class="arithmatex">\(f'(0)\)</span>.</span></p><details><summary>Voir la réponse</summary><p><span class="ma-colle"><span class="arithmatex">\(f'(0)=0\)</span>.</span></p><a href="notions/N11-nombre-derive-tangentes/">Revoir : Nombre dérivé : sécantes, tangentes, interprétation →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">La fonction <span class="arithmatex">\(f\)</span> est définie sur <span class="arithmatex">\([0\,;10]\)</span> par <span class="ma-colle"><span class="arithmatex">\(f(x)=-x^2+12x-20\)</span>.</span> En quelle valeur atteint-elle son maximum ?</p><details><summary>Voir la réponse</summary><p>En <span class="ma-colle"><span class="arithmatex">\(6\)</span> :</span> <span class="arithmatex">\(f'(x)=-2x+12\)</span> s'annule en <span class="ma-colle"><span class="arithmatex">\(6\)</span>,</span> en étant positif avant et négatif après.</p><a href="notions/N14-synthese-analyse-gestion/">Revoir : Synthèse d’analyse et problèmes de gestion →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Déterminer l'intersection des intervalles <span class="arithmatex">\([-1\,;4]\)</span> et <span class="ma-colle"><span class="arithmatex">\([2\,;6]\)</span>.</span></p><details><summary>Voir la réponse</summary><p><span class="ma-colle"><span class="arithmatex">\([2\,;4]\)</span> :</span> les nombres communs aux deux intervalles.</p><a href="notions/N01-rentree-donnees-logique/">Revoir : Rentrée, données, logique et automatismes →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Comment appelle-t-on un point très éloigné du reste d'un nuage ?</p><details><summary>Voir la réponse</summary><p>Un point atypique.</p><a href="notions/N15-statistiques-deux-variables/">Revoir : Statistiques à deux variables : nuages et point moyen →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Une variable aléatoire suit une loi de Bernoulli de paramètre <span class="ma-colle"><span class="arithmatex">\(0{,}7\)</span>.</span> Quelle est son espérance ?</p><details><summary>Voir la réponse</summary><p><span class="ma-colle"><span class="arithmatex">\(0{,}7\)</span>.</span></p><a href="notions/N19-variables-aleatoires-esperance/">Revoir : Variables aléatoires, espérance et simulation →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Sur un intervalle, tous les taux de variation d'une fonction sont négatifs. Comment varie-t-elle ?</p><details><summary>Voir la réponse</summary><p>Elle est décroissante sur cet intervalle.</p><a href="notions/N05-taux-variation-fonctions/">Revoir : Taux de variation et fonctions monotones →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Une suite géométrique vérifie <span class="arithmatex">\(v(0)=50\)</span> et a pour raison <span class="ma-colle"><span class="arithmatex">\(1{,}1\)</span>.</span> Calculer <span class="ma-colle"><span class="arithmatex">\(v(1)\)</span>.</span></p><details><summary>Voir la réponse</summary><p><span class="ma-colle"><span class="arithmatex">\(v(1)=50\times1{,}1=55\)</span>.</span></p><a href="notions/N20-synthese-annuelle-epreuve/">Revoir : Synthèse annuelle et préparation à l’épreuve anticipée →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Un coût est donné par <span class="ma-colle"><span class="arithmatex">\(C(x)=5x+120\)</span>.</span> Pour quelle valeur de <span class="arithmatex">\(x\)</span> est-il égal à <span class="ma-colle"><span class="arithmatex">\(220\)</span> ?</span></p><details><summary>Voir la réponse</summary><p><span class="ma-colle"><span class="arithmatex">\(20\)</span>,</span> car <span class="ma-colle"><span class="arithmatex">\(5\times20+120=220\)</span>.</span></p><a href="notions/N04-fonctions-registres-lectures/">Revoir : Fonctions : registres et lectures graphiques →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Une fonction est croissante sur <span class="ma-colle"><span class="arithmatex">\([0\,;3]\)</span>,</span> puis décroissante sur <span class="ma-colle"><span class="arithmatex">\([3\,;8]\)</span>.</span> Que se passe-t-il en <span class="ma-colle"><span class="arithmatex">\(3\)</span> ?</span></p><details><summary>Voir la réponse</summary><p>Elle y atteint son maximum.</p><a href="notions/N13-variations-extremums/">Revoir : Variations et extremums par dérivation →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Sur trois épreuves, combien de chemins de l'arbre donnent exactement deux succès ?</p><details><summary>Voir la réponse</summary><p>Trois : <span class="ma-colle"><span class="arithmatex">\(SSE\)</span>,</span> <span class="arithmatex">\(SES\)</span> et <span class="ma-colle"><span class="arithmatex">\(ESS\)</span>.</span></p><a href="notions/N18-bernoulli-arbres/">Revoir : Épreuves indépendantes de Bernoulli et arbres →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Une suite est définie par <span class="ma-colle"><span class="arithmatex">\(u(n)=20+5n\)</span>.</span> À partir de quel rang a-t-on <span class="ma-colle"><span class="arithmatex">\(u(n)&gt;50\)</span> ?</span></p><details><summary>Voir la réponse</summary><p>À partir du rang <span class="ma-colle"><span class="arithmatex">\(7\)</span> :</span> <span class="arithmatex">\(u(6)=50\)</span> et <span class="ma-colle"><span class="arithmatex">\(u(7)=55\)</span>.</span></p><a href="notions/N10-evolution-seuils-python/">Revoir : Modèles d’évolution, seuils, tableur et Python →</a></details></div>
+<div class="ma-q" hidden><p class="ma-enonce">Un bénéfice est donné sur <span class="arithmatex">\([0\,;20]\)</span> par <span class="ma-colle"><span class="arithmatex">\(B(x)=(x-4)(20-x)\)</span>.</span> Pour quelles valeurs de <span class="arithmatex">\(x\)</span> est-il strictement positif ?</p><details><summary>Voir la réponse</summary><p>Pour <span class="arithmatex">\(x\)</span> dans <span class="ma-colle"><span class="arithmatex">\(]4\,;20[\)</span>.</span></p><a href="notions/N07-second-degre-factorise/">Revoir : Second degré factorisé : racines, signe et problèmes →</a></details></div>
+<!-- AUTO-QUESTIONS:END -->
+</div>
+</section>
+
+<section>
+  <h2>Par où commencer ?</h2>
+  <div class="ma-voies">
+    <div><h3>Je découvre une notion</h3><p>Lire le cours, puis chercher les premiers exercices du TD.</p><a href="#acces-rapide">Choisir une notion →</a></div>
+    <div><h3>Je bloque</h3><p>Suivre un parcours guidé : un exemple résolu, des questions progressives, les réponses.</p><a href="notions/N06-second-degre-paraboles/#parcours-guide">Voir un exemple →</a></div>
+    <div><h3>Je prépare une évaluation</h3><p>S'entraîner quelques minutes par jour, puis faire un devoir blanc en temps limité.</p><a href="preparer-evaluation/">Devoirs blancs →</a></div>
   </div>
 </section>
 
+<section id="acces-rapide">
+  <h2>Les 20 notions de l'année</h2>
+  <p class="ma-sous">Les numéros suivent l'ordre du cours. <a href="progression/">Voir la progression de l'année →</a></p>
+  <!-- AUTO-NOTIONS:START -->
+<div class="ma-themes">
+<section class="ma-theme ma-algebre"><header><h3>Calculs et pourcentages</h3><p>Les bases pour toute l&#x27;année</p></header><ul>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="g" d="M4 24L60 24"/><path class="t" d="M18 24L46 24"/><path class="t" d="M22 15H18V33H22M50 15H46V33H50"/></svg><div><small>N01</small><a class="ma-lien" href="notions/N01-rentree-donnees-logique/">Rentrée, données, logique et automatismes</a><a class="ma-guide" href="notions/N01-rentree-donnees-logique/#parcours-guide">parcours guidé</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><text x="9" y="29" font-size="15">+ 20 %</text></svg><div><small>N02</small><a class="ma-lien" href="notions/N02-proportions-pourcentages-evolutions/">Proportions, pourcentages et taux d’évolution</a><a class="ma-guide" href="notions/N02-proportions-pourcentages-evolutions/#parcours-guide">parcours guidé</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><text x="6" y="28" font-size="11.5">3x + 1 = 7</text></svg><div><small>N03</small><a class="ma-lien" href="notions/N03-calcul-algebrique-equations/">Calcul algébrique, équations et signes</a><a class="ma-guide" href="notions/N03-calcul-algebrique-equations/#parcours-guide">parcours guidé</a></div></li>
+</ul></section>
+<section class="ma-theme ma-analyse"><header><h3>Fonctions</h3><p>Lire une courbe, étudier un modèle</p></header><ul>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="g" d="M4 36L60 36"/><path class="g" d="M12 41L12 3"/><path class="t" d="M13.0 20.0C14.0 18.6 14.9 17.3 15.9 16.0C16.9 14.7 17.8 13.6 18.8 12.7C19.7 11.7 20.7 11.0 21.7 10.6C22.6 10.1 23.6 9.9 24.5 10.0C25.5 10.1 26.5 10.5 27.4 11.2C28.4 11.8 29.4 12.7 30.3 13.8C31.3 14.9 32.2 16.2 33.2 17.5C34.2 18.8 35.1 20.2 36.1 21.6C37.1 22.9 38.0 24.2 39.0 25.4C40.0 26.6 40.9 27.6 41.9 28.3C42.8 29.1 43.8 29.6 44.8 29.8C45.7 30.1 46.7 30.0 47.6 29.7C48.6 29.4 49.6 28.8 50.5 28.0C51.5 27.1 52.5 26.1 53.4 24.9C54.4 23.7 55.4 22.3 56.3 21.0C57.3 19.6 58.2 18.2 59.2 16.9"/></svg><div><small>N04</small><a class="ma-lien" href="notions/N04-fonctions-registres-lectures/">Fonctions : registres et lectures graphiques</a><a class="ma-guide" href="notions/N04-fonctions-registres-lectures/#parcours-guide">parcours guidé</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="g" d="M4 36L60 36"/><path class="g" d="M12 41L12 3"/><path class="t" d="M12.0 35.0C12.9 35.0 13.8 35.0 14.8 34.9C15.7 34.8 16.6 34.7 17.5 34.5C18.4 34.4 19.4 34.2 20.3 34.0C21.2 33.7 22.1 33.5 23.1 33.1C24.0 32.8 24.9 32.5 25.8 32.1C26.7 31.7 27.7 31.3 28.6 30.8C29.5 30.4 30.4 29.8 31.3 29.3C32.3 28.8 33.2 28.2 34.1 27.6C35.0 26.9 35.9 26.3 36.9 25.6C37.8 24.9 38.7 24.2 39.6 23.4C40.5 22.6 41.5 21.8 42.4 20.9C43.3 20.1 44.2 19.2 45.2 18.3C46.1 17.3 47.0 16.4 47.9 15.4C48.8 14.4 49.8 13.3 50.7 12.2C51.6 11.1 52.5 10.0 53.4 8.9C54.4 7.7 55.3 6.5 56.2 5.3"/><path class="d" d="M20 34L55 8.7"/><circle class="p" cx="24" cy="32.8" r="2.6"/><circle class="p" cx="50" cy="13" r="2.6"/></svg><div><small>N05</small><a class="ma-lien" href="notions/N05-taux-variation-fonctions/">Taux de variation et fonctions monotones</a><a class="ma-guide" href="notions/N05-taux-variation-fonctions/#parcours-guide">parcours guidé</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="d" d="M32 3L32 42"/><path class="t" d="M11.3 6.3C12.2 8.9 13.0 11.4 13.9 13.7C14.8 16.0 15.6 18.2 16.5 20.1C17.3 22.1 18.2 23.9 19.1 25.6C19.9 27.3 20.8 28.7 21.6 30.1C22.5 31.4 23.4 32.5 24.2 33.5C25.1 34.5 26.0 35.4 26.8 36.0C27.7 36.7 28.6 37.2 29.4 37.5C30.3 37.8 31.1 38.0 32.0 38.0C32.9 38.0 33.7 37.8 34.6 37.5C35.5 37.2 36.3 36.7 37.2 36.0C38.0 35.4 38.9 34.5 39.8 33.5C40.6 32.5 41.5 31.4 42.4 30.1C43.2 28.7 44.1 27.3 44.9 25.6C45.8 23.9 46.7 22.1 47.5 20.1C48.4 18.2 49.2 16.0 50.1 13.7C51.0 11.4 51.8 8.9 52.7 6.3"/><circle class="p" cx="32" cy="38" r="2.6"/></svg><div><small>N06</small><a class="ma-lien" href="notions/N06-second-degre-paraboles/">Fonctions du second degré : paraboles et formes simples</a><a class="ma-guide" href="notions/N06-second-degre-paraboles/#parcours-guide">parcours guidé</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="g" d="M4 26L60 26"/><path class="t" d="M11.3 6.3C12.2 8.9 13.0 11.4 13.9 13.7C14.8 16.0 15.6 18.2 16.5 20.1C17.3 22.1 18.2 23.9 19.1 25.6C19.9 27.3 20.8 28.7 21.6 30.1C22.5 31.4 23.4 32.5 24.2 33.5C25.1 34.5 26.0 35.4 26.8 36.0C27.7 36.7 28.6 37.2 29.4 37.5C30.3 37.8 31.1 38.0 32.0 38.0C32.9 38.0 33.7 37.8 34.6 37.5C35.5 37.2 36.3 36.7 37.2 36.0C38.0 35.4 38.9 34.5 39.8 33.5C40.6 32.5 41.5 31.4 42.4 30.1C43.2 28.7 44.1 27.3 44.9 25.6C45.8 23.9 46.7 22.1 47.5 20.1C48.4 18.2 49.2 16.0 50.1 13.7C51.0 11.4 51.8 8.9 52.7 6.3"/><circle class="p" cx="19.3" cy="26" r="2.6"/><circle class="p" cx="44.7" cy="26" r="2.6"/></svg><div><small>N07</small><a class="ma-lien" href="notions/N07-second-degre-factorise/">Second degré factorisé : racines, signe et problèmes</a><a class="ma-guide" href="notions/N07-second-degre-factorise/#parcours-guide">parcours guidé</a></div></li>
+</ul></section>
+<section class="ma-theme ma-suites"><header><h3>Suites et évolutions</h3><p>Prévoir, étape après étape</p></header><ul>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="g" d="M4 36L60 36"/><path class="g" d="M12 41L12 3"/><circle class="p" cx="18" cy="30" r="2.6"/><circle class="p" cx="26" cy="18" r="2.6"/><circle class="p" cx="34" cy="26" r="2.6"/><circle class="p" cx="42" cy="20.5" r="2.6"/><circle class="p" cx="50" cy="24" r="2.6"/><circle class="p" cx="58" cy="22" r="2.6"/></svg><div><small>N08</small><a class="ma-lien" href="notions/N08-suites-numeriques-modeles/">Suites numériques : modèles discrets</a><a class="ma-guide" href="notions/N08-suites-numeriques-modeles/#parcours-guide">parcours guidé</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="g" d="M4 36L60 36"/><path class="g" d="M12 41L12 3"/><circle class="p" cx="18" cy="31.95" r="2.6"/><circle class="p" cx="26" cy="30.9525" r="2.6"/><circle class="p" cx="34" cy="29.007375" r="2.6"/><circle class="p" cx="42" cy="25.214381250000002" r="2.6"/><circle class="p" cx="50" cy="17.818043437500002" r="2.6"/><circle class="p" cx="58" cy="3.395184703125004" r="2.6"/></svg><div><small>N09</small><a class="ma-lien" href="notions/N09-suites-arithmetiques-geometriques/">Suites arithmétiques et géométriques</a><a class="ma-guide" href="notions/N09-suites-arithmetiques-geometriques/#parcours-guide">parcours guidé</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><text x="6" y="17" font-size="9">while u &lt; S:</text><text x="14" y="33" font-size="9">n = n + 1</text></svg><div><small>N10</small><a class="ma-lien" href="notions/N10-evolution-seuils-python/">Modèles d’évolution, seuils, tableur et Python</a></div></li>
+</ul></section>
+<section class="ma-theme ma-geometrie"><header><h3>Dérivation</h3><p>Trouver le meilleur choix</p></header><ul>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="t" d="M4.2 21.6C5.3 23.2 6.3 24.6 7.4 26.0C8.4 27.3 9.5 28.5 10.5 29.6C11.6 30.7 12.6 31.6 13.7 32.5C14.8 33.3 15.8 34.0 16.9 34.7C17.9 35.3 19.0 35.8 20.0 36.1C21.1 36.5 22.2 36.8 23.2 36.9C24.3 37.0 25.3 37.0 26.4 36.9C27.4 36.8 28.5 36.6 29.5 36.3C30.6 35.9 31.7 35.5 32.7 34.9C33.8 34.3 34.8 33.6 35.9 32.8C36.9 32.0 38.0 31.0 39.1 30.0C40.1 28.9 41.2 27.8 42.2 26.5C43.3 25.2 44.3 23.8 45.4 22.2C46.4 20.7 47.5 19.1 48.6 17.3C49.6 15.5 50.7 13.6 51.7 11.6C52.8 9.6 53.8 7.5 54.9 5.3"/><path class="d" d="M27 41L60 10.5"/><circle class="p" cx="38" cy="31" r="2.6"/></svg><div><small>N11</small><a class="ma-lien" href="notions/N11-nombre-derive-tangentes/">Nombre dérivé : sécantes, tangentes, interprétation</a><a class="ma-guide" href="notions/N11-nombre-derive-tangentes/#parcours-guide">parcours guidé</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><text x="5" y="29" font-size="11.5">f ′(x) = 2x</text></svg><div><small>N12</small><a class="ma-lien" href="notions/N12-fonction-derivee-polynomes/">Fonction dérivée et polynômes de degré au plus 3</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="t" d="M5.0 43.7C6.1 38.3 7.2 33.8 8.4 30.0C9.5 26.3 10.6 23.2 11.8 20.8C12.9 18.4 14.0 16.6 15.1 15.3C16.2 14.0 17.4 13.2 18.5 12.9C19.6 12.5 20.8 12.6 21.9 13.0C23.0 13.4 24.1 14.1 25.2 15.0C26.4 15.9 27.5 17.0 28.6 18.2C29.8 19.4 30.9 20.7 32.0 22.0C33.1 23.3 34.2 24.6 35.4 25.8C36.5 27.0 37.6 28.1 38.8 29.0C39.9 29.9 41.0 30.6 42.1 31.0C43.2 31.4 44.4 31.5 45.5 31.1C46.6 30.8 47.8 30.0 48.9 28.7C50.0 27.4 51.1 25.6 52.2 23.2C53.4 20.8 54.5 17.7 55.6 14.0C56.8 10.2 57.9 5.7 59.0 0.3"/><path class="d" d="M12 12.7L28 12.7"/><path class="d" d="M36 31.3L52 31.3"/><circle class="p" cx="20" cy="12.7" r="2.6"/><circle class="p" cx="44" cy="31.3" r="2.6"/></svg><div><small>N13</small><a class="ma-lien" href="notions/N13-variations-extremums/">Variations et extremums par dérivation</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="g" d="M4 36L60 36"/><path class="g" d="M12 41L12 3"/><path class="t" d="M15.0 35.5C15.9 33.3 16.8 31.2 17.6 29.3C18.5 27.3 19.4 25.5 20.2 23.9C21.1 22.2 22.0 20.7 22.9 19.3C23.8 18.0 24.6 16.7 25.5 15.6C26.4 14.5 27.2 13.5 28.1 12.7C29.0 11.9 29.9 11.2 30.8 10.7C31.6 10.1 32.5 9.7 33.4 9.4C34.2 9.1 35.1 9.0 36.0 9.0C36.9 9.0 37.8 9.1 38.6 9.4C39.5 9.7 40.4 10.1 41.2 10.7C42.1 11.2 43.0 11.9 43.9 12.7C44.8 13.5 45.6 14.5 46.5 15.6C47.4 16.7 48.2 18.0 49.1 19.3C50.0 20.7 50.9 22.2 51.8 23.9C52.6 25.5 53.5 27.3 54.4 29.3C55.2 31.2 56.1 33.3 57.0 35.5"/><circle class="p" cx="36" cy="9" r="2.6"/><path class="d" d="M36 9L36 36"/></svg><div><small>N14</small><a class="ma-lien" href="notions/N14-synthese-analyse-gestion/">Synthèse d’analyse et problèmes de gestion</a></div></li>
+</ul></section>
+<section class="ma-theme ma-probas"><header><h3>Statistiques et probabilités</h3><p>Ajuster, estimer, décider</p></header><ul>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="g" d="M4 36L60 36"/><path class="g" d="M12 41L12 3"/><circle class="p" cx="18" cy="31" r="2.3"/><circle class="p" cx="24" cy="26" r="2.3"/><circle class="p" cx="29" cy="28" r="2.3"/><circle class="p" cx="35" cy="20" r="2.3"/><circle class="p" cx="41" cy="22" r="2.3"/><circle class="p" cx="47" cy="13" r="2.3"/><circle class="p" cx="53" cy="12" r="2.3"/></svg><div><small>N15</small><a class="ma-lien" href="notions/N15-statistiques-deux-variables/">Statistiques à deux variables : nuages et point moyen</a><a class="ma-guide" href="notions/N15-statistiques-deux-variables/#parcours-guide">parcours guidé</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="g" d="M4 36L60 36"/><path class="g" d="M12 41L12 3"/><circle class="p" cx="18" cy="31" r="2.1"/><circle class="p" cx="26" cy="25" r="2.1"/><circle class="p" cx="33" cy="24" r="2.1"/><circle class="p" cx="41" cy="16" r="2.1"/><circle class="p" cx="49" cy="14" r="2.1"/><path class="d" d="M12 34L58 8"/></svg><div><small>N16</small><a class="ma-lien" href="notions/N16-ajustement-affine/">Ajustement affine, interpolation et extrapolation</a><a class="ma-guide" href="notions/N16-ajustement-affine/#parcours-guide">parcours guidé</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="t" d="M6 22L28 11"/><path class="t" d="M6 22L28 33"/><path class="t" d="M28 11L54 5"/><path class="t" d="M28 11L54 17"/><path class="t" d="M28 33L54 27"/><path class="t" d="M28 33L54 39"/></svg><div><small>N17</small><a class="ma-lien" href="notions/N17-probabilites-conditionnelles/">Probabilités conditionnelles et indépendance</a><a class="ma-guide" href="notions/N17-probabilites-conditionnelles/#parcours-guide">parcours guidé</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><path class="t" d="M6 22L28 11"/><path class="t" d="M6 22L28 33"/><path class="t" d="M28 11L54 5"/><path class="t" d="M28 11L54 17"/><path class="t" d="M28 33L54 27"/><path class="t" d="M28 33L54 39"/><circle class="p" cx="28" cy="11" r="2.4"/><circle class="p" cx="28" cy="33" r="2.4"/><circle class="p" cx="54" cy="5" r="2"/><circle class="p" cx="54" cy="17" r="2"/><circle class="p" cx="54" cy="27" r="2"/><circle class="p" cx="54" cy="39" r="2"/></svg><div><small>N18</small><a class="ma-lien" href="notions/N18-bernoulli-arbres/">Épreuves indépendantes de Bernoulli et arbres</a></div></li>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><rect class="b" x="10" y="30" width="6.5" height="7"/><rect class="b" x="19" y="19" width="6.5" height="18"/><rect class="b" x="28" y="7" width="6.5" height="30"/><rect class="b" x="37" y="19" width="6.5" height="18"/><rect class="b" x="46" y="30" width="6.5" height="7"/><path class="g" d="M4 37L60 37"/></svg><div><small>N19</small><a class="ma-lien" href="notions/N19-variables-aleatoires-esperance/">Variables aléatoires, espérance et simulation</a></div></li>
+</ul></section>
+<section class="ma-theme ma-outils"><header><h3>Bilan</h3><p>Préparer l&#x27;épreuve anticipée</p></header><ul>
+<li class="ma-tuile"><svg viewBox="0 0 64 44" aria-hidden="true"><circle class="t" cx="16" cy="9" r="4"/><path class="g" d="M26 9L54 9"/><circle class="t" cx="16" cy="22" r="4"/><path class="g" d="M26 22L54 22"/><circle class="t" cx="16" cy="35" r="4"/><path class="g" d="M26 35L54 35"/><path class="t" d="M13.5 9L15.5 11L19 6.5M13.5 22L15.5 24L19 19.5"/></svg><div><small>N20</small><a class="ma-lien" href="notions/N20-synthese-annuelle-epreuve/">Synthèse annuelle et préparation à l’épreuve anticipée</a></div></li>
+</ul></section>
+</div>
+<!-- AUTO-NOTIONS:END -->
+</section>
+
+<section class="ma-bas">
 <!-- AUTO-NEWS:START -->
 <!-- Zone régénérée par scripts/generer_nouveautes.py : ne pas modifier à la main. -->
-<section class="maths-news maths-news--single">
-  <div class="maths-news-box">
-    <h3>🆕 Nouveautés</h3>
+<div>
+    <h2>Quoi de neuf ?</h2>
     <ul class="maths-news-list">
       <li><span class="maths-news-date">07/12</span><span><strong>Automatismes conformes à l&#x27;épreuve anticipée de juin 2027</strong> : selon les dernières directives (note de service du 17 septembre 2026), la série D de chaque notion (N01 à N20) se fait désormais en réponses courtes, sans QCM ni calculatrice, seul le résultat comptant — <a href="automatismes/">S&#x27;entraîner en ligne</a></span></li>
-      <li><span class="maths-news-date">30/12</span><span><strong>Parcours guidés</strong> : <a href="notions/N06-second-degre-paraboles/#parcours-guide">N06</a> à <a href="notions/N09-suites-arithmetiques-geometriques/#parcours-guide">N09</a> · <a href="notions/N11-nombre-derive-tangentes/#parcours-guide">N11</a> · <a href="notions/N15-statistiques-deux-variables/#parcours-guide">N15</a> à <a href="notions/N17-probabilites-conditionnelles/#parcours-guide">N17</a></span></li>
+      <li><span class="maths-news-date">30/12</span><span><strong>Parcours guidés</strong> : <a href="notions/N06-second-degre-paraboles/#parcours-guide">Fonctions du second degré</a> · <a href="notions/N07-second-degre-factorise/#parcours-guide">Second degré factorisé</a> · <a href="notions/N08-suites-numeriques-modeles/#parcours-guide">Suites numériques</a> · <a href="#acces-rapide">et 5 autres</a></span></li>
       <li><span class="maths-news-date">15/12</span><span><strong>Corrigé du devoir blanc MT3</strong> — <a href="preparer-evaluation/">Préparer une évaluation</a></span></li>
-      <li><span class="maths-news-date">15/12</span><span><strong>Corrigés des parcours guidés</strong> : <a href="notions/N04-fonctions-registres-lectures/#parcours-guide">N04</a> · <a href="notions/N05-taux-variation-fonctions/#parcours-guide">N05</a></span></li>
     </ul>
-  </div>
-</section>
-<!-- AUTO-NEWS:END -->
-
-<section class="maths-footer-row">
-  <div class="maths-note">
-    <span class="maths-note-icon">📅</span>
-    <div>
-      <strong>À ne pas manquer.</strong><br>
-      Les ressources sont mises à jour progressivement. En cas d'absence, commencez par consulter la notion travaillée, puis récupérez le cours et le TD associés.
-    </div>
-  </div>
-  <div class="maths-quote">
-    <blockquote>
-      « Les mathématiques ne sont pas une question de talent, mais de méthode et de persévérance. »
-      <cite>— Claire Voisin</cite>
-    </blockquote>
-    <span class="maths-quote-icon">💡</span>
-  </div>
-</section>
-
-<p class="maths-site-footer">Lycée Franklin — Académie de Rennes · Mathématiques Première STMG · Année scolaire 2026-2027</p>
-
 </div>
-
-## Accès rapide
-
-<!--
-Les liens vers les notions de l'année sont ajoutés ou complétés par les scripts de publication.
-Ne pas supprimer le titre "## Accès rapide" : il sert de point d'ancrage aux scripts.
--->
-
-- [Progression visuelle](progression.md)
-- [N01 — Rentrée, données, logique et automatismes](notions/N01-rentree-donnees-logique.md) [parcours guidé](notions/N01-rentree-donnees-logique.md#parcours-guide){: .maths-parcours-tag }
-- [N02 — Proportions, pourcentages et taux d’évolution](notions/N02-proportions-pourcentages-evolutions.md) [parcours guidé](notions/N02-proportions-pourcentages-evolutions.md#parcours-guide){: .maths-parcours-tag }
-- [N03 — Calcul algébrique, équations et signes](notions/N03-calcul-algebrique-equations.md) [parcours guidé](notions/N03-calcul-algebrique-equations.md#parcours-guide){: .maths-parcours-tag }
-- [N04 — Fonctions : registres et lectures graphiques](notions/N04-fonctions-registres-lectures.md) [parcours guidé](notions/N04-fonctions-registres-lectures.md#parcours-guide){: .maths-parcours-tag }
-- [N05 — Taux de variation et fonctions monotones](notions/N05-taux-variation-fonctions.md) [parcours guidé](notions/N05-taux-variation-fonctions.md#parcours-guide){: .maths-parcours-tag }
-- [N06 — Fonctions du second degré : paraboles et formes simples](notions/N06-second-degre-paraboles.md) [parcours guidé](notions/N06-second-degre-paraboles.md#parcours-guide){: .maths-parcours-tag }
-- [N07 — Second degré factorisé : racines, signe et problèmes](notions/N07-second-degre-factorise.md) [parcours guidé](notions/N07-second-degre-factorise.md#parcours-guide){: .maths-parcours-tag }
-- [N08 — Suites numériques : modèles discrets](notions/N08-suites-numeriques-modeles.md) [parcours guidé](notions/N08-suites-numeriques-modeles.md#parcours-guide){: .maths-parcours-tag }
-- [N09 — Suites arithmétiques et géométriques](notions/N09-suites-arithmetiques-geometriques.md) [parcours guidé](notions/N09-suites-arithmetiques-geometriques.md#parcours-guide){: .maths-parcours-tag }
-- [N10 — Modèles d’évolution, seuils, tableur et Python](notions/N10-evolution-seuils-python.md)
-- [N11 — Nombre dérivé : sécantes, tangentes, interprétation](notions/N11-nombre-derive-tangentes.md) [parcours guidé](notions/N11-nombre-derive-tangentes.md#parcours-guide){: .maths-parcours-tag }
-- [N12 — Fonction dérivée et polynômes de degré au plus 3](notions/N12-fonction-derivee-polynomes.md)
-- [N13 — Variations et extremums par dérivation](notions/N13-variations-extremums.md)
-- [N14 — Synthèse d’analyse et problèmes de gestion](notions/N14-synthese-analyse-gestion.md)
-- [N15 — Statistiques à deux variables : nuages et point moyen](notions/N15-statistiques-deux-variables.md) [parcours guidé](notions/N15-statistiques-deux-variables.md#parcours-guide){: .maths-parcours-tag }
-- [N16 — Ajustement affine, interpolation et extrapolation](notions/N16-ajustement-affine.md) [parcours guidé](notions/N16-ajustement-affine.md#parcours-guide){: .maths-parcours-tag }
-- [N17 — Probabilités conditionnelles et indépendance](notions/N17-probabilites-conditionnelles.md) [parcours guidé](notions/N17-probabilites-conditionnelles.md#parcours-guide){: .maths-parcours-tag }
-- [N18 — Épreuves indépendantes de Bernoulli et arbres](notions/N18-bernoulli-arbres.md)
-- [N19 — Variables aléatoires, espérance et simulation](notions/N19-variables-aleatoires-esperance.md)
-- [N20 — Synthèse annuelle et préparation à l’épreuve anticipée](notions/N20-synthese-annuelle-epreuve.md)
+<!-- AUTO-NEWS:END -->
+  <div>
+    <h2>Le saviez-vous ?</h2>
+    <p>Pour savoir en combien d'années un capital double, divisez 70 par le taux annuel. À 7&nbsp;% par an, il faut environ 10 ans ; à 2&nbsp;%, environ 35 ans. C'est une approximation, mais elle est étonnamment bonne !</p>
+  </div>
+  <div>
+    <h2>L'épreuve anticipée</h2>
+    <p>Dans les <a href="automatismes/">automatismes en ligne</a>, la série D de chaque notion entraîne aux réponses courtes, sans calculatrice.</p>
+  </div>
+</section>
+<p class="maths-site-footer">Lycée Franklin — Académie de Rennes · Mathématiques Première STMG · Année scolaire 2026-2027</p>
+</div>

@@ -1,0 +1,27 @@
+# Questions du jour de la page d'accueil (une par jour, à tour de rôle).
+# Relancer scripts/generer_nouveautes.py après une modification.
+# notion : page proposée sous la réponse. Formules entre \( et \).
+- {notion: N02, question: 'Un prix baisse de \(20\,\%\), puis augmente de \(25\,\%\). Quel est le taux d''évolution global ?', reponse: '\(0\,\%\), car \(0{,}8\times1{,}25=1\) : le prix est revenu à sa valeur de départ.'}
+- {notion: N08, question: 'Une suite vérifie \(u(0)=50\) et \(u(n+1)=u(n)+8\). Calculer \(u(2)\).', reponse: '\(u(1)=58\), puis \(u(2)=66\).'}
+- {notion: N06, question: 'Donner les coordonnées du sommet de la parabole d''équation \(y=x^2+5\).', reponse: '\((0\,;5)\).'}
+- {notion: N17, question: 'On donne \(P(A)=0{,}7\) et \(P_A(B)=0{,}2\). Calculer \(P(A\cap B)\).', reponse: '\(P(A\cap B)=0{,}7\times0{,}2=0{,}14\).'}
+- {notion: N10, question: 'Une clientèle compte \(300\) personnes et augmente de \(50\) personnes par mois. Au bout de combien de mois dépasse-t-elle \(500\) personnes ?', reponse: 'Au bout de \(5\) mois : \(300+50\times4=500\) et \(300+50\times5=550\).'}
+- {notion: N07, question: 'Donner les racines de la fonction \(P\) définie par \(P(x)=-2(x+3)(x-1)\).', reponse: '\(-3\) et \(1\).'}
+- {notion: N12, question: 'La fonction \(p\) est définie sur \(\mathbb R\) par \(p(x)=4x^3-2x^2+7\). Calculer \(p''(x)\).', reponse: '\(p''(x)=12x^2-4x\).'}
+- {notion: N16, question: 'Des données vont de 2019 à 2024. Prévoir la valeur de 2027, est-ce une interpolation ou une extrapolation ?', reponse: 'Une extrapolation : 2027 est en dehors de la période observée.'}
+- {notion: N03, question: 'Pour quelles valeurs de \(x\) a-t-on \(3x-6>0\) ?', reponse: 'Pour \(x>2\), c''est-à-dire \(x\in\,]2\,;+\infty[\).'}
+- {notion: N18, question: 'On répète trois fois, de façon indépendante, une épreuve de probabilité de succès \(0{,}3\). Quelle est la probabilité d''obtenir trois succès ?', reponse: '\(0{,}3^3=0{,}027\).'}
+- {notion: N02, question: 'Un prix augmente de \(5\,\%\), puis baisse de \(5\,\%\). Retrouve-t-on le prix de départ ?', reponse: 'Non : \(1{,}05\times0{,}95=0{,}9975\). Le prix a baissé de \(0{,}25\,\%\).'}
+- {notion: N09, question: 'Une suite arithmétique vérifie \(u(0)=12\) et a pour raison \(5\). Calculer \(u(4)\).', reponse: '\(u(4)=12+4\times5=32\).'}
+- {notion: N11, question: 'La tangente à la courbe de \(f\) au point d''abscisse \(0\) est horizontale. Donner \(f''(0)\).', reponse: '\(f''(0)=0\).'}
+- {notion: N14, question: 'La fonction \(f\) est définie sur \([0\,;10]\) par \(f(x)=-x^2+12x-20\). En quelle valeur atteint-elle son maximum ?', reponse: 'En \(6\) : \(f''(x)=-2x+12\) s''annule en \(6\), en étant positif avant et négatif après.'}
+- {notion: N01, question: 'Déterminer l''intersection des intervalles \([-1\,;4]\) et \([2\,;6]\).', reponse: '\([2\,;4]\) : les nombres communs aux deux intervalles.'}
+- {notion: N15, question: 'Comment appelle-t-on un point très éloigné du reste d''un nuage ?', reponse: 'Un point atypique.'}
+- {notion: N19, question: 'Une variable aléatoire suit une loi de Bernoulli de paramètre \(0{,}7\). Quelle est son espérance ?', reponse: '\(0{,}7\).'}
+- {notion: N05, question: 'Sur un intervalle, tous les taux de variation d''une fonction sont négatifs. Comment varie-t-elle ?', reponse: 'Elle est décroissante sur cet intervalle.'}
+- {notion: N20, question: 'Une suite géométrique vérifie \(v(0)=50\) et a pour raison \(1{,}1\). Calculer \(v(1)\).', reponse: '\(v(1)=50\times1{,}1=55\).'}
+- {notion: N04, question: 'Un coût est donné par \(C(x)=5x+120\). Pour quelle valeur de \(x\) est-il égal à \(220\) ?', reponse: '\(20\), car \(5\times20+120=220\).'}
+- {notion: N13, question: 'Une fonction est croissante sur \([0\,;3]\), puis décroissante sur \([3\,;8]\). Que se passe-t-il en \(3\) ?', reponse: 'Elle y atteint son maximum.'}
+- {notion: N18, question: 'Sur trois épreuves, combien de chemins de l''arbre donnent exactement deux succès ?', reponse: 'Trois : \(SSE\), \(SES\) et \(ESS\).'}
+- {notion: N10, question: 'Une suite est définie par \(u(n)=20+5n\). À partir de quel rang a-t-on \(u(n)>50\) ?', reponse: 'À partir du rang \(7\) : \(u(6)=50\) et \(u(7)=55\).'}
+- {notion: N07, question: 'Un bénéfice est donné sur \([0\,;20]\) par \(B(x)=(x-4)(20-x)\). Pour quelles valeurs de \(x\) est-il strictement positif ?', reponse: 'Pour \(x\) dans \(]4\,;20[\).'}

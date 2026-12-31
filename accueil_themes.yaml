@@ -1,0 +1,27 @@
+# Tuiles de la page d'accueil : thèmes, couleur et dessin de chaque notion.
+# couleur : analyse (vert), algebre (orange), suites (violet), geometrie (bleu), probas (rose), outils (gris).
+# Dessins disponibles : DESSINS dans scripts/accueil_notions.py.
+- titre: "Calculs et pourcentages"
+  couleur: algebre
+  sous_titre: "Les bases pour toute l'année"
+  notions: {N01: intervalle, N02: pourcentage, N03: equation}
+- titre: "Fonctions"
+  couleur: analyse
+  sous_titre: "Lire une courbe, étudier un modèle"
+  notions: {N04: onde, N05: secante, N06: parabole_sommet, N07: parabole_racines}
+- titre: "Suites et évolutions"
+  couleur: suites
+  sous_titre: "Prévoir, étape après étape"
+  notions: {N08: suite, N09: suite_geometrique, N10: boucle}
+- titre: "Dérivation"
+  couleur: geometrie
+  sous_titre: "Trouver le meilleur choix"
+  notions: {N11: tangente, N12: derivee, N13: extremums, N14: parabole_maximum}
+- titre: "Statistiques et probabilités"
+  couleur: probas
+  sous_titre: "Ajuster, estimer, décider"
+  notions: {N15: nuage, N16: ajustement, N17: arbre, N18: arbre_points, N19: barres}
+- titre: "Bilan"
+  couleur: outils
+  sous_titre: "Préparer l'épreuve anticipée"
+  notions: {N20: bilan}
