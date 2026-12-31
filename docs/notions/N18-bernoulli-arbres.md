@@ -28,6 +28,11 @@ Une épreuve de Bernoulli n’a que deux issues : succès ou échec. Les ressour
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="#parcours-guide">
+      <strong>Je reprends les bases</strong>
+      <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
+      <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 </nav>
 <!-- CHOIX-RESSOURCES:END -->
@@ -55,6 +60,21 @@ Une épreuve de Bernoulli n’a que deux issues : succès ou échec. Les ressour
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N18 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N18-bernoulli-arbres.md)
 <!-- AUTOMATISMES-WEB:END -->
+
+<!-- PARCOURS-GUIDE:START -->
+### Parcours guidé
+
+Des fiches pour reprendre la notion en autonomie : à la maison, après une absence ou avant une évaluation. Chaque bloc commence par un **exemple résolu**. Les réponses sont imprimées **à l'envers** dans les cadres « Je vérifie » : répondre d'abord, retourner la feuille ensuite. En cas d'erreur, relire le cadre « Dans mon cours ».
+
+**Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
+
+- 📝 [Fiche 1 — Reconnaître une épreuve de Bernoulli](../parcours-guide/PARCOURS_GUIDE_N18_FICHE_1.pdf) : Reconnaître une épreuve à deux issues, choisir le succès, donner son paramètre, puis décider si des répétitions sont identiques et indépendantes.
+- 📝 [Fiche 2 — Calculer avec un arbre](../parcours-guide/PARCOURS_GUIDE_N18_FICHE_2.pdf) : Construire l'arbre de deux répétitions, calculer la probabilité d'un chemin, puis celle d'exactement un succès.
+- 📝 [Fiche 3 — Exactement, au moins, au plus](../parcours-guide/PARCOURS_GUIDE_N18_FICHE_3.pdf) : Traduire une phrase par des chemins, calculer la probabilité d'exactement un ou deux succès sur trois, puis utiliser l'événement contraire.
+- 📝 [Fiche passerelle — Choisir la bonne stratégie](../parcours-guide/PARCOURS_GUIDE_N18_FICHE_4.pdf) : Choisir entre un chemin, une somme de chemins et l'événement contraire, puis décider dans un contexte de gestion.
+
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+<!-- PARCOURS-GUIDE:END -->
 
 ## Notions essentielles
 

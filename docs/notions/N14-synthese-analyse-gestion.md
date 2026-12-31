@@ -28,6 +28,11 @@ Cette synthèse rassemble les outils d’analyse utiles dans des situations de g
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="#parcours-guide">
+      <strong>Je reprends les bases</strong>
+      <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
+      <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 </nav>
 <!-- CHOIX-RESSOURCES:END -->
@@ -55,6 +60,21 @@ Cette synthèse rassemble les outils d’analyse utiles dans des situations de g
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N14 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N14-synthese-analyse-gestion.md)
 <!-- AUTOMATISMES-WEB:END -->
+
+<!-- PARCOURS-GUIDE:START -->
+### Parcours guidé
+
+Des fiches pour reprendre la notion en autonomie : à la maison, après une absence ou avant une évaluation. Chaque bloc commence par un **exemple résolu**. Les réponses sont imprimées **à l'envers** dans les cadres « Je vérifie » : répondre d'abord, retourner la feuille ensuite. En cas d'erreur, relire le cadre « Dans mon cours ».
+
+**Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
+
+- 📝 [Fiche 1 — Choisir entre une suite et une fonction](../parcours-guide/PARCOURS_GUIDE_N14_FICHE_1.pdf) : Reconnaître un modèle par étapes ou sur un intervalle, choisir l'outil adapté, puis relier texte, tableau, formule et graphique.
+- 📝 [Fiche 2 — Résoudre un problème d'échéance](../parcours-guide/PARCOURS_GUIDE_N14_FICHE_2.pdf) : Modéliser une évolution par étapes, chercher un premier rang, puis rédiger une conclusion complète avec une réserve.
+- 📝 [Fiche 3 — Résoudre un problème de bénéfice](../parcours-guide/PARCOURS_GUIDE_N14_FICHE_3.pdf) : Écrire un bénéfice, trouver quand il est positif, chercher son maximum, puis adapter la décision à une contrainte.
+- 📝 [Fiche passerelle — Mener un problème long](../parcours-guide/PARCOURS_GUIDE_N14_FICHE_4.pdf) : Relier une optimisation et une échéance dans un même problème, puis rédiger une recommandation.
+
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+<!-- PARCOURS-GUIDE:END -->
 
 ## Points essentiels à maîtriser
 

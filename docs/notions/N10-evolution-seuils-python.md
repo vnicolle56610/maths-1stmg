@@ -28,6 +28,11 @@ Les modèles d’évolution servent à prévoir quand une quantité franchit un 
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="#parcours-guide">
+      <strong>Je reprends les bases</strong>
+      <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
+      <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 </nav>
 <!-- CHOIX-RESSOURCES:END -->
@@ -55,6 +60,21 @@ Les modèles d’évolution servent à prévoir quand une quantité franchit un 
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N10 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N10-evolution-seuils-python.md)
 <!-- AUTOMATISMES-WEB:END -->
+
+<!-- PARCOURS-GUIDE:START -->
+### Parcours guidé
+
+Des fiches pour reprendre la notion en autonomie : à la maison, après une absence ou avant une évaluation. Chaque bloc commence par un **exemple résolu**. Les réponses sont imprimées **à l'envers** dans les cadres « Je vérifie » : répondre d'abord, retourner la feuille ensuite. En cas d'erreur, relire le cadre « Dans mon cours ».
+
+**Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
+
+- 📝 [Fiche 1 — Modéliser et choisir un outil](../parcours-guide/PARCOURS_GUIDE_N10_FICHE_1.pdf) : Traduire une évolution par une suite, choisir l'outil adapté à la question, puis écrire une formule de tableur.
+- 📝 [Fiche 2 — Trouver un rang seuil](../parcours-guide/PARCOURS_GUIDE_N10_FICHE_2.pdf) : Trouver le premier rang où un seuil est franchi, le justifier avec deux termes, puis écrire la condition d'une boucle while.
+- 📝 [Fiche 3 — Calculer une somme de termes](../parcours-guide/PARCOURS_GUIDE_N10_FICHE_3.pdf) : Compter et additionner des termes, savoir quels rangs parcourt range, puis suivre un accumulateur.
+- 📝 [Fiche passerelle — Comparer deux modèles et décider](../parcours-guide/PARCOURS_GUIDE_N10_FICHE_4.pdf) : Comparer deux suites au même rang, comparer des coûts cumulés, puis conseiller une décision.
+
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+<!-- PARCOURS-GUIDE:END -->
 
 ## Notions essentielles
 

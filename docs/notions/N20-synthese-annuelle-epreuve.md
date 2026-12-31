@@ -27,6 +27,11 @@ La synthèse annuelle organise les révisions autour des automatismes et du form
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="#parcours-guide">
+      <strong>Je reprends les bases</strong>
+      <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
+      <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 </nav>
 <!-- CHOIX-RESSOURCES:END -->
@@ -49,6 +54,21 @@ La synthèse annuelle organise les révisions autour des automatismes et du form
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N20 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N20-synthese-annuelle-epreuve.md)
 <!-- AUTOMATISMES-WEB:END -->
+
+<!-- PARCOURS-GUIDE:START -->
+### Parcours guidé
+
+Des fiches pour reprendre la notion en autonomie : à la maison, après une absence ou avant une évaluation. Chaque bloc commence par un **exemple résolu**. Les réponses sont imprimées **à l'envers** dans les cadres « Je vérifie » : répondre d'abord, retourner la feuille ensuite. En cas d'erreur, relire le cadre « Dans mon cours ».
+
+**Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
+
+- 📝 [Fiche 1 — Réussir les automatismes](../parcours-guide/PARCOURS_GUIDE_N20_FICHE_1.pdf) : Revoir les pourcentages, les équations, les signes et les lectures graphiques, comme dans la partie sans calculatrice de l'épreuve.
+- 📝 [Fiche 2 — Fonctions, dérivation et suites](../parcours-guide/PARCOURS_GUIDE_N20_FICHE_2.pdf) : Dresser un tableau de variations, écrire l'équation d'une tangente, puis chercher un seuil et comparer deux suites.
+- 📝 [Fiche 3 — Statistiques et probabilités](../parcours-guide/PARCOURS_GUIDE_N20_FICHE_3.pdf) : Utiliser une droite d'ajustement, calculer une probabilité conditionnelle, puis exploiter une loi de probabilité.
+- 📝 [Fiche passerelle — Préparer l'épreuve](../parcours-guide/PARCOURS_GUIDE_N20_FICHE_4.pdf) : Reconnaître seul la notion utile, repérer une erreur, puis traiter un sujet qui mêle plusieurs thèmes.
+
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+<!-- PARCOURS-GUIDE:END -->
 
 ## Points essentiels à maîtriser
 

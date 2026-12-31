@@ -28,6 +28,11 @@ Le signe de la dérivée permet d’organiser l’étude des variations d’une 
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="#parcours-guide">
+      <strong>Je reprends les bases</strong>
+      <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
+      <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 </nav>
 <!-- CHOIX-RESSOURCES:END -->
@@ -54,6 +59,21 @@ Le signe de la dérivée permet d’organiser l’étude des variations d’une 
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N13 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N13-variations-extremums.md)
 <!-- AUTOMATISMES-WEB:END -->
+
+<!-- PARCOURS-GUIDE:START -->
+### Parcours guidé
+
+Des fiches pour reprendre la notion en autonomie : à la maison, après une absence ou avant une évaluation. Chaque bloc commence par un **exemple résolu**. Les réponses sont imprimées **à l'envers** dans les cadres « Je vérifie » : répondre d'abord, retourner la feuille ensuite. En cas d'erreur, relire le cadre « Dans mon cours ».
+
+**Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
+
+- 📝 [Fiche 1 — Du signe de la dérivée aux variations](../parcours-guide/PARCOURS_GUIDE_N13_FICHE_1.pdf) : Trouver le signe d'une dérivée du premier degré ou factorisée, puis traduire ce signe en variations.
+- 📝 [Fiche 2 — Construire et lire un tableau de variations](../parcours-guide/PARCOURS_GUIDE_N13_FICHE_2.pdf) : Étudier une fonction de degré 2 avec sa dérivée, lire le minimum et le maximum, puis conclure dans un contexte.
+- 📝 [Fiche 3 — Étudier une fonction de degré 3](../parcours-guide/PARCOURS_GUIDE_N13_FICHE_3.pdf) : Vérifier la forme factorisée d'une dérivée, dresser le tableau de variations d'une fonction de degré 3 et comparer avec les bornes.
+- 📝 [Fiche passerelle — Optimiser et conseiller](../parcours-guide/PARCOURS_GUIDE_N13_FICHE_4.pdf) : Écrire la grandeur à optimiser, tenir compte de l'intervalle d'étude, puis conseiller un responsable.
+
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+<!-- PARCOURS-GUIDE:END -->
 
 ## Notions essentielles
 

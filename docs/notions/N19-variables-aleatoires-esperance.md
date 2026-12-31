@@ -28,6 +28,11 @@ Une variable aléatoire associe une valeur numérique aux issues d’une expéri
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="#parcours-guide">
+      <strong>Je reprends les bases</strong>
+      <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
+      <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 </nav>
 <!-- CHOIX-RESSOURCES:END -->
@@ -54,6 +59,21 @@ Une variable aléatoire associe une valeur numérique aux issues d’une expéri
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N19 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N19-variables-aleatoires-esperance.md)
 <!-- AUTOMATISMES-WEB:END -->
+
+<!-- PARCOURS-GUIDE:START -->
+### Parcours guidé
+
+Des fiches pour reprendre la notion en autonomie : à la maison, après une absence ou avant une évaluation. Chaque bloc commence par un **exemple résolu**. Les réponses sont imprimées **à l'envers** dans les cadres « Je vérifie » : répondre d'abord, retourner la feuille ensuite. En cas d'erreur, relire le cadre « Dans mon cours ».
+
+**Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
+
+- 📝 [Fiche 1 — Lire et compléter une loi de probabilité](../parcours-guide/PARCOURS_GUIDE_N19_FICHE_1.pdf) : Trouver les valeurs d'une variable aléatoire, compléter sa loi, puis calculer une probabilité comme P(X ⩽ a).
+- 📝 [Fiche 2 — Calculer et interpréter une espérance](../parcours-guide/PARCOURS_GUIDE_N19_FICHE_2.pdf) : Calculer une espérance, traiter un gain algébrique, puis interpréter le résultat comme une moyenne à long terme.
+- 📝 [Fiche 3 — Loi de Bernoulli et simulation](../parcours-guide/PARCOURS_GUIDE_N19_FICHE_3.pdf) : Écrire une loi de Bernoulli, comprendre un programme de simulation, puis comparer une fréquence observée et une probabilité.
+- 📝 [Fiche passerelle — Comparer deux offres et décider](../parcours-guide/PARCOURS_GUIDE_N19_FICHE_4.pdf) : Comparer deux espérances, fixer un prix, puis conseiller une décision en tenant compte du risque.
+
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+<!-- PARCOURS-GUIDE:END -->
 
 ## Notions essentielles
 
